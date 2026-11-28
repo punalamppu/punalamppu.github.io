@@ -1,0 +1,202 @@
+{
+ "gameDate": "2026-11-28",
+ "games": {
+  "2026020415": {
+   "id": 2026020415,
+   "away": "MTL",
+   "home": "VGK",
+   "awayScore": 2,
+   "homeScore": 6,
+   "start": "2026-11-28T21:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "06:18",
+     "team": "VGK",
+     "who": "Trevor Connelly",
+     "tag": "YV",
+     "ast": [
+      "R. Andersson"
+     ],
+     "fin": false,
+     "clip": "6408990660112",
+     "gtd": 10
+    },
+    {
+     "p": "1",
+     "t": "13:36",
+     "team": "MTL",
+     "who": "Juraj Slafkovský",
+     "tag": "",
+     "ast": [
+      "D. Larkin",
+      "C. Caufield"
+     ],
+     "fin": false,
+     "clip": "6408990760112",
+     "gtd": 3
+    },
+    {
+     "p": "1",
+     "t": "16:42",
+     "team": "VGK",
+     "who": "Victor Olofsson",
+     "tag": "YV",
+     "ast": [
+      "J. Eichel",
+      "Shea Theodore"
+     ],
+     "fin": false,
+     "clip": "6408989393112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "08:42",
+     "team": "VGK",
+     "who": "William Karlsson",
+     "tag": "AV",
+     "ast": [
+      "I. Barbashev",
+      "R. Andersson"
+     ],
+     "fin": false,
+     "clip": "6408991277112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "18:52",
+     "team": "MTL",
+     "who": "Nick Suzuki",
+     "tag": "",
+     "ast": [
+      "J. Evans",
+      "A. Carrier"
+     ],
+     "fin": false,
+     "clip": "6408990134112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "07:48",
+     "team": "VGK",
+     "who": "Tomas Hertl",
+     "tag": "YV",
+     "ast": [
+      "M. Marner",
+      "J. Eichel"
+     ],
+     "fin": false,
+     "clip": "6408990734112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "08:05",
+     "team": "VGK",
+     "who": "William Karlsson",
+     "tag": "",
+     "ast": [
+      "M. Marner",
+      "T. Connelly"
+     ],
+     "fin": false,
+     "clip": "6408991971112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "15:32",
+     "team": "VGK",
+     "who": "William Karlsson",
+     "tag": "TM",
+     "ast": [
+      "Brayden McNabb",
+      "J. Eichel"
+     ],
+     "fin": false,
+     "clip": "6408990344112",
+     "gtd": 9
+    }
+   ],
+   "goalies": "Jakub Dobes (MTL) 14 torjuntaa · Adin Hill (VGK) 22 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "William Karlsson",
+     "team": "VGK",
+     "pos": "C",
+     "goals": 3,
+     "assists": 0,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "T. Connelly",
+     "team": "VGK",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Adin Hill",
+     "team": "VGK",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.917
+    }
+   ],
+   "venue": "T-Mobile Arena",
+   "finStats": [],
+   "note": "William Karlsson hattutemppu",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Jakub Dobes (MTL) 14 torjuntaa · Adin Hill (VGK) 22 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "William Karlsson",
+      "team": "VGK",
+      "pos": "C",
+      "goals": 3,
+      "assists": 0,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "T. Connelly",
+      "team": "VGK",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Adin Hill",
+      "team": "VGK",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.917
+     }
+    ],
+    "venue": "T-Mobile Arena",
+    "finStats": []
+   }
+  }
+ }
+}
