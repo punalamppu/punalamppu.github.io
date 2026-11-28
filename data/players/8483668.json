@@ -1,0 +1,332 @@
+{
+ "playerId": 8483668,
+ "firstName": {
+  "default": "Nikke"
+ },
+ "lastName": {
+  "default": "Kokko"
+ },
+ "currentTeamAbbrev": "SEA",
+ "position": "G",
+ "sweaterNumber": 39,
+ "birthDate": "2004-03-14",
+ "birthCity": {
+  "default": "Oulu",
+  "sv": "Uleåborg"
+ },
+ "birthStateProvince": null,
+ "birthCountry": "FIN",
+ "heightInCentimeters": 191,
+ "weightInKilograms": 83,
+ "shootsCatches": "L",
+ "draftDetails": {
+  "year": 2022,
+  "teamAbbrev": "SEA",
+  "round": 2,
+  "pickInRound": 26,
+  "overallPick": 58
+ },
+ "featuredStats": {
+  "season": 20252026,
+  "regularSeason": {
+   "subSeason": {
+    "gamesPlayed": 3,
+    "goalsAgainstAvg": 3.039115,
+    "losses": 2,
+    "otLosses": 0,
+    "savePctg": 0.890244,
+    "shutouts": 0,
+    "wins": 1
+   },
+   "career": {
+    "gamesPlayed": 4,
+    "goalsAgainstAvg": 3.178678,
+    "losses": 2,
+    "otLosses": 0,
+    "savePctg": 0.875,
+    "shutouts": 0,
+    "wins": 1
+   }
+  }
+ },
+ "careerTotals": {
+  "regularSeason": {
+   "assists": 0,
+   "gamesPlayed": 4,
+   "gamesStarted": 3,
+   "goals": 0,
+   "goalsAgainst": 11,
+   "goalsAgainstAvg": 3.178678,
+   "losses": 2,
+   "otLosses": 0,
+   "pim": 0,
+   "savePctg": 0.875,
+   "shotsAgainst": 88,
+   "shutouts": 0,
+   "timeOnIce": "207:38",
+   "wins": 1
+  }
+ },
+ "last5Games": [
+  {
+   "decision": "L",
+   "gameDate": "2026-04-15",
+   "gameId": 2025021306,
+   "gameTypeId": 2,
+   "gamesStarted": 1,
+   "goalsAgainst": 4,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "VGK",
+   "penaltyMins": 0,
+   "savePctg": 0.846154,
+   "shotsAgainst": 26,
+   "teamAbbrev": "SEA",
+   "toi": "60:00"
+  },
+  {
+   "decision": "L",
+   "gameDate": "2026-04-13",
+   "gameId": 2025021291,
+   "gameTypeId": 2,
+   "gamesStarted": 1,
+   "goalsAgainst": 4,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "LAK",
+   "penaltyMins": 0,
+   "savePctg": 0.862069,
+   "shotsAgainst": 29,
+   "teamAbbrev": "SEA",
+   "toi": "57:41"
+  },
+  {
+   "decision": "W",
+   "gameDate": "2026-04-11",
+   "gameId": 2025021273,
+   "gameTypeId": 2,
+   "gamesStarted": 1,
+   "goalsAgainst": 1,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "CGY",
+   "penaltyMins": 0,
+   "savePctg": 0.962963,
+   "shotsAgainst": 27,
+   "teamAbbrev": "SEA",
+   "toi": "60:00"
+  }
+ ],
+ "isActive": true,
+ "seasonTotals": [
+  {
+   "assists": 0,
+   "gameTypeId": 2,
+   "gamesPlayed": 1,
+   "gamesStarted": 0,
+   "goals": 0,
+   "goalsAgainst": 2,
+   "goalsAgainstAvg": 4.006678,
+   "leagueAbbrev": "NHL",
+   "otLosses": 0,
+   "savePctg": 0.666667,
+   "season": 20242025,
+   "sequence": 1,
+   "shotsAgainst": 6,
+   "shutouts": 0,
+   "teamCommonName": {
+    "default": "Kraken"
+   },
+   "teamName": {
+    "default": "Seattle Kraken",
+    "fr": "Kraken de Seattle"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Seattle",
+    "fr": "de Seattle"
+   },
+   "timeOnIce": "29:57"
+  },
+  {
+   "assists": 0,
+   "gameTypeId": 2,
+   "gamesPlayed": 3,
+   "gamesStarted": 3,
+   "goals": 0,
+   "goalsAgainst": 9,
+   "goalsAgainstAvg": 3.039115,
+   "leagueAbbrev": "NHL",
+   "losses": 2,
+   "otLosses": 0,
+   "pim": 0,
+   "savePctg": 0.890244,
+   "season": 20252026,
+   "sequence": 1,
+   "shotsAgainst": 82,
+   "shutouts": 0,
+   "teamCommonName": {
+    "default": "Kraken"
+   },
+   "teamName": {
+    "default": "Seattle Kraken",
+    "fr": "Kraken de Seattle"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Seattle",
+    "fr": "de Seattle"
+   },
+   "timeOnIce": "177:41",
+   "wins": 1
+  }
+ ],
+ "preNhl": [
+  {
+   "s": 20182019,
+   "lg": "U16 SM-sarja",
+   "team": "Kärpät U16",
+   "gp": 16,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 0.908
+  },
+  {
+   "s": 20192020,
+   "lg": "U20 SM-liiga",
+   "team": "Kärpät U20",
+   "gp": 1,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 0.923
+  },
+  {
+   "s": 20192020,
+   "lg": "U18 SM-sarja",
+   "team": "Kärpät U18",
+   "gp": 25,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 0.932
+  },
+  {
+   "s": 20192020,
+   "lg": "U16 SM-sarja",
+   "team": "Kärpät U16",
+   "gp": 1,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 0.978
+  },
+  {
+   "s": 20202021,
+   "lg": "U18 SM-sarja",
+   "team": "Kärpät U18",
+   "gp": 22,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 0.925
+  },
+  {
+   "s": 20212022,
+   "lg": "Liiga",
+   "team": "Kärpät",
+   "gp": 1,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 1.0
+  },
+  {
+   "s": 20212022,
+   "lg": "U20 SM-sarja",
+   "team": "Kärpät U20",
+   "gp": 29,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 0.914
+  },
+  {
+   "s": 20222023,
+   "lg": "Liiga",
+   "team": "Kärpät",
+   "gp": 1,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": null
+  },
+  {
+   "s": 20222023,
+   "lg": "Liiga",
+   "team": "SaiPa",
+   "gp": 8,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 0.903
+  },
+  {
+   "s": 20222023,
+   "lg": "Mestis",
+   "team": "Hermes",
+   "gp": 14,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 0.901
+  },
+  {
+   "s": 20232024,
+   "lg": "Liiga",
+   "team": "Kärpät",
+   "gp": 10,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 0.906
+  },
+  {
+   "s": 20232024,
+   "lg": "Liiga",
+   "team": "Pelicans",
+   "gp": 13,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 0.926
+  },
+  {
+   "s": 20242025,
+   "lg": "AHL",
+   "team": "Coachella Valley Firebirds",
+   "gp": 33,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 0.913
+  },
+  {
+   "s": 20252026,
+   "lg": "AHL",
+   "team": "Coachella Valley Firebirds",
+   "gp": 35,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 0.901
+  },
+  {
+   "s": 20262027,
+   "lg": "AHL",
+   "team": "Coachella Valley Firebirds",
+   "gp": 12,
+   "g": null,
+   "a": null,
+   "p": null,
+   "sv": 0.897
+  }
+ ],
+ "_fetched": "2026-11-29"
+}

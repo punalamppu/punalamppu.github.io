@@ -30,14 +30,14 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "assists": 2,
+    "assists": 3,
     "gameWinningGoals": 0,
-    "gamesPlayed": 11,
+    "gamesPlayed": 12,
     "goals": 3,
     "otGoals": 0,
     "pim": 0,
-    "plusMinus": -1,
-    "points": 5,
+    "plusMinus": 0,
+    "points": 6,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
     "shootingPctg": 0.214286,
@@ -46,14 +46,14 @@
     "shots": 14
    },
    "career": {
-    "assists": 263,
+    "assists": 264,
     "gameWinningGoals": 8,
-    "gamesPlayed": 831,
+    "gamesPlayed": 832,
     "goals": 60,
     "otGoals": 5,
     "pim": 399,
-    "plusMinus": -170,
-    "points": 323,
+    "plusMinus": -169,
+    "points": 324,
     "powerPlayGoals": 15,
     "powerPlayPoints": 121,
     "shootingPctg": 0.0392,
@@ -65,16 +65,16 @@
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 263,
+   "assists": 264,
    "avgToi": "22:32",
    "faceoffWinningPctg": 0.5,
    "gameWinningGoals": 8,
-   "gamesPlayed": 831,
+   "gamesPlayed": 832,
    "goals": 60,
    "otGoals": 5,
    "pim": 399,
-   "plusMinus": -170,
-   "points": 323,
+   "plusMinus": -169,
+   "points": 324,
    "powerPlayGoals": 15,
    "powerPlayPoints": 121,
    "shootingPctg": 0.0392,
@@ -101,6 +101,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 1,
+   "gameDate": "2026-11-27",
+   "gameId": 2026020405,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "VAN",
+   "pim": 0,
+   "plusMinus": 1,
+   "points": 1,
+   "powerPlayGoals": 0,
+   "shifts": 23,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "PHI",
+   "toi": "19:57"
+  },
   {
    "assists": 0,
    "gameDate": "2026-11-25",
@@ -172,24 +190,6 @@
    "shots": 1,
    "teamAbbrev": "PHI",
    "toi": "18:49"
-  },
-  {
-   "assists": 1,
-   "gameDate": "2026-11-15",
-   "gameId": 2026020326,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "EDM",
-   "pim": 0,
-   "plusMinus": 0,
-   "points": 1,
-   "powerPlayGoals": 0,
-   "shifts": 24,
-   "shorthandedGoals": 0,
-   "shots": 0,
-   "teamAbbrev": "PHI",
-   "toi": "16:27"
   }
  ],
  "isActive": true,
@@ -657,18 +657,18 @@
    }
   },
   {
-   "assists": 2,
-   "avgToi": "18:43",
+   "assists": 3,
+   "avgToi": "18:49",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 11,
+   "gamesPlayed": 12,
    "goals": 3,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
    "pim": 0,
-   "plusMinus": -1,
-   "points": 5,
+   "plusMinus": 0,
+   "points": 6,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
    "season": 20262027,
@@ -792,7 +792,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-11-28",
+ "_fetched": "2026-11-29",
  "gameLog": [
   [
    "2026-09-30",

@@ -46,40 +46,40 @@
     "shots": 34
    },
    "career": {
-    "assists": 287,
+    "assists": 288,
     "gameWinningGoals": 15,
-    "gamesPlayed": 571,
+    "gamesPlayed": 572,
     "goals": 72,
     "otGoals": 4,
     "pim": 182,
-    "plusMinus": 32,
-    "points": 359,
+    "plusMinus": 30,
+    "points": 360,
     "powerPlayGoals": 14,
-    "powerPlayPoints": 130,
-    "shootingPctg": 0.056299999999999996,
+    "powerPlayPoints": 131,
+    "shootingPctg": 0.0562,
     "shorthandedGoals": 1,
     "shorthandedPoints": 3,
-    "shots": 1278
+    "shots": 1280
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 287,
+   "assists": 288,
    "avgToi": "24:40",
    "gameWinningGoals": 15,
-   "gamesPlayed": 571,
+   "gamesPlayed": 572,
    "goals": 72,
    "otGoals": 4,
    "pim": 182,
-   "plusMinus": 32,
-   "points": 359,
+   "plusMinus": 30,
+   "points": 360,
    "powerPlayGoals": 14,
-   "powerPlayPoints": 130,
-   "shootingPctg": 0.056299999999999996,
+   "powerPlayPoints": 131,
+   "shootingPctg": 0.0562,
    "shorthandedGoals": 1,
    "shorthandedPoints": 3,
-   "shots": 1278
+   "shots": 1280
   },
   "playoffs": {
    "assists": 52,
@@ -824,7 +824,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-11-28",
+ "_fetched": "2026-11-29",
  "gameLog": [
   [
    "2026-10-02",

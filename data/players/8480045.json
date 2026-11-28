@@ -30,20 +30,20 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "gamesPlayed": 15,
-    "goalsAgainstAvg": 3.196664,
-    "losses": 4,
+    "gamesPlayed": 16,
+    "goalsAgainstAvg": 3.383522,
+    "losses": 5,
     "otLosses": 3,
-    "savePctg": 0.884712,
+    "savePctg": 0.877751,
     "shutouts": 0,
     "wins": 8
    },
    "career": {
-    "gamesPlayed": 205,
-    "goalsAgainstAvg": 2.975897,
-    "losses": 78,
+    "gamesPlayed": 206,
+    "goalsAgainstAvg": 2.990372,
+    "losses": 79,
     "otLosses": 21,
-    "savePctg": 0.899116,
+    "savePctg": 0.898598,
     "shutouts": 8,
     "wins": 101
    }
@@ -52,18 +52,18 @@
  "careerTotals": {
   "regularSeason": {
    "assists": 4,
-   "gamesPlayed": 205,
-   "gamesStarted": 199,
+   "gamesPlayed": 206,
+   "gamesStarted": 200,
    "goals": 0,
-   "goalsAgainst": 584,
-   "goalsAgainstAvg": 2.975897,
-   "losses": 78,
+   "goalsAgainst": 588,
+   "goalsAgainstAvg": 2.990372,
+   "losses": 79,
    "otLosses": 21,
    "pim": 16,
-   "savePctg": 0.899116,
-   "shotsAgainst": 5769,
+   "savePctg": 0.898598,
+   "shotsAgainst": 5779,
    "shutouts": 8,
-   "timeOnIce": "11774:36",
+   "timeOnIce": "11797:51",
    "wins": 101
   },
   "playoffs": {
@@ -84,6 +84,21 @@
   }
  },
  "last5Games": [
+  {
+   "decision": "L",
+   "gameDate": "2026-11-27",
+   "gameId": 2026020413,
+   "gameTypeId": 2,
+   "gamesStarted": 1,
+   "goalsAgainst": 4,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "PIT",
+   "penaltyMins": 0,
+   "savePctg": 0.6,
+   "shotsAgainst": 10,
+   "teamAbbrev": "BUF",
+   "toi": "23:15"
+  },
   {
    "decision": "W",
    "gameDate": "2026-11-25",
@@ -143,21 +158,6 @@
    "shotsAgainst": 14,
    "teamAbbrev": "BUF",
    "toi": "41:25"
-  },
-  {
-   "decision": "W",
-   "gameDate": "2026-11-06",
-   "gameId": 2026020262,
-   "gameTypeId": 2,
-   "gamesStarted": 1,
-   "goalsAgainst": 2,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "CBJ",
-   "penaltyMins": 0,
-   "savePctg": 0.923077,
-   "shotsAgainst": 26,
-   "teamAbbrev": "BUF",
-   "toi": "60:00"
   }
  ],
  "isActive": true,
@@ -380,19 +380,19 @@
   {
    "assists": 0,
    "gameTypeId": 2,
-   "gamesPlayed": 15,
-   "gamesStarted": 14,
+   "gamesPlayed": 16,
+   "gamesStarted": 15,
    "goals": 0,
-   "goalsAgainst": 46,
-   "goalsAgainstAvg": 3.196664,
+   "goalsAgainst": 50,
+   "goalsAgainstAvg": 3.383522,
    "leagueAbbrev": "NHL",
-   "losses": 4,
+   "losses": 5,
    "otLosses": 3,
    "pim": 0,
-   "savePctg": 0.884712,
+   "savePctg": 0.877751,
    "season": 20262027,
    "sequence": 1,
-   "shotsAgainst": 399,
+   "shotsAgainst": 409,
    "shutouts": 0,
    "teamCommonName": {
     "default": "Sabres"
@@ -405,7 +405,7 @@
     "default": "Buffalo",
     "fr": "de Buffalo"
    },
-   "timeOnIce": "863:24",
+   "timeOnIce": "886:39",
    "wins": 8
   }
  ],
@@ -581,7 +581,7 @@
    "sv": 0.913
   }
  ],
- "_fetched": "2026-11-28",
+ "_fetched": "2026-11-29",
  "gameLog": [
   [
    "2026-10-01",
