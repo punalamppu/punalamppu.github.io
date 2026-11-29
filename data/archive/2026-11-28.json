@@ -197,6 +197,230 @@
     "venue": "T-Mobile Arena",
     "finStats": []
    }
+  },
+  "2026020416": {
+   "id": 2026020416,
+   "away": "TBL",
+   "home": "FLA",
+   "awayScore": 2,
+   "homeScore": 1,
+   "start": "2026-11-28T23:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "16:22",
+     "team": "TBL",
+     "who": "Gage Goncalves",
+     "tag": "",
+     "ast": [
+      "J. Guentzel"
+     ],
+     "fin": false,
+     "clip": "6408991122112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "07:47",
+     "team": "FLA",
+     "who": "Carter Verhaeghe",
+     "tag": "",
+     "ast": [
+      "S. Bennett"
+     ],
+     "fin": false,
+     "clip": "6408991229112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "13:28",
+     "team": "TBL",
+     "who": "Sam O'Reilly",
+     "tag": "",
+     "ast": [
+      "Brayden Point",
+      "R. McDonagh"
+     ],
+     "fin": false,
+     "clip": "6408991245112",
+     "gtd": 2
+    }
+   ],
+   "goalies": "Andrei Vasilevski (TBL) 16 torjuntaa · Akira Schmid (FLA) 19 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Sam O'Reilly",
+     "team": "TBL",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "C. Verhaeghe",
+     "team": "FLA",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "G. Goncalves",
+     "team": "TBL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Amerant Bank Arena",
+   "finStats": [
+    {
+     "name": "A. Lundell",
+     "team": "FLA",
+     "opp": "TBL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 0,
+     "toi": "16:32"
+    },
+    {
+     "name": "A. Barkov",
+     "team": "FLA",
+     "opp": "TBL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "21:13"
+    },
+    {
+     "name": "E. Luostarinen",
+     "team": "FLA",
+     "opp": "TBL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 0,
+     "toi": "14:58"
+    },
+    {
+     "name": "Niko Mikkola",
+     "team": "FLA",
+     "opp": "TBL",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "16:27"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Andrei Vasilevski (TBL) 16 torjuntaa · Akira Schmid (FLA) 19 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Sam O'Reilly",
+      "team": "TBL",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "C. Verhaeghe",
+      "team": "FLA",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "G. Goncalves",
+      "team": "TBL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Amerant Bank Arena",
+    "finStats": [
+     {
+      "name": "A. Lundell",
+      "team": "FLA",
+      "opp": "TBL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 0,
+      "toi": "16:32"
+     },
+     {
+      "name": "A. Barkov",
+      "team": "FLA",
+      "opp": "TBL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "21:13"
+     },
+     {
+      "name": "E. Luostarinen",
+      "team": "FLA",
+      "opp": "TBL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 0,
+      "toi": "14:58"
+     },
+     {
+      "name": "Niko Mikkola",
+      "team": "FLA",
+      "opp": "TBL",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "16:27"
+     }
+    ]
+   }
   }
  }
 }
