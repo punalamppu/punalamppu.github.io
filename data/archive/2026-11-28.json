@@ -543,7 +543,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "https://www.nhl.com/video/nsh-at-det-recap-6408997332112",
+   "recapUrl": "https://www.nhl.com/video/nsh-at-det-recap-6408996474112",
    "videoId": "",
    "details": {
     "goalies": "Justus Annunen (NSH) 32 torjuntaa · John Gibson (DET) 18 torjuntaa",
@@ -650,7 +650,7 @@
    "venue": "Prudential Center",
    "finStats": [],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/wpg-at-njd-recap-6408997248112",
    "videoId": "",
    "details": {
     "goalies": "",
@@ -824,7 +824,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/cgy-at-nyr-recap-6408997441112",
    "videoId": "",
    "details": {
     "goalies": "",
@@ -997,7 +997,7 @@
     }
    ],
    "note": "Suomalaiset: Aho 1+0",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/ott-at-car-recap-6408996575112",
    "videoId": "",
    "details": {
     "goalies": "Samuel Ersson (OTT) 34 torjuntaa · Pjotr Kotšetkov (CAR) 23 torjuntaa",
@@ -1058,6 +1058,212 @@
       "pm": 0,
       "sog": 6,
       "toi": "20:22"
+     }
+    ]
+   }
+  },
+  "2026020420": {
+   "id": 2026020420,
+   "away": "TOR",
+   "home": "PIT",
+   "awayScore": 2,
+   "homeScore": 3,
+   "start": "2026-11-29T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "18:56",
+     "team": "PIT",
+     "who": "Kris Letang",
+     "tag": "",
+     "ast": [
+      "R. McGroarty",
+      "H. Lapierre"
+     ],
+     "fin": false,
+     "clip": "6408992649112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "03:00",
+     "team": "TOR",
+     "who": "John Tavares",
+     "tag": "YV",
+     "ast": [
+      "D. Raddysh",
+      "K. Marchenko"
+     ],
+     "fin": false,
+     "clip": "6408993146112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "06:18",
+     "team": "TOR",
+     "who": "Darren Raddysh",
+     "tag": "YV",
+     "ast": [
+      "G. McKenna",
+      "J. Tavares"
+     ],
+     "fin": false,
+     "clip": "6408995059112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "19:09",
+     "team": "PIT",
+     "who": "Tommy Novak",
+     "tag": "",
+     "ast": [
+      "B. Kindel",
+      "S. Crosby"
+     ],
+     "fin": false,
+     "clip": "6408996061112",
+     "gtd": 10
+    },
+    {
+     "p": "JA",
+     "t": "03:35",
+     "team": "PIT",
+     "who": "Hendrix Lapierre",
+     "tag": "",
+     "ast": [
+      "E. Karlsson",
+      "V. Koivunen"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 4
+    }
+   ],
+   "goalies": "Sergei Bobrovski (TOR) 38 torjuntaa · Arturs Silovs (PIT) 15 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "H. Lapierre",
+     "team": "PIT",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "T. Novak",
+     "team": "PIT",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "D. Raddysh",
+     "team": "TOR",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "PPG Paints Arena",
+   "finStats": [
+    {
+     "name": "A. Räty",
+     "team": "TOR",
+     "opp": "PIT",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "09:47"
+    },
+    {
+     "name": "V. Koivunen",
+     "team": "PIT",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 2,
+     "sog": 2,
+     "toi": "14:28"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Sergei Bobrovski (TOR) 38 torjuntaa · Arturs Silovs (PIT) 15 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "H. Lapierre",
+      "team": "PIT",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "T. Novak",
+      "team": "PIT",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "D. Raddysh",
+      "team": "TOR",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "PPG Paints Arena",
+    "finStats": [
+     {
+      "name": "A. Räty",
+      "team": "TOR",
+      "opp": "PIT",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "09:47"
+     },
+     {
+      "name": "V. Koivunen",
+      "team": "PIT",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 2,
+      "sog": 2,
+      "toi": "14:28"
      }
     ]
    }
