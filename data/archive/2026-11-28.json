@@ -1921,7 +1921,7 @@
       "P. Kelly"
      ],
      "fin": false,
-     "clip": "",
+     "clip": "6408999130112",
      "gtd": 8
     },
     {
@@ -1935,7 +1935,7 @@
       "B. Nelson"
      ],
      "fin": true,
-     "clip": "",
+     "clip": "6408999615112",
      "gtd": 18
     }
    ],
@@ -1975,6 +1975,289 @@
       "pm": 3,
       "sog": 4,
       "toi": "19:59"
+     }
+    ]
+   }
+  },
+  "2026020426": {
+   "id": 2026020426,
+   "away": "ANA",
+   "home": "LAK",
+   "awayScore": 4,
+   "homeScore": 5,
+   "start": "2026-11-29T02:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "06:13",
+     "team": "ANA",
+     "who": "Cutter Gauthier",
+     "tag": "YV",
+     "ast": [
+      "M. Granlund",
+      "T. Luneau"
+     ],
+     "fin": false,
+     "clip": "6408995480112",
+     "gtd": 24
+    },
+    {
+     "p": "1",
+     "t": "14:57",
+     "team": "LAK",
+     "who": "Artemi Panarin",
+     "tag": "",
+     "ast": [
+      "A. Laferriere",
+      "A. Kempe"
+     ],
+     "fin": false,
+     "clip": "6408996668112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "01:18",
+     "team": "LAK",
+     "who": "Kevin Fiala",
+     "tag": "YV",
+     "ast": [
+      "A. Panarin",
+      "A. Laferriere"
+     ],
+     "fin": false,
+     "clip": "6408996879112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "07:04",
+     "team": "LAK",
+     "who": "Alex Laferriere",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6408998063112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "05:20",
+     "team": "ANA",
+     "who": "Nikita Nesterenko",
+     "tag": "",
+     "ast": [
+      "M. Granlund",
+      "I. Moore"
+     ],
+     "fin": false,
+     "clip": "6409000262112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "05:49",
+     "team": "LAK",
+     "who": "Artemi Panarin",
+     "tag": "",
+     "ast": [
+      "A. Laferriere",
+      "C. Ceci"
+     ],
+     "fin": false,
+     "clip": "6408999382112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "11:31",
+     "team": "ANA",
+     "who": "Tristan Luneau",
+     "tag": "",
+     "ast": [
+      "B. Sennecke",
+      "S. Solberg"
+     ],
+     "fin": false,
+     "clip": "6408999700112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "13:03",
+     "team": "ANA",
+     "who": "Beckett Sennecke",
+     "tag": "",
+     "ast": [
+      "T. Luneau",
+      "P. Mintyukov"
+     ],
+     "fin": false,
+     "clip": "6409000486112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "14:12",
+     "team": "LAK",
+     "who": "Erik Haula",
+     "tag": "",
+     "ast": [
+      "T. Moore",
+      "D. Doughty"
+     ],
+     "fin": true,
+     "clip": "6409000188112",
+     "gtd": 5
+    }
+   ],
+   "goalies": "Lukas Dostal (ANA) 27 torjuntaa · Anton Forsberg (LAK) 30 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Laferriere",
+     "team": "LAK",
+     "pos": "R",
+     "goals": 1,
+     "assists": 3,
+     "points": 4,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "A. Panarin",
+     "team": "LAK",
+     "pos": "L",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Erik Haula",
+     "team": "LAK",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Crypto.com Arena",
+   "finStats": [
+    {
+     "name": "M. Granlund",
+     "team": "ANA",
+     "opp": "LAK",
+     "pos": "H",
+     "g": 0,
+     "a": 2,
+     "p": 2,
+     "pm": 1,
+     "sog": 3,
+     "toi": "21:49"
+    },
+    {
+     "name": "J. Armia",
+     "team": "LAK",
+     "opp": "ANA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 1,
+     "toi": "13:45"
+    },
+    {
+     "name": "Erik Haula",
+     "team": "LAK",
+     "opp": "ANA",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 0,
+     "sog": 2,
+     "toi": "18:15"
+    }
+   ],
+   "note": "Suomalaiset: Haula 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Lukas Dostal (ANA) 27 torjuntaa · Anton Forsberg (LAK) 30 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Laferriere",
+      "team": "LAK",
+      "pos": "R",
+      "goals": 1,
+      "assists": 3,
+      "points": 4,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "A. Panarin",
+      "team": "LAK",
+      "pos": "L",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Erik Haula",
+      "team": "LAK",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Crypto.com Arena",
+    "finStats": [
+     {
+      "name": "M. Granlund",
+      "team": "ANA",
+      "opp": "LAK",
+      "pos": "H",
+      "g": 0,
+      "a": 2,
+      "p": 2,
+      "pm": 1,
+      "sog": 3,
+      "toi": "21:49"
+     },
+     {
+      "name": "J. Armia",
+      "team": "LAK",
+      "opp": "ANA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 1,
+      "toi": "13:45"
+     },
+     {
+      "name": "Erik Haula",
+      "team": "LAK",
+      "opp": "ANA",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 0,
+      "sog": 2,
+      "toi": "18:15"
      }
     ]
    }
