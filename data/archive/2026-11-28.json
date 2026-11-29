@@ -492,7 +492,7 @@
       "B. Chiarot"
      ],
      "fin": false,
-     "clip": "",
+     "clip": "6408995578112",
      "gtd": 4
     }
    ],
@@ -543,7 +543,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/nsh-at-det-recap-6408997332112",
    "videoId": "",
    "details": {
     "goalies": "Justus Annunen (NSH) 32 torjuntaa · John Gibson (DET) 18 torjuntaa",
@@ -771,6 +771,293 @@
       "pm": 0,
       "sog": 0,
       "toi": "15:24"
+     }
+    ]
+   }
+  },
+  "2026020419": {
+   "id": 2026020419,
+   "away": "CGY",
+   "home": "NYR",
+   "awayScore": 0,
+   "homeScore": 1,
+   "start": "2026-11-29T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "3",
+     "t": "03:48",
+     "team": "NYR",
+     "who": "Noah Laba",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6408996715112",
+     "gtd": 1
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Madison Square Garden",
+   "finStats": [
+    {
+     "name": "E. Tolvanen",
+     "team": "NYR",
+     "opp": "CGY",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 1,
+     "toi": "12:17"
+    },
+    {
+     "name": "Joonas Korpisalo",
+     "team": "NYR",
+     "opp": "CGY",
+     "pos": "MV",
+     "saves": 30,
+     "shots": 30,
+     "dec": "",
+     "toi": "59:43"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Madison Square Garden",
+    "finStats": [
+     {
+      "name": "E. Tolvanen",
+      "team": "NYR",
+      "opp": "CGY",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 1,
+      "toi": "12:17"
+     },
+     {
+      "name": "Joonas Korpisalo",
+      "team": "NYR",
+      "opp": "CGY",
+      "pos": "MV",
+      "saves": 30,
+      "shots": 30,
+      "dec": "",
+      "toi": "59:43"
+     }
+    ]
+   }
+  },
+  "2026020421": {
+   "id": 2026020421,
+   "away": "OTT",
+   "home": "CAR",
+   "awayScore": 2,
+   "homeScore": 3,
+   "start": "2026-11-29T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "00:20",
+     "team": "CAR",
+     "who": "Sebastian Aho",
+     "tag": "",
+     "ast": [
+      "Andrei Svetšnikov",
+      "W. Carrier"
+     ],
+     "fin": true,
+     "clip": "6408993190112",
+     "gtd": 14
+    },
+    {
+     "p": "1",
+     "t": "09:14",
+     "team": "CAR",
+     "who": "Nicolas Deslauriers",
+     "tag": "",
+     "ast": [
+      "A. Nikishin",
+      "S. Gostisbehere"
+     ],
+     "fin": false,
+     "clip": "6408992229112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "04:07",
+     "team": "OTT",
+     "who": "Shane Pinto",
+     "tag": "",
+     "ast": [
+      "J. Spence",
+      "H. Hodgson"
+     ],
+     "fin": false,
+     "clip": "6408993746112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "08:27",
+     "team": "CAR",
+     "who": "Jaccob Slavin",
+     "tag": "",
+     "ast": [
+      "Taylor Hall",
+      "J. Blake"
+     ],
+     "fin": false,
+     "clip": "6408993545112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "09:19",
+     "team": "OTT",
+     "who": "Stephen Halliday",
+     "tag": "",
+     "ast": [
+      "T. Chabot",
+      "J. Spence"
+     ],
+     "fin": false,
+     "clip": "6408995185112",
+     "gtd": 5
+    }
+   ],
+   "goalies": "Samuel Ersson (OTT) 34 torjuntaa · Pjotr Kotšetkov (CAR) 23 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Sebastian Aho",
+     "team": "CAR",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Slavin",
+     "team": "CAR",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "N. Deslauriers",
+     "team": "CAR",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Lenovo Center",
+   "finStats": [
+    {
+     "name": "N. Matinpalo",
+     "team": "OTT",
+     "opp": "CAR",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -3,
+     "sog": 0,
+     "toi": "11:13"
+    },
+    {
+     "name": "Sebastian Aho",
+     "team": "CAR",
+     "opp": "OTT",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 0,
+     "sog": 6,
+     "toi": "20:22"
+    }
+   ],
+   "note": "Suomalaiset: Aho 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Samuel Ersson (OTT) 34 torjuntaa · Pjotr Kotšetkov (CAR) 23 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Sebastian Aho",
+      "team": "CAR",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Slavin",
+      "team": "CAR",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "N. Deslauriers",
+      "team": "CAR",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Lenovo Center",
+    "finStats": [
+     {
+      "name": "N. Matinpalo",
+      "team": "OTT",
+      "opp": "CAR",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -3,
+      "sog": 0,
+      "toi": "11:13"
+     },
+     {
+      "name": "Sebastian Aho",
+      "team": "CAR",
+      "opp": "OTT",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 0,
+      "sog": 6,
+      "toi": "20:22"
      }
     ]
    }
