@@ -1445,6 +1445,365 @@
      }
     ]
    }
+  },
+  "2026020424": {
+   "id": 2026020424,
+   "away": "UTA",
+   "home": "DAL",
+   "awayScore": 4,
+   "homeScore": 7,
+   "start": "2026-11-29T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "09:03",
+     "team": "DAL",
+     "who": "Jamie Benn",
+     "tag": "",
+     "ast": [
+      "R. Faksa",
+      "T. Seguin"
+     ],
+     "fin": false,
+     "clip": "6408994714112",
+     "gtd": 5
+    },
+    {
+     "p": "1",
+     "t": "10:25",
+     "team": "UTA",
+     "who": "Logan Cooley",
+     "tag": "",
+     "ast": [
+      "A. Lee",
+      "M. Sergachev"
+     ],
+     "fin": false,
+     "clip": "6408994929112",
+     "gtd": 14
+    },
+    {
+     "p": "1",
+     "t": "15:04",
+     "team": "UTA",
+     "who": "Jack McBain",
+     "tag": "",
+     "ast": [
+      "B. Hayton",
+      "Kailer Yamamoto"
+     ],
+     "fin": false,
+     "clip": "6408994362112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "19:00",
+     "team": "DAL",
+     "who": "Miro Heiskanen",
+     "tag": "",
+     "ast": [],
+     "fin": true,
+     "clip": "6408994075112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "05:03",
+     "team": "DAL",
+     "who": "Mikko Rantanen",
+     "tag": "YV",
+     "ast": [
+      "J. Robertson",
+      "M. Heiskanen"
+     ],
+     "fin": true,
+     "clip": "6408995767112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "09:46",
+     "team": "UTA",
+     "who": "Logan Cooley",
+     "tag": "",
+     "ast": [
+      "Dmitri Simashev",
+      "D. Guenther"
+     ],
+     "fin": false,
+     "clip": "6408994793112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "10:55",
+     "team": "DAL",
+     "who": "Jason Robertson",
+     "tag": "",
+     "ast": [
+      "J. Benn",
+      "M. Heiskanen"
+     ],
+     "fin": false,
+     "clip": "6408996753112",
+     "gtd": 13
+    },
+    {
+     "p": "2",
+     "t": "12:33",
+     "team": "DAL",
+     "who": "Mikko Rantanen",
+     "tag": "YV",
+     "ast": [
+      "J. Robertson",
+      "M. Heiskanen"
+     ],
+     "fin": true,
+     "clip": "6408996866112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "14:02",
+     "team": "DAL",
+     "who": "Jason Robertson",
+     "tag": "",
+     "ast": [
+      "Esa Lindell",
+      "Nils Lundkvist"
+     ],
+     "fin": false,
+     "clip": "6408999154112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "18:34",
+     "team": "UTA",
+     "who": "Yegor Borikov",
+     "tag": "",
+     "ast": [
+      "A. Peeke",
+      "Z. Jones"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "19:36",
+     "team": "DAL",
+     "who": "Tyler Seguin",
+     "tag": "TM",
+     "ast": [
+      "M. Heiskanen",
+      "J. Hryckowian"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 4
+    }
+   ],
+   "goalies": "Sebastian Cossa (UTA) 21 torjuntaa · Jake Oettinger (DAL) 34 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Robertson",
+     "team": "DAL",
+     "pos": "L",
+     "goals": 2,
+     "assists": 2,
+     "points": 4,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "M. Rantanen",
+     "team": "DAL",
+     "pos": "R",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "M. Heiskanen",
+     "team": "DAL",
+     "pos": "D",
+     "goals": 1,
+     "assists": 4,
+     "points": 5,
+     "svp": null
+    }
+   ],
+   "venue": "American Airlines Center",
+   "finStats": [
+    {
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "UTA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "07:12"
+    },
+    {
+     "name": "A. Hyry",
+     "team": "DAL",
+     "opp": "UTA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 2,
+     "sog": 0,
+     "toi": "16:05"
+    },
+    {
+     "name": "M. Rantanen",
+     "team": "DAL",
+     "opp": "UTA",
+     "pos": "H",
+     "g": 2,
+     "a": 0,
+     "p": 2,
+     "pm": 0,
+     "sog": 3,
+     "toi": "19:39"
+    },
+    {
+     "name": "M. Heiskanen",
+     "team": "DAL",
+     "opp": "UTA",
+     "pos": "P",
+     "g": 1,
+     "a": 4,
+     "p": 5,
+     "pm": 3,
+     "sog": 3,
+     "toi": "24:03"
+    },
+    {
+     "name": "Esa Lindell",
+     "team": "DAL",
+     "opp": "UTA",
+     "pos": "P",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 2,
+     "sog": 1,
+     "toi": "23:07"
+    }
+   ],
+   "note": "Suomalaiset: Heiskanen 1+0, Rantanen 2+0, Lindell 0+1",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Sebastian Cossa (UTA) 21 torjuntaa · Jake Oettinger (DAL) 34 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Robertson",
+      "team": "DAL",
+      "pos": "L",
+      "goals": 2,
+      "assists": 2,
+      "points": 4,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "M. Rantanen",
+      "team": "DAL",
+      "pos": "R",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "M. Heiskanen",
+      "team": "DAL",
+      "pos": "D",
+      "goals": 1,
+      "assists": 4,
+      "points": 5,
+      "svp": null
+     }
+    ],
+    "venue": "American Airlines Center",
+    "finStats": [
+     {
+      "name": "R. Hintz",
+      "team": "DAL",
+      "opp": "UTA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "07:12"
+     },
+     {
+      "name": "A. Hyry",
+      "team": "DAL",
+      "opp": "UTA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 2,
+      "sog": 0,
+      "toi": "16:05"
+     },
+     {
+      "name": "M. Rantanen",
+      "team": "DAL",
+      "opp": "UTA",
+      "pos": "H",
+      "g": 2,
+      "a": 0,
+      "p": 2,
+      "pm": 0,
+      "sog": 3,
+      "toi": "19:39"
+     },
+     {
+      "name": "M. Heiskanen",
+      "team": "DAL",
+      "opp": "UTA",
+      "pos": "P",
+      "g": 1,
+      "a": 4,
+      "p": 5,
+      "pm": 3,
+      "sog": 3,
+      "toi": "24:03"
+     },
+     {
+      "name": "Esa Lindell",
+      "team": "DAL",
+      "opp": "UTA",
+      "pos": "P",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 2,
+      "sog": 1,
+      "toi": "23:07"
+     }
+    ]
+   }
   }
  }
 }
