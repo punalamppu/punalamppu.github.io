@@ -1804,6 +1804,181 @@
      }
     ]
    }
+  },
+  "2026020425": {
+   "id": 2026020425,
+   "away": "SJS",
+   "home": "COL",
+   "awayScore": 3,
+   "homeScore": 6,
+   "start": "2026-11-29T02:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "08:15",
+     "team": "COL",
+     "who": "Brock Nelson",
+     "tag": "",
+     "ast": [
+      "N. Juulsen",
+      "A. Lehkonen"
+     ],
+     "fin": false,
+     "clip": "6408994584112",
+     "gtd": 9
+    },
+    {
+     "p": "1",
+     "t": "11:48",
+     "team": "COL",
+     "who": "Brock Nelson",
+     "tag": "",
+     "ast": [
+      "T. Hughes"
+     ],
+     "fin": false,
+     "clip": "6408997626112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "07:17",
+     "team": "SJS",
+     "who": "Ivar Stenberg",
+     "tag": "",
+     "ast": [
+      "Macklin Celebrini",
+      "C. Graf"
+     ],
+     "fin": false,
+     "clip": "6408997694112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "16:04",
+     "team": "SJS",
+     "who": "Macklin Celebrini",
+     "tag": "",
+     "ast": [
+      "M. Kesselring",
+      "A. Gaudette"
+     ],
+     "fin": false,
+     "clip": "6408998011112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "03:52",
+     "team": "COL",
+     "who": "Parker Kelly",
+     "tag": "",
+     "ast": [
+      "B. Burns",
+      "T. Hughes"
+     ],
+     "fin": false,
+     "clip": "6408999281112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "07:17",
+     "team": "COL",
+     "who": "Brock Nelson",
+     "tag": "",
+     "ast": [
+      "S. Malinski",
+      "L. O'Connor"
+     ],
+     "fin": false,
+     "clip": "6408999584112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "09:25",
+     "team": "SJS",
+     "who": "Will Smith",
+     "tag": "",
+     "ast": [
+      "M. Marchment",
+      "T. Dellandrea"
+     ],
+     "fin": false,
+     "clip": "6408999201112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "14:33",
+     "team": "COL",
+     "who": "Jaden Schwartz",
+     "tag": "",
+     "ast": [
+      "P. Kelly"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "18:10",
+     "team": "COL",
+     "who": "Artturi Lehkonen",
+     "tag": "TM",
+     "ast": [
+      "Gabriel Landeskog",
+      "B. Nelson"
+     ],
+     "fin": true,
+     "clip": "",
+     "gtd": 18
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Ball Arena",
+   "finStats": [
+    {
+     "name": "A. Lehkonen",
+     "team": "COL",
+     "opp": "SJS",
+     "pos": "H",
+     "g": 1,
+     "a": 1,
+     "p": 2,
+     "pm": 3,
+     "sog": 4,
+     "toi": "19:59"
+    }
+   ],
+   "note": "Brock Nelson hattutemppu · Suomalaiset: Lehkonen 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Ball Arena",
+    "finStats": [
+     {
+      "name": "A. Lehkonen",
+      "team": "COL",
+      "opp": "SJS",
+      "pos": "H",
+      "g": 1,
+      "a": 1,
+      "p": 2,
+      "pm": 3,
+      "sog": 4,
+      "toi": "19:59"
+     }
+    ]
+   }
   }
- }
+ },
+ "clipTries": 1
 }
