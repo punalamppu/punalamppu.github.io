@@ -2261,6 +2261,208 @@
      }
     ]
    }
+  },
+  "2026020427": {
+   "id": 2026020427,
+   "away": "EDM",
+   "home": "SEA",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-11-29T03:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "15:36",
+     "team": "SEA",
+     "who": "Ryker Evans",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6408997887112",
+     "gtd": 5
+    },
+    {
+     "p": "1",
+     "t": "18:03",
+     "team": "SEA",
+     "who": "Matthew Wood",
+     "tag": "",
+     "ast": [
+      "F. Gaudreau",
+      "J. Mahura"
+     ],
+     "fin": false,
+     "clip": "6408999074112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "10:45",
+     "team": "EDM",
+     "who": "Connor McDavid",
+     "tag": "",
+     "ast": [
+      "E. Bouchard",
+      "M. Ekholm"
+     ],
+     "fin": false,
+     "clip": "6409000898112",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "19:50",
+     "team": "EDM",
+     "who": "Evan Bouchard",
+     "tag": "",
+     "ast": [
+      "L. Draisaitl"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 13
+    },
+    {
+     "p": "JA",
+     "t": "00:20",
+     "team": "EDM",
+     "who": "Leon Draisaitl",
+     "tag": "",
+     "ast": [
+      "E. Bouchard",
+      "C. McDavid"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 25
+    }
+   ],
+   "goalies": "Devon Levi (EDM) 19 torjuntaa · Joey Daccord (SEA) 25 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "L. Draisaitl",
+     "team": "EDM",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Joey Daccord",
+     "team": "SEA",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.893
+    },
+    {
+     "star": 3,
+     "name": "M. Wood",
+     "team": "SEA",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Climate Pledge Arena",
+   "finStats": [
+    {
+     "name": "K. Kapanen",
+     "team": "EDM",
+     "opp": "SEA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "18:32"
+    },
+    {
+     "name": "K. Kakko",
+     "team": "SEA",
+     "opp": "EDM",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 2,
+     "toi": "19:55"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Devon Levi (EDM) 19 torjuntaa · Joey Daccord (SEA) 25 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "L. Draisaitl",
+      "team": "EDM",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Joey Daccord",
+      "team": "SEA",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.893
+     },
+     {
+      "star": 3,
+      "name": "M. Wood",
+      "team": "SEA",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Climate Pledge Arena",
+    "finStats": [
+     {
+      "name": "K. Kapanen",
+      "team": "EDM",
+      "opp": "SEA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "18:32"
+     },
+     {
+      "name": "K. Kakko",
+      "team": "SEA",
+      "opp": "EDM",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 2,
+      "toi": "19:55"
+     }
+    ]
+   }
   }
  },
  "clipTries": 2
