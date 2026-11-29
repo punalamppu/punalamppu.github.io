@@ -1267,6 +1267,184 @@
      }
     ]
    }
+  },
+  "2026020423": {
+   "id": 2026020423,
+   "away": "NYI",
+   "home": "PHI",
+   "awayScore": 2,
+   "homeScore": 1,
+   "start": "2026-11-29T00:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "02:28",
+     "team": "NYI",
+     "who": "Matias Maccelli",
+     "tag": "",
+     "ast": [
+      "B. Hutton",
+      "E. Heineman"
+     ],
+     "fin": true,
+     "clip": "6408994840112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "13:30",
+     "team": "NYI",
+     "who": "Brayden Schenn",
+     "tag": "",
+     "ast": [
+      "M. Barzal",
+      "S. Holmstrom"
+     ],
+     "fin": false,
+     "clip": "6408996223112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "16:20",
+     "team": "PHI",
+     "who": "Cam York",
+     "tag": "",
+     "ast": [
+      "T. Zegras",
+      "Denver Barkey"
+     ],
+     "fin": false,
+     "clip": "6408996504112",
+     "gtd": 3
+    }
+   ],
+   "goalies": "Ilja Sorokin (NYI) 21 torjuntaa · Joseph Woll (PHI) 24 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Ilja Sorokin",
+     "team": "NYI",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.955
+    },
+    {
+     "star": 2,
+     "name": "Joseph Woll",
+     "team": "PHI",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.923
+    },
+    {
+     "star": 3,
+     "name": "M. Maccelli",
+     "team": "NYI",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Xfinity Mobile Arena",
+   "finStats": [
+    {
+     "name": "M. Maccelli",
+     "team": "NYI",
+     "opp": "PHI",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 1,
+     "sog": 4,
+     "toi": "15:34"
+    },
+    {
+     "name": "R. Ristolainen",
+     "team": "PHI",
+     "opp": "NYI",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "20:38"
+    }
+   ],
+   "note": "Suomalaiset: Maccelli 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Ilja Sorokin (NYI) 21 torjuntaa · Joseph Woll (PHI) 24 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Ilja Sorokin",
+      "team": "NYI",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.955
+     },
+     {
+      "star": 2,
+      "name": "Joseph Woll",
+      "team": "PHI",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.923
+     },
+     {
+      "star": 3,
+      "name": "M. Maccelli",
+      "team": "NYI",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Xfinity Mobile Arena",
+    "finStats": [
+     {
+      "name": "M. Maccelli",
+      "team": "NYI",
+      "opp": "PHI",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 1,
+      "sog": 4,
+      "toi": "15:34"
+     },
+     {
+      "name": "R. Ristolainen",
+      "team": "PHI",
+      "opp": "NYI",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "20:38"
+     }
+    ]
+   }
   }
  }
 }
