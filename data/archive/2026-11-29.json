@@ -180,6 +180,211 @@
      }
     ]
    }
+  },
+  "2026020429": {
+   "id": 2026020429,
+   "away": "VAN",
+   "home": "BOS",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-11-29T22:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "02:47",
+     "team": "BOS",
+     "who": "Pavel Zacha",
+     "tag": "YV",
+     "ast": [
+      "M. Geekie",
+      "M. Lohrei"
+     ],
+     "fin": false,
+     "clip": "6409018681112",
+     "gtd": 7
+    },
+    {
+     "p": "1",
+     "t": "08:10",
+     "team": "BOS",
+     "who": "JJ Peterka",
+     "tag": "",
+     "ast": [
+      "P. Zacha",
+      "N. Zadorov"
+     ],
+     "fin": false,
+     "clip": "6409020151112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "05:15",
+     "team": "VAN",
+     "who": "Zeev Buium",
+     "tag": "",
+     "ast": [
+      "L. Schenn",
+      "M. Rossi"
+     ],
+     "fin": false,
+     "clip": "6409020881112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "06:12",
+     "team": "VAN",
+     "who": "Marco Rossi",
+     "tag": "",
+     "ast": [
+      "B. Boeser",
+      "Z. Buium"
+     ],
+     "fin": false,
+     "clip": "6409020884112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "10:03",
+     "team": "BOS",
+     "who": "James Hagens",
+     "tag": "",
+     "ast": [
+      "T. Jeannot"
+     ],
+     "fin": false,
+     "clip": "6409022402112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "17:41",
+     "team": "VAN",
+     "who": "Liam Öhgren",
+     "tag": "YV",
+     "ast": [
+      "J. DeBrusk",
+      "F. Hronek"
+     ],
+     "fin": false,
+     "clip": "6409022714112",
+     "gtd": 7
+    },
+    {
+     "p": "JA",
+     "t": "02:47",
+     "team": "BOS",
+     "who": "Morgan Geekie",
+     "tag": "YV",
+     "ast": [
+      "JJ Peterka",
+      "C. McAvoy"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 7
+    }
+   ],
+   "goalies": "Leevi Meriläinen (VAN) 34 torjuntaa · Michael Dipietro (BOS) 20 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "M. Geekie",
+     "team": "BOS",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "P. Zacha",
+     "team": "BOS",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "JJ Peterka",
+     "team": "BOS",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "TD Garden",
+   "finStats": [
+    {
+     "name": "Leevi Meriläinen",
+     "team": "VAN",
+     "opp": "BOS",
+     "pos": "MV",
+     "saves": 34,
+     "shots": 38,
+     "dec": "O",
+     "toi": "61:48"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Leevi Meriläinen (VAN) 34 torjuntaa · Michael Dipietro (BOS) 20 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "M. Geekie",
+      "team": "BOS",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "P. Zacha",
+      "team": "BOS",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "JJ Peterka",
+      "team": "BOS",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "TD Garden",
+    "finStats": [
+     {
+      "name": "Leevi Meriläinen",
+      "team": "VAN",
+      "opp": "BOS",
+      "pos": "MV",
+      "saves": 34,
+      "shots": 38,
+      "dec": "O",
+      "toi": "61:48"
+     }
+    ]
+   }
   }
  }
 }
