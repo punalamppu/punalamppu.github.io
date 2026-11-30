@@ -1,0 +1,207 @@
+{
+ "gameDate": "2026-11-30",
+ "games": {
+  "2026020430": {
+   "id": 2026020430,
+   "away": "OTT",
+   "home": "NSH",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-11-30T18:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "06:17",
+     "team": "NSH",
+     "who": "Steven Stamkos",
+     "tag": "",
+     "ast": [
+      "R. O'Reilly",
+      "M. Bourque"
+     ],
+     "fin": false,
+     "clip": "6409048809112",
+     "gtd": 14
+    },
+    {
+     "p": "2",
+     "t": "08:10",
+     "team": "NSH",
+     "who": "Brady Skjei",
+     "tag": "",
+     "ast": [
+      "S. Stamkos",
+      "M. Bourque"
+     ],
+     "fin": false,
+     "clip": "6409051013112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "14:41",
+     "team": "OTT",
+     "who": "Philip Tomasino",
+     "tag": "",
+     "ast": [
+      "A. Zub",
+      "S. Pinto"
+     ],
+     "fin": false,
+     "clip": "6409052652112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "15:34",
+     "team": "OTT",
+     "who": "Tim Stützle",
+     "tag": "",
+     "ast": [
+      "D. Cozens",
+      "Fabian Zetterlund"
+     ],
+     "fin": false,
+     "clip": "6409052605112",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "18:37",
+     "team": "OTT",
+     "who": "Nikolas Matinpalo",
+     "tag": "",
+     "ast": [
+      "T. Kleven",
+      "S. Pinto"
+     ],
+     "fin": true,
+     "clip": "6409053844112",
+     "gtd": 1
+    }
+   ],
+   "goalies": "Linus Ullmark (OTT) 26 torjuntaa · Juuse Saros (NSH) 27 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "N. Matinpalo",
+     "team": "OTT",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "T. Stützle",
+     "team": "OTT",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "S. Stamkos",
+     "team": "NSH",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Bridgestone Arena",
+   "finStats": [
+    {
+     "name": "N. Matinpalo",
+     "team": "OTT",
+     "opp": "NSH",
+     "pos": "P",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": -1,
+     "sog": 1,
+     "toi": "16:23"
+    },
+    {
+     "name": "Juuse Saros",
+     "team": "NSH",
+     "opp": "OTT",
+     "pos": "MV",
+     "saves": 27,
+     "shots": 30,
+     "dec": "L",
+     "toi": "58:30"
+    }
+   ],
+   "note": "Suomalaiset: Matinpalo 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Linus Ullmark (OTT) 26 torjuntaa · Juuse Saros (NSH) 27 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "N. Matinpalo",
+      "team": "OTT",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "T. Stützle",
+      "team": "OTT",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "S. Stamkos",
+      "team": "NSH",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Bridgestone Arena",
+    "finStats": [
+     {
+      "name": "N. Matinpalo",
+      "team": "OTT",
+      "opp": "NSH",
+      "pos": "P",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": -1,
+      "sog": 1,
+      "toi": "16:23"
+     },
+     {
+      "name": "Juuse Saros",
+      "team": "NSH",
+      "opp": "OTT",
+      "pos": "MV",
+      "saves": 27,
+      "shots": 30,
+      "dec": "L",
+      "toi": "58:30"
+     }
+    ]
+   }
+  }
+ }
+}
