@@ -39,10 +39,10 @@
     "points": 23,
     "powerPlayGoals": 3,
     "powerPlayPoints": 5,
-    "shootingPctg": 0.195652,
+    "shootingPctg": 0.191489,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 46
+    "shots": 47
    },
    "career": {
     "assists": 245,
@@ -115,7 +115,7 @@
    "powerPlayGoals": 0,
    "shifts": 11,
    "shorthandedGoals": 0,
-   "shots": 1,
+   "shots": 2,
    "teamAbbrev": "DAL",
    "toi": "7:12"
   },
@@ -673,10 +673,10 @@
    "powerPlayPoints": 5,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.195652,
+   "shootingPctg": 0.191489,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 46,
+   "shots": 47,
    "teamCommonName": {
     "default": "Stars"
    },
@@ -832,7 +832,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-11-30",
+ "_fetched": "2026-12-01",
  "gameLog": [
   [
    "2026-10-02",

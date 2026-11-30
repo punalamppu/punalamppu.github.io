@@ -52,41 +52,41 @@
     "shots": 18
    },
    "career": {
-    "assists": 374,
+    "assists": 375,
     "gameWinningGoals": 24,
-    "gamesPlayed": 849,
-    "goals": 186,
+    "gamesPlayed": 850,
+    "goals": 188,
     "otGoals": 2,
     "pim": 148,
-    "plusMinus": 46,
-    "points": 560,
-    "powerPlayGoals": 61,
-    "powerPlayPoints": 196,
-    "shootingPctg": 0.1119,
+    "plusMinus": 47,
+    "points": 563,
+    "powerPlayGoals": 62,
+    "powerPlayPoints": 197,
+    "shootingPctg": 0.11289999999999999,
     "shorthandedGoals": 8,
     "shorthandedPoints": 23,
-    "shots": 1662
+    "shots": 1664
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 374,
+   "assists": 375,
    "avgToi": "16:51",
    "faceoffWinningPctg": 0.4451,
    "gameWinningGoals": 24,
-   "gamesPlayed": 849,
-   "goals": 186,
+   "gamesPlayed": 850,
+   "goals": 188,
    "otGoals": 2,
    "pim": 148,
-   "plusMinus": 46,
-   "points": 560,
-   "powerPlayGoals": 61,
-   "powerPlayPoints": 196,
-   "shootingPctg": 0.1119,
+   "plusMinus": 47,
+   "points": 563,
+   "powerPlayGoals": 62,
+   "powerPlayPoints": 197,
+   "shootingPctg": 0.11289999999999999,
    "shorthandedGoals": 8,
    "shorthandedPoints": 23,
-   "shots": 1662
+   "shots": 1664
   },
   "playoffs": {
    "assists": 27,
@@ -124,7 +124,7 @@
    "shorthandedGoals": 0,
    "shots": 2,
    "teamAbbrev": "CHI",
-   "toi": "18:52"
+   "toi": "18:53"
   },
   {
    "assists": 0,
@@ -1050,7 +1050,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-11-30",
+ "_fetched": "2026-12-01",
  "gameLog": [
   [
    "2026-10-01",
