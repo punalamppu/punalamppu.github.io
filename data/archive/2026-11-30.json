@@ -1056,6 +1056,105 @@
      }
     ]
    }
+  },
+  "2026020435": {
+   "id": 2026020435,
+   "away": "MTL",
+   "home": "UTA",
+   "awayScore": 0,
+   "homeScore": 1,
+   "start": "2026-12-01T02:30:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "JA",
+     "t": "03:52",
+     "team": "UTA",
+     "who": "Vincent Trocheck",
+     "tag": "",
+     "ast": [
+      "D. Guenther"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 7
+    }
+   ],
+   "goalies": "Jacob Fowler (MTL) 20 torjuntaa · Karel Vejmelka (UTA) 31 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Karel Vejmelka",
+     "team": "UTA",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 1.0
+    },
+    {
+     "star": 2,
+     "name": "V. Trocheck",
+     "team": "UTA",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "D. Guenther",
+     "team": "UTA",
+     "pos": "R",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Delta Center",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Jacob Fowler (MTL) 20 torjuntaa · Karel Vejmelka (UTA) 31 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Karel Vejmelka",
+      "team": "UTA",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 1.0
+     },
+     {
+      "star": 2,
+      "name": "V. Trocheck",
+      "team": "UTA",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "D. Guenther",
+      "team": "UTA",
+      "pos": "R",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Delta Center",
+    "finStats": []
+   }
   }
  }
 }
