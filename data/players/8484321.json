@@ -34,46 +34,46 @@
     "points": 4,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.05,
+    "shootingPctg": 0.047619,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 20
+    "shots": 21
    },
    "career": {
     "assists": 11,
-    "gameWinningGoals": 0,
-    "gamesPlayed": 120,
-    "goals": 1,
+    "gameWinningGoals": 1,
+    "gamesPlayed": 121,
+    "goals": 2,
     "otGoals": 0,
     "pim": 50,
-    "plusMinus": 0,
-    "points": 12,
+    "plusMinus": -1,
+    "points": 13,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.009899999999999999,
+    "shootingPctg": 0.0194,
     "shorthandedGoals": 0,
     "shorthandedPoints": 1,
-    "shots": 101
+    "shots": 103
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 11,
-   "avgToi": "14:09",
-   "gameWinningGoals": 0,
-   "gamesPlayed": 120,
-   "goals": 1,
+   "avgToi": "14:10",
+   "gameWinningGoals": 1,
+   "gamesPlayed": 121,
+   "goals": 2,
    "otGoals": 0,
    "pim": 50,
-   "plusMinus": 0,
-   "points": 12,
+   "plusMinus": -1,
+   "points": 13,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
-   "shootingPctg": 0.009899999999999999,
+   "shootingPctg": 0.0194,
    "shorthandedGoals": 0,
    "shorthandedPoints": 1,
-   "shots": 101
+   "shots": 103
   },
   "playoffs": {
    "assists": 0,
@@ -108,7 +108,7 @@
    "powerPlayGoals": 0,
    "shifts": 20,
    "shorthandedGoals": 0,
-   "shots": 1,
+   "shots": 2,
    "teamAbbrev": "OTT",
    "toi": "16:23"
   },
@@ -374,10 +374,10 @@
    "powerPlayPoints": 0,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.05,
+   "shootingPctg": 0.047619,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 20,
+   "shots": 21,
    "teamCommonName": {
     "default": "Senators",
     "fr": "Sénateurs"
@@ -584,7 +584,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-01",
+ "_fetched": "2026-12-02",
  "gameLog": [
   [
    "2026-10-03",

@@ -36,57 +36,57 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "assists": 7,
+    "assists": 8,
     "gameWinningGoals": 1,
-    "gamesPlayed": 23,
+    "gamesPlayed": 24,
     "goals": 4,
     "otGoals": 0,
     "pim": 4,
-    "plusMinus": -7,
-    "points": 11,
+    "plusMinus": -5,
+    "points": 12,
     "powerPlayGoals": 1,
     "powerPlayPoints": 3,
-    "shootingPctg": 0.222222,
+    "shootingPctg": 0.210526,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 18
+    "shots": 19
    },
    "career": {
-    "assists": 375,
+    "assists": 376,
     "gameWinningGoals": 24,
-    "gamesPlayed": 850,
+    "gamesPlayed": 851,
     "goals": 188,
     "otGoals": 2,
     "pim": 148,
-    "plusMinus": 47,
-    "points": 563,
+    "plusMinus": 49,
+    "points": 564,
     "powerPlayGoals": 62,
     "powerPlayPoints": 197,
     "shootingPctg": 0.11289999999999999,
     "shorthandedGoals": 8,
     "shorthandedPoints": 23,
-    "shots": 1664
+    "shots": 1665
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 375,
+   "assists": 376,
    "avgToi": "16:51",
    "faceoffWinningPctg": 0.4451,
    "gameWinningGoals": 24,
-   "gamesPlayed": 850,
+   "gamesPlayed": 851,
    "goals": 188,
    "otGoals": 2,
    "pim": 148,
-   "plusMinus": 47,
-   "points": 563,
+   "plusMinus": 49,
+   "points": 564,
    "powerPlayGoals": 62,
    "powerPlayPoints": 197,
    "shootingPctg": 0.11289999999999999,
    "shorthandedGoals": 8,
    "shorthandedPoints": 23,
-   "shots": 1664
+   "shots": 1665
   },
   "playoffs": {
    "assists": 27,
@@ -108,6 +108,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 1,
+   "gameDate": "2026-11-30",
+   "gameId": 2026020434,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "WPG",
+   "pim": 0,
+   "plusMinus": 2,
+   "points": 1,
+   "powerPlayGoals": 0,
+   "shifts": 24,
+   "shorthandedGoals": 0,
+   "shots": 1,
+   "teamAbbrev": "CHI",
+   "toi": "16:15"
+  },
   {
    "assists": 1,
    "gameDate": "2026-11-29",
@@ -179,24 +197,6 @@
    "shots": 2,
    "teamAbbrev": "CHI",
    "toi": "16:35"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-11-21",
-   "gameId": 2026020360,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "CGY",
-   "pim": 0,
-   "plusMinus": -1,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 22,
-   "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "CHI",
-   "toi": "13:29"
   }
  ],
  "isActive": true,
@@ -895,26 +895,26 @@
    }
   },
   {
-   "assists": 7,
-   "avgToi": "14:55",
+   "assists": 8,
+   "avgToi": "14:58",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 1,
-   "gamesPlayed": 23,
+   "gamesPlayed": 24,
    "goals": 4,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
    "pim": 4,
-   "plusMinus": -7,
-   "points": 11,
+   "plusMinus": -5,
+   "points": 12,
    "powerPlayGoals": 1,
    "powerPlayPoints": 3,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.222222,
+   "shootingPctg": 0.210526,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 18,
+   "shots": 19,
    "teamCommonName": {
     "default": "Blackhawks"
    },
@@ -1050,7 +1050,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-01",
+ "_fetched": "2026-12-02",
  "gameLog": [
   [
    "2026-10-01",

@@ -55,10 +55,10 @@
     "points": 444,
     "powerPlayGoals": 54,
     "powerPlayPoints": 146,
-    "shootingPctg": 0.1628,
+    "shootingPctg": 0.16269999999999998,
     "shorthandedGoals": 12,
     "shorthandedPoints": 15,
-    "shots": 1222
+    "shots": 1223
    }
   }
  },
@@ -76,10 +76,10 @@
    "points": 444,
    "powerPlayGoals": 54,
    "powerPlayPoints": 146,
-   "shootingPctg": 0.1628,
+   "shootingPctg": 0.16269999999999998,
    "shorthandedGoals": 12,
    "shorthandedPoints": 15,
-   "shots": 1222
+   "shots": 1223
   },
   "playoffs": {
    "assists": 42,
@@ -832,7 +832,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-01",
+ "_fetched": "2026-12-02",
  "gameLog": [
   [
    "2026-10-02",

@@ -33,7 +33,7 @@
     "goalsAgainstAvg": 2.56507,
     "losses": 5,
     "otLosses": 5,
-    "savePctg": 0.913265,
+    "savePctg": 0.913413,
     "shutouts": 1,
     "wins": 9
    },
@@ -42,7 +42,7 @@
     "goalsAgainstAvg": 2.733588,
     "losses": 177,
     "otLosses": 51,
-    "savePctg": 0.911775,
+    "savePctg": 0.911781,
     "shutouts": 28,
     "wins": 239
    }
@@ -59,8 +59,8 @@
    "losses": 177,
    "otLosses": 51,
    "pim": 10,
-   "savePctg": 0.911775,
-   "shotsAgainst": 14463,
+   "savePctg": 0.911781,
+   "shotsAgainst": 14464,
    "shutouts": 28,
    "timeOnIce": "28029:05",
    "wins": 239
@@ -93,8 +93,8 @@
    "homeRoadFlag": "H",
    "opponentAbbrev": "OTT",
    "penaltyMins": 0,
-   "savePctg": 0.9,
-   "shotsAgainst": 30,
+   "savePctg": 0.903226,
+   "shotsAgainst": 31,
    "teamAbbrev": "NSH",
    "toi": "58:30"
   },
@@ -678,10 +678,10 @@
    "losses": 5,
    "otLosses": 5,
    "pim": 0,
-   "savePctg": 0.913265,
+   "savePctg": 0.913413,
    "season": 20262027,
    "sequence": 1,
-   "shotsAgainst": 588,
+   "shotsAgainst": 589,
    "shutouts": 1,
    "teamCommonName": {
     "default": "Predators"
@@ -810,7 +810,7 @@
    "sv": 0.906
   }
  ],
- "_fetched": "2026-12-01",
+ "_fetched": "2026-12-02",
  "gameLog": [
   [
    "2026-10-01",
