@@ -381,7 +381,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/cbj-at-pit-recap-6409068511112",
    "videoId": "",
    "details": {
     "goalies": "Cam Talbot (CBJ) 22 torjuntaa · Sergei Murashov (PIT) 24 torjuntaa",
@@ -442,6 +442,255 @@
       "pm": -1,
       "sog": 0,
       "toi": "12:35"
+     }
+    ]
+   }
+  },
+  "2026020431": {
+   "id": 2026020431,
+   "away": "CAR",
+   "home": "NYR",
+   "awayScore": 5,
+   "homeScore": 0,
+   "start": "2026-12-01T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:00",
+     "team": "CAR",
+     "who": "Jackson Blake",
+     "tag": "",
+     "ast": [
+      "M. Jankowski",
+      "Taylor Hall"
+     ],
+     "fin": false,
+     "clip": "6409062795112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "17:57",
+     "team": "CAR",
+     "who": "Mark Jankowski",
+     "tag": "YV",
+     "ast": [
+      "Taylor Hall",
+      "S. Jarvis"
+     ],
+     "fin": false,
+     "clip": "6409067360112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "03:52",
+     "team": "CAR",
+     "who": "Sebastian Aho",
+     "tag": "YV",
+     "ast": [
+      "S. Jarvis",
+      "S. Gostisbehere"
+     ],
+     "fin": true,
+     "clip": "6409067796112",
+     "gtd": 15
+    },
+    {
+     "p": "3",
+     "t": "05:11",
+     "team": "CAR",
+     "who": "Sean Walker",
+     "tag": "",
+     "ast": [
+      "Taylor Hall"
+     ],
+     "fin": false,
+     "clip": "6409068381112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "06:14",
+     "team": "CAR",
+     "who": "Jordan Staal",
+     "tag": "",
+     "ast": [
+      "J. Martinook",
+      "S. Jarvis"
+     ],
+     "fin": false,
+     "clip": "6409069544112",
+     "gtd": 1
+    }
+   ],
+   "goalies": "Brandon Bussi (CAR) 29 torjuntaa · Joonas Korpisalo (NYR) 30 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "M. Jankowski",
+     "team": "CAR",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Taylor Hall",
+     "team": "CAR",
+     "pos": "L",
+     "goals": 0,
+     "assists": 3,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Brandon Bussi",
+     "team": "CAR",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 1.0
+    }
+   ],
+   "venue": "Madison Square Garden",
+   "finStats": [
+    {
+     "name": "Sebastian Aho",
+     "team": "CAR",
+     "opp": "NYR",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 0,
+     "sog": 2,
+     "toi": "19:27"
+    },
+    {
+     "name": "J. Kotkaniemi",
+     "team": "CAR",
+     "opp": "NYR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "13:54"
+    },
+    {
+     "name": "E. Tolvanen",
+     "team": "NYR",
+     "opp": "CAR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 0,
+     "toi": "10:30"
+    },
+    {
+     "name": "Joonas Korpisalo",
+     "team": "NYR",
+     "opp": "CAR",
+     "pos": "MV",
+     "saves": 30,
+     "shots": 35,
+     "dec": "L",
+     "toi": "60:00"
+    }
+   ],
+   "note": "Suomalaiset: Aho 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Brandon Bussi (CAR) 29 torjuntaa · Joonas Korpisalo (NYR) 30 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "M. Jankowski",
+      "team": "CAR",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Taylor Hall",
+      "team": "CAR",
+      "pos": "L",
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Brandon Bussi",
+      "team": "CAR",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 1.0
+     }
+    ],
+    "venue": "Madison Square Garden",
+    "finStats": [
+     {
+      "name": "Sebastian Aho",
+      "team": "CAR",
+      "opp": "NYR",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 0,
+      "sog": 2,
+      "toi": "19:27"
+     },
+     {
+      "name": "J. Kotkaniemi",
+      "team": "CAR",
+      "opp": "NYR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "13:54"
+     },
+     {
+      "name": "E. Tolvanen",
+      "team": "NYR",
+      "opp": "CAR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 0,
+      "toi": "10:30"
+     },
+     {
+      "name": "Joonas Korpisalo",
+      "team": "NYR",
+      "opp": "CAR",
+      "pos": "MV",
+      "saves": 30,
+      "shots": 35,
+      "dec": "L",
+      "toi": "60:00"
      }
     ]
    }
