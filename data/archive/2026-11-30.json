@@ -694,6 +694,368 @@
      }
     ]
    }
+  },
+  "2026020433": {
+   "id": 2026020433,
+   "away": "PHI",
+   "home": "TOR",
+   "awayScore": 2,
+   "homeScore": 3,
+   "start": "2026-12-01T00:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:13",
+     "team": "PHI",
+     "who": "Travis Konecny",
+     "tag": "",
+     "ast": [
+      "T. Sanheim",
+      "T. Foerster"
+     ],
+     "fin": false,
+     "clip": "6409063629112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "05:04",
+     "team": "TOR",
+     "who": "Nick Paul",
+     "tag": "",
+     "ast": [
+      "T. Stecher",
+      "A. Matthews"
+     ],
+     "fin": false,
+     "clip": "6409066665112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "17:49",
+     "team": "TOR",
+     "who": "Jack Roslovic",
+     "tag": "",
+     "ast": [
+      "J. McCabe"
+     ],
+     "fin": false,
+     "clip": "6409066596112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "02:53",
+     "team": "TOR",
+     "who": "Gavin McKenna",
+     "tag": "YV",
+     "ast": [
+      "A. Matthews",
+      "D. Raddysh"
+     ],
+     "fin": false,
+     "clip": "6409069951112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "03:48",
+     "team": "PHI",
+     "who": "Matvei Mitškov",
+     "tag": "",
+     "ast": [
+      "J. Drysdale",
+      "Dan Vladar"
+     ],
+     "fin": false,
+     "clip": "6409070552112",
+     "gtd": 12
+    }
+   ],
+   "goalies": "Dan Vladar (PHI) 29 torjuntaa · Anthony Stolarz (TOR) 19 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "G. McKenna",
+     "team": "TOR",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "A. Matthews",
+     "team": "TOR",
+     "pos": "C",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Dan Vladar",
+     "team": "PHI",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.906
+    }
+   ],
+   "venue": "Scotiabank Arena",
+   "finStats": [
+    {
+     "name": "R. Ristolainen",
+     "team": "PHI",
+     "opp": "TOR",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "18:56"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Dan Vladar (PHI) 29 torjuntaa · Anthony Stolarz (TOR) 19 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "G. McKenna",
+      "team": "TOR",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "A. Matthews",
+      "team": "TOR",
+      "pos": "C",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Dan Vladar",
+      "team": "PHI",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.906
+     }
+    ],
+    "venue": "Scotiabank Arena",
+    "finStats": [
+     {
+      "name": "R. Ristolainen",
+      "team": "PHI",
+      "opp": "TOR",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "18:56"
+     }
+    ]
+   }
+  },
+  "2026020434": {
+   "id": 2026020434,
+   "away": "CHI",
+   "home": "WPG",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-12-01T00:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "07:41",
+     "team": "WPG",
+     "who": "Neal Pionk",
+     "tag": "",
+     "ast": [
+      "G. Vilardi",
+      "M. Scheifele"
+     ],
+     "fin": false,
+     "clip": "6409064808112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "12:22",
+     "team": "CHI",
+     "who": "Wyatt Kaiser",
+     "tag": "",
+     "ast": [
+      "R. Kantserov",
+      "A. Frondell"
+     ],
+     "fin": false,
+     "clip": "6409066789112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "13:33",
+     "team": "WPG",
+     "who": "Dawson Mercer",
+     "tag": "",
+     "ast": [
+      "C. Perfetti"
+     ],
+     "fin": false,
+     "clip": "6409066588112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "18:18",
+     "team": "CHI",
+     "who": "Andrew Mangiapane",
+     "tag": "YV",
+     "ast": [
+      "Ryan Greene",
+      "W. Kaiser"
+     ],
+     "fin": false,
+     "clip": "6409068063112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "02:46",
+     "team": "CHI",
+     "who": "Anton Frondell",
+     "tag": "",
+     "ast": [
+      "T. Teräväinen",
+      "R. Kantserov"
+     ],
+     "fin": false,
+     "clip": "6409070456112",
+     "gtd": 5
+    }
+   ],
+   "goalies": "Drew Commesso (CHI) 24 torjuntaa · Stuart Skinner (WPG) 13 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Frondell",
+     "team": "CHI",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "W. Kaiser",
+     "team": "CHI",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "N. Pionk",
+     "team": "WPG",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Canada Life Centre",
+   "finStats": [
+    {
+     "name": "T. Teräväinen",
+     "team": "CHI",
+     "opp": "WPG",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 2,
+     "sog": 1,
+     "toi": "16:15"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Drew Commesso (CHI) 24 torjuntaa · Stuart Skinner (WPG) 13 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Frondell",
+      "team": "CHI",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "W. Kaiser",
+      "team": "CHI",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "N. Pionk",
+      "team": "WPG",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Canada Life Centre",
+    "finStats": [
+     {
+      "name": "T. Teräväinen",
+      "team": "CHI",
+      "opp": "WPG",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 2,
+      "sog": 1,
+      "toi": "16:15"
+     }
+    ]
+   }
   }
  }
 }
