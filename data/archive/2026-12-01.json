@@ -615,6 +615,186 @@
      }
     ]
    }
+  },
+  "2026020437": {
+   "id": 2026020437,
+   "away": "SJS",
+   "home": "NJD",
+   "awayScore": 2,
+   "homeScore": 5,
+   "start": "2026-12-02T00:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "02:24",
+     "team": "NJD",
+     "who": "Cody Glass",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409122380112",
+     "gtd": 3
+    },
+    {
+     "p": "1",
+     "t": "05:37",
+     "team": "NJD",
+     "who": "Connor Brown",
+     "tag": "YV",
+     "ast": [
+      "N. Hischier",
+      "J. Bratt"
+     ],
+     "fin": false,
+     "clip": "6409122004112",
+     "gtd": 9
+    },
+    {
+     "p": "1",
+     "t": "06:32",
+     "team": "SJS",
+     "who": "Macklin Celebrini",
+     "tag": "",
+     "ast": [
+      "I. Stenberg"
+     ],
+     "fin": false,
+     "clip": "6409122519112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "09:17",
+     "team": "NJD",
+     "who": "Timo Meier",
+     "tag": "YV",
+     "ast": [
+      "D. Hamilton",
+      "L. Evangelista"
+     ],
+     "fin": false,
+     "clip": "6409121629112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "14:43",
+     "team": "NJD",
+     "who": "Nico Hischier",
+     "tag": "YV",
+     "ast": [
+      "C. Brown",
+      "J. Hughes"
+     ],
+     "fin": false,
+     "clip": "6409124565112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "13:35",
+     "team": "SJS",
+     "who": "Alexander Wennberg",
+     "tag": "YV",
+     "ast": [
+      "I. Stenberg",
+      "W. Smith"
+     ],
+     "fin": false,
+     "clip": "6409126698112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "19:00",
+     "team": "NJD",
+     "who": "Stefan Noesen",
+     "tag": "TM",
+     "ast": [
+      "L. Evangelista",
+      "J. Siegenthaler"
+     ],
+     "fin": false,
+     "clip": "6409127192112",
+     "gtd": 3
+    }
+   ],
+   "goalies": "Yaroslav Askarov (SJS) 29 torjuntaa · Connor Hellebuyck (NJD) 20 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "N. Hischier",
+     "team": "NJD",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "C. Brown",
+     "team": "NJD",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "T. Meier",
+     "team": "NJD",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Prudential Center",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Yaroslav Askarov (SJS) 29 torjuntaa · Connor Hellebuyck (NJD) 20 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "N. Hischier",
+      "team": "NJD",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "C. Brown",
+      "team": "NJD",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "T. Meier",
+      "team": "NJD",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Prudential Center",
+    "finStats": []
+   }
   }
  }
 }
