@@ -57,7 +57,7 @@
      "tag": "TM",
      "ast": [
       "R. Strome",
-      "Martin Pospisil"
+      "M. Pospisil"
      ],
      "fin": false,
      "clip": "6409128351112",
@@ -1706,6 +1706,225 @@
       "pm": -2,
       "sog": 1,
       "toi": "26:17"
+     }
+    ]
+   }
+  },
+  "2026020444": {
+   "id": 2026020444,
+   "away": "VGK",
+   "home": "LAK",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-02T03:00:00Z",
+   "final": "VL",
+   "goals": [
+    {
+     "p": "1",
+     "t": "16:05",
+     "team": "VGK",
+     "who": "William Karlsson",
+     "tag": "",
+     "ast": [
+      "I. Barbashev",
+      "T. Hertl"
+     ],
+     "fin": false,
+     "clip": "6409131147112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "04:13",
+     "team": "LAK",
+     "who": "Alex Laferriere",
+     "tag": "",
+     "ast": [
+      "A. Kempe",
+      "A. Panarin"
+     ],
+     "fin": false,
+     "clip": "6409131989112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "10:22",
+     "team": "LAK",
+     "who": "Scott Laughton",
+     "tag": "",
+     "ast": [
+      "J. Armia"
+     ],
+     "fin": false,
+     "clip": "6409131905112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "01:30",
+     "team": "LAK",
+     "who": "Quinton Byfield",
+     "tag": "YV",
+     "ast": [
+      "B. Clarke",
+      "A. Laferriere"
+     ],
+     "fin": false,
+     "clip": "6409132941112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "07:09",
+     "team": "VGK",
+     "who": "Victor Olofsson",
+     "tag": "YV",
+     "ast": [
+      "T. Hertl",
+      "M. Marner"
+     ],
+     "fin": false,
+     "clip": "6409133732112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "10:00",
+     "team": "VGK",
+     "who": "William Karlsson",
+     "tag": "",
+     "ast": [
+      "D. Coghlan",
+      "R. Andersson"
+     ],
+     "fin": false,
+     "clip": "6409133844112",
+     "gtd": 11
+    }
+   ],
+   "goalies": "Carter Hart (VGK) 26 torjuntaa · Darcy Kuemper (LAK) 22 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Laferriere",
+     "team": "LAK",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "William Karlsson",
+     "team": "VGK",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "S. Laughton",
+     "team": "LAK",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Crypto.com Arena",
+   "finStats": [
+    {
+     "name": "J. Armia",
+     "team": "LAK",
+     "opp": "VGK",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 2,
+     "toi": "12:27"
+    },
+    {
+     "name": "Erik Haula",
+     "team": "LAK",
+     "opp": "VGK",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "17:24"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Carter Hart (VGK) 26 torjuntaa · Darcy Kuemper (LAK) 22 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Laferriere",
+      "team": "LAK",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "William Karlsson",
+      "team": "VGK",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "S. Laughton",
+      "team": "LAK",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Crypto.com Arena",
+    "finStats": [
+     {
+      "name": "J. Armia",
+      "team": "LAK",
+      "opp": "VGK",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 2,
+      "toi": "12:27"
+     },
+     {
+      "name": "Erik Haula",
+      "team": "LAK",
+      "opp": "VGK",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "17:24"
      }
     ]
    }
