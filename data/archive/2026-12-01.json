@@ -795,6 +795,240 @@
     "venue": "Prudential Center",
     "finStats": []
    }
+  },
+  "2026020440": {
+   "id": 2026020440,
+   "away": "COL",
+   "home": "BOS",
+   "awayScore": 6,
+   "homeScore": 3,
+   "start": "2026-12-02T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:14",
+     "team": "COL",
+     "who": "Gabriel Landeskog",
+     "tag": "",
+     "ast": [
+      "B. Kulak",
+      "N. Kadri"
+     ],
+     "fin": false,
+     "clip": "6409121135112",
+     "gtd": 10
+    },
+    {
+     "p": "1",
+     "t": "09:23",
+     "team": "BOS",
+     "who": "Mark Kastelic",
+     "tag": "YV",
+     "ast": [
+      "C. McAvoy",
+      "S. Kuraly"
+     ],
+     "fin": false,
+     "clip": "6409122452112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "09:04",
+     "team": "COL",
+     "who": "Cale Makar",
+     "tag": "YV",
+     "ast": [
+      "S. Malinski",
+      "Gabriel Landeskog"
+     ],
+     "fin": false,
+     "clip": "6409126435112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "12:23",
+     "team": "COL",
+     "who": "Nazem Kadri",
+     "tag": "",
+     "ast": [
+      "N. Roy",
+      "Gabriel Landeskog"
+     ],
+     "fin": false,
+     "clip": "6409128015112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "14:04",
+     "team": "BOS",
+     "who": "Sean Kuraly",
+     "tag": "",
+     "ast": [
+      "M. Kastelic",
+      "M. Lohrei"
+     ],
+     "fin": false,
+     "clip": "6409128318112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "07:04",
+     "team": "COL",
+     "who": "Jaden Schwartz",
+     "tag": "",
+     "ast": [
+      "F. Svechkov",
+      "B. Burns"
+     ],
+     "fin": false,
+     "clip": "6409127806112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "09:51",
+     "team": "BOS",
+     "who": "JJ Peterka",
+     "tag": "",
+     "ast": [
+      "N. Zadorov",
+      "M. Geekie"
+     ],
+     "fin": false,
+     "clip": "6409129458112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "18:23",
+     "team": "COL",
+     "who": "Cale Makar",
+     "tag": "TM",
+     "ast": [],
+     "fin": false,
+     "clip": "",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "19:51",
+     "team": "COL",
+     "who": "T.J. Hughes",
+     "tag": "TM",
+     "ast": [
+      "B. Nelson"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 4
+    }
+   ],
+   "goalies": "Mackenzie Blackwood (COL) 20 torjuntaa · Jeremy Swayman (BOS) 34 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Gabriel Landeskog",
+     "team": "COL",
+     "pos": "L",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "T. Makar",
+     "team": "COL",
+     "pos": "L",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Jeremy Swayman",
+     "team": "BOS",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.895
+    }
+   ],
+   "venue": "TD Garden",
+   "finStats": [
+    {
+     "name": "A. Lehkonen",
+     "team": "COL",
+     "opp": "BOS",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 2,
+     "sog": 3,
+     "toi": "19:36"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Mackenzie Blackwood (COL) 20 torjuntaa · Jeremy Swayman (BOS) 34 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Gabriel Landeskog",
+      "team": "COL",
+      "pos": "L",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "T. Makar",
+      "team": "COL",
+      "pos": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Jeremy Swayman",
+      "team": "BOS",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.895
+     }
+    ],
+    "venue": "TD Garden",
+    "finStats": [
+     {
+      "name": "A. Lehkonen",
+      "team": "COL",
+      "opp": "BOS",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 2,
+      "sog": 3,
+      "toi": "19:36"
+     }
+    ]
+   }
   }
  }
 }
