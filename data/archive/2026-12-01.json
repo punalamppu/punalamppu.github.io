@@ -1402,7 +1402,7 @@
     }
    ],
    "note": "Wyatt Johnston hattutemppu · Suomalaiset: Lindell 0+1",
-   "recapUrl": "https://www.nhl.com/video/dal-at-sea-recap-6409135895112",
+   "recapUrl": "https://www.nhl.com/video/dal-at-sea-recap-6409134237112",
    "videoId": "",
    "details": {
     "goalies": "",
@@ -1492,6 +1492,220 @@
       "pm": -1,
       "sog": 1,
       "toi": "17:24"
+     }
+    ]
+   }
+  },
+  "2026020443": {
+   "id": 2026020443,
+   "away": "MIN",
+   "home": "ANA",
+   "awayScore": 5,
+   "homeScore": 4,
+   "start": "2026-12-02T03:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "08:01",
+     "team": "ANA",
+     "who": "Pavel Mintjukov",
+     "tag": "",
+     "ast": [
+      "B. Sennecke",
+      "D. Helleson"
+     ],
+     "fin": false,
+     "clip": "6409129655112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "01:16",
+     "team": "MIN",
+     "who": "Blake Coleman",
+     "tag": "",
+     "ast": [
+      "R. Hartman",
+      "M. Shabanov"
+     ],
+     "fin": false,
+     "clip": "6409131204112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "02:03",
+     "team": "ANA",
+     "who": "Ryan Poehling",
+     "tag": "",
+     "ast": [
+      "Troy Terry",
+      "S. Solberg"
+     ],
+     "fin": false,
+     "clip": "6409132186112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "04:24",
+     "team": "MIN",
+     "who": "Matt Boldy",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409132283112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "05:30",
+     "team": "MIN",
+     "who": "Zach Bogosian",
+     "tag": "",
+     "ast": [
+      "B. Brink",
+      "D. Spacek"
+     ],
+     "fin": false,
+     "clip": "6409132488112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "06:24",
+     "team": "ANA",
+     "who": "Ryan Poehling",
+     "tag": "",
+     "ast": [
+      "Frank Vatrano",
+      "S. Solberg"
+     ],
+     "fin": false,
+     "clip": "6409132400112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "12:01",
+     "team": "MIN",
+     "who": "Bobby Brink",
+     "tag": "",
+     "ast": [
+      "J. Brodin"
+     ],
+     "fin": false,
+     "clip": "6409133251112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "19:56",
+     "team": "ANA",
+     "who": "Stian Solberg",
+     "tag": "YV",
+     "ast": [
+      "J. LaCombe",
+      "B. Sennecke"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 3
+    },
+    {
+     "p": "JA",
+     "t": "00:47",
+     "team": "MIN",
+     "who": "Kirill Kaprizov",
+     "tag": "",
+     "ast": [
+      "M. Boldy",
+      "B. Faber"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 20
+    }
+   ],
+   "goalies": "Jesper Wallstedt (MIN) 22 torjuntaa · Laurent Brossoit (ANA) 24 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "S. Solberg",
+     "team": "ANA",
+     "pos": "D",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "K. Kaprizov",
+     "team": "MIN",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Honda Center",
+   "finStats": [
+    {
+     "name": "M. Granlund",
+     "team": "ANA",
+     "opp": "MIN",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 1,
+     "toi": "26:17"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Jesper Wallstedt (MIN) 22 torjuntaa · Laurent Brossoit (ANA) 24 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "S. Solberg",
+      "team": "ANA",
+      "pos": "D",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "K. Kaprizov",
+      "team": "MIN",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Honda Center",
+    "finStats": [
+     {
+      "name": "M. Granlund",
+      "team": "ANA",
+      "opp": "MIN",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 1,
+      "toi": "26:17"
      }
     ]
    }
