@@ -30,57 +30,57 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "assists": 6,
+    "assists": 7,
     "gameWinningGoals": 0,
-    "gamesPlayed": 24,
+    "gamesPlayed": 25,
     "goals": 4,
     "otGoals": 0,
-    "pim": 10,
-    "plusMinus": 2,
-    "points": 10,
+    "pim": 12,
+    "plusMinus": 3,
+    "points": 11,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.125,
+    "shootingPctg": 0.117647,
     "shorthandedGoals": 1,
     "shorthandedPoints": 1,
-    "shots": 32
+    "shots": 34
    },
    "career": {
-    "assists": 122,
+    "assists": 123,
     "gameWinningGoals": 13,
-    "gamesPlayed": 677,
+    "gamesPlayed": 678,
     "goals": 120,
     "otGoals": 0,
-    "pim": 232,
-    "plusMinus": -8,
-    "points": 242,
+    "pim": 234,
+    "plusMinus": -7,
+    "points": 243,
     "powerPlayGoals": 8,
     "powerPlayPoints": 25,
-    "shootingPctg": 0.10060000000000001,
+    "shootingPctg": 0.1005,
     "shorthandedGoals": 22,
     "shorthandedPoints": 28,
-    "shots": 1192
+    "shots": 1194
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 122,
+   "assists": 123,
    "avgToi": "14:30",
-   "faceoffWinningPctg": 0.31980000000000003,
+   "faceoffWinningPctg": 0.3225,
    "gameWinningGoals": 13,
-   "gamesPlayed": 677,
+   "gamesPlayed": 678,
    "goals": 120,
    "otGoals": 0,
-   "pim": 232,
-   "plusMinus": -8,
-   "points": 242,
+   "pim": 234,
+   "plusMinus": -7,
+   "points": 243,
    "powerPlayGoals": 8,
    "powerPlayPoints": 25,
-   "shootingPctg": 0.10060000000000001,
+   "shootingPctg": 0.1005,
    "shorthandedGoals": 22,
    "shorthandedPoints": 28,
-   "shots": 1192
+   "shots": 1194
   },
   "playoffs": {
    "assists": 7,
@@ -102,6 +102,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 1,
+   "gameDate": "2026-12-01",
+   "gameId": 2026020444,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "VGK",
+   "pim": 2,
+   "plusMinus": 1,
+   "points": 1,
+   "powerPlayGoals": 0,
+   "shifts": 17,
+   "shorthandedGoals": 0,
+   "shots": 2,
+   "teamAbbrev": "LAK",
+   "toi": "12:27"
+  },
   {
    "assists": 0,
    "gameDate": "2026-11-28",
@@ -173,24 +191,6 @@
    "shots": 1,
    "teamAbbrev": "LAK",
    "toi": "13:46"
-  },
-  {
-   "assists": 1,
-   "gameDate": "2026-11-19",
-   "gameId": 2026020347,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "TOR",
-   "pim": 0,
-   "plusMinus": 1,
-   "points": 1,
-   "powerPlayGoals": 0,
-   "shifts": 24,
-   "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "LAK",
-   "toi": "17:11"
   }
  ],
  "isActive": true,
@@ -757,26 +757,26 @@
    }
   },
   {
-   "assists": 6,
-   "avgToi": "13:25",
-   "faceoffWinningPctg": 0.428571,
+   "assists": 7,
+   "avgToi": "13:22",
+   "faceoffWinningPctg": 0.466667,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 24,
+   "gamesPlayed": 25,
    "goals": 4,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
-   "pim": 10,
-   "plusMinus": 2,
-   "points": 10,
+   "pim": 12,
+   "plusMinus": 3,
+   "points": 11,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.125,
+   "shootingPctg": 0.117647,
    "shorthandedGoals": 1,
    "shorthandedPoints": 1,
-   "shots": 32,
+   "shots": 34,
    "teamCommonName": {
     "default": "Kings"
    },
@@ -912,7 +912,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-02",
+ "_fetched": "2026-12-03",
  "gameLog": [
   [
    "2026-09-30",
