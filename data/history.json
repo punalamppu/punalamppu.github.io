@@ -384,7 +384,6 @@
   "date": "2026-12-02",
   "total": 0,
   "players": {
-   "Jani Nyman": 0,
    "Mikael Granlund": 0,
    "Konsta Helenius": 0,
    "Sebastian Aho": 0,
@@ -394,7 +393,8 @@
    "Roope Hintz": 0,
    "Mikko Rantanen": 0,
    "Niko Mikkola": 0,
-   "Kaapo Kakko": 0
+   "Kaapo Kakko": 0,
+   "Jani Nyman": 0
   }
  }
 ]
