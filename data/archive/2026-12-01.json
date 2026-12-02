@@ -1,0 +1,620 @@
+{
+ "gameDate": "2026-12-01",
+ "games": {
+  "2026020436": {
+   "id": 2026020436,
+   "away": "CGY",
+   "home": "DET",
+   "awayScore": 3,
+   "homeScore": 1,
+   "start": "2026-12-02T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "00:36",
+     "team": "CGY",
+     "who": "Zach Whitecloud",
+     "tag": "",
+     "ast": [
+      "J. Farabee",
+      "R. Strome"
+     ],
+     "fin": false,
+     "clip": "6409120289112",
+     "gtd": 3
+    },
+    {
+     "p": "1",
+     "t": "16:21",
+     "team": "CGY",
+     "who": "Jacob Middleton",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409120821112",
+     "gtd": 2
+    },
+    {
+     "p": "1",
+     "t": "18:41",
+     "team": "DET",
+     "who": "Emmitt Finnie",
+     "tag": "YV",
+     "ast": [
+      "V. Arvidsson",
+      "A. DeBrincat"
+     ],
+     "fin": false,
+     "clip": "6409122682112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "19:19",
+     "team": "CGY",
+     "who": "Joel Farabee",
+     "tag": "TM",
+     "ast": [
+      "R. Strome",
+      "M. Pospisil"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 9
+    }
+   ],
+   "goalies": "Devin Cooley (CGY) 29 torjuntaa · Daniil Tarasov (DET) 14 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Middleton",
+     "team": "CGY",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Devin Cooley",
+     "team": "CGY",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.967
+    },
+    {
+     "star": 3,
+     "name": "E. Finnie",
+     "team": "DET",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Little Caesars Arena",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Devin Cooley (CGY) 29 torjuntaa · Daniil Tarasov (DET) 14 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Middleton",
+      "team": "CGY",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Devin Cooley",
+      "team": "CGY",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.967
+     },
+     {
+      "star": 3,
+      "name": "E. Finnie",
+      "team": "DET",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Little Caesars Arena",
+    "finStats": []
+   }
+  },
+  "2026020438": {
+   "id": 2026020438,
+   "away": "FLA",
+   "home": "NYI",
+   "awayScore": 6,
+   "homeScore": 3,
+   "start": "2026-12-02T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "09:51",
+     "team": "FLA",
+     "who": "Brady Tkachuk",
+     "tag": "",
+     "ast": [
+      "S. Reinhart",
+      "A. Barkov"
+     ],
+     "fin": false,
+     "clip": "6409121868112",
+     "gtd": 12
+    },
+    {
+     "p": "1",
+     "t": "10:22",
+     "team": "FLA",
+     "who": "Lars Eller",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409121491112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "12:37",
+     "team": "FLA",
+     "who": "Brady Tkachuk",
+     "tag": "",
+     "ast": [
+      "Seth Jones",
+      "S. Reinhart"
+     ],
+     "fin": false,
+     "clip": "6409120989112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "17:29",
+     "team": "NYI",
+     "who": "Mathew Barzal",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409121897112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "03:09",
+     "team": "NYI",
+     "who": "Calum Ritchie",
+     "tag": "YV",
+     "ast": [
+      "V. Eklund",
+      "S. Holmstrom"
+     ],
+     "fin": false,
+     "clip": "6409122740112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "10:35",
+     "team": "FLA",
+     "who": "Aaron Ekblad",
+     "tag": "",
+     "ast": [
+      "S. Reinhart",
+      "A. Barkov"
+     ],
+     "fin": false,
+     "clip": "6409125400112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "11:13",
+     "team": "FLA",
+     "who": "Carter Verhaeghe",
+     "tag": "",
+     "ast": [
+      "Niko Mikkola",
+      "S. Bennett"
+     ],
+     "fin": false,
+     "clip": "6409125229112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "01:30",
+     "team": "FLA",
+     "who": "Sam Bennett",
+     "tag": "",
+     "ast": [
+      "M. Tkachuk"
+     ],
+     "fin": false,
+     "clip": "6409125745112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "05:10",
+     "team": "NYI",
+     "who": "Adam Pelech",
+     "tag": "AV",
+     "ast": [
+      "Bo Horvat",
+      "S. Holmstrom"
+     ],
+     "fin": false,
+     "clip": "6409127209112",
+     "gtd": 2
+    }
+   ],
+   "goalies": "Jacob Markström (FLA) 21 torjuntaa · Ilja Sorokin (NYI) 16 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "B. Tkachuk",
+     "team": "FLA",
+     "pos": "L",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "S. Bennett",
+     "team": "FLA",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "S. Reinhart",
+     "team": "FLA",
+     "pos": "C",
+     "goals": 0,
+     "assists": 3,
+     "points": 3,
+     "svp": null
+    }
+   ],
+   "venue": "UBS Arena",
+   "finStats": [
+    {
+     "name": "A. Lundell",
+     "team": "FLA",
+     "opp": "NYI",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "18:11"
+    },
+    {
+     "name": "A. Barkov",
+     "team": "FLA",
+     "opp": "NYI",
+     "pos": "H",
+     "g": 0,
+     "a": 2,
+     "p": 2,
+     "pm": 2,
+     "sog": 0,
+     "toi": "17:44"
+    },
+    {
+     "name": "E. Luostarinen",
+     "team": "FLA",
+     "opp": "NYI",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "15:55"
+    },
+    {
+     "name": "Niko Mikkola",
+     "team": "FLA",
+     "opp": "NYI",
+     "pos": "P",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 2,
+     "sog": 1,
+     "toi": "19:46"
+    },
+    {
+     "name": "M. Maccelli",
+     "team": "NYI",
+     "opp": "FLA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "14:51"
+    }
+   ],
+   "note": "Suomalaiset: Mikkola 0+1",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Jacob Markström (FLA) 21 torjuntaa · Ilja Sorokin (NYI) 16 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "B. Tkachuk",
+      "team": "FLA",
+      "pos": "L",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "S. Bennett",
+      "team": "FLA",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "S. Reinhart",
+      "team": "FLA",
+      "pos": "C",
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "svp": null
+     }
+    ],
+    "venue": "UBS Arena",
+    "finStats": [
+     {
+      "name": "A. Lundell",
+      "team": "FLA",
+      "opp": "NYI",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "18:11"
+     },
+     {
+      "name": "A. Barkov",
+      "team": "FLA",
+      "opp": "NYI",
+      "pos": "H",
+      "g": 0,
+      "a": 2,
+      "p": 2,
+      "pm": 2,
+      "sog": 0,
+      "toi": "17:44"
+     },
+     {
+      "name": "E. Luostarinen",
+      "team": "FLA",
+      "opp": "NYI",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "15:55"
+     },
+     {
+      "name": "Niko Mikkola",
+      "team": "FLA",
+      "opp": "NYI",
+      "pos": "P",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 2,
+      "sog": 1,
+      "toi": "19:46"
+     },
+     {
+      "name": "M. Maccelli",
+      "team": "NYI",
+      "opp": "FLA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "14:51"
+     }
+    ]
+   }
+  },
+  "2026020439": {
+   "id": 2026020439,
+   "away": "VAN",
+   "home": "WSH",
+   "awayScore": 0,
+   "homeScore": 3,
+   "start": "2026-12-02T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "16:40",
+     "team": "WSH",
+     "who": "Cole Hutson",
+     "tag": "",
+     "ast": [
+      "Ilya Protas",
+      "A. Tuch"
+     ],
+     "fin": false,
+     "clip": "6409125101112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "18:32",
+     "team": "WSH",
+     "who": "Boone Jenner",
+     "tag": "TM",
+     "ast": [
+      "A. Beauvillier",
+      "Matt Roy"
+     ],
+     "fin": false,
+     "clip": "6409127051112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "19:21",
+     "team": "WSH",
+     "who": "Aljaksei Protas",
+     "tag": "TM",
+     "ast": [
+      "T. Wilson"
+     ],
+     "fin": false,
+     "clip": "6409126768112",
+     "gtd": 3
+    }
+   ],
+   "goalies": "Kevin Lankinen (VAN) 18 torjuntaa · Logan Thompson (WSH) 24 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Logan Thompson",
+     "team": "WSH",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 1.0
+    },
+    {
+     "star": 2,
+     "name": "C. Hutson",
+     "team": "WSH",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Kevin Lankinen",
+     "team": "VAN",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.947
+    }
+   ],
+   "venue": "Capital One Arena",
+   "finStats": [
+    {
+     "name": "Kevin Lankinen",
+     "team": "VAN",
+     "opp": "WSH",
+     "pos": "MV",
+     "saves": 18,
+     "shots": 19,
+     "dec": "L",
+     "toi": "58:58"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Kevin Lankinen (VAN) 18 torjuntaa · Logan Thompson (WSH) 24 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Logan Thompson",
+      "team": "WSH",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 1.0
+     },
+     {
+      "star": 2,
+      "name": "C. Hutson",
+      "team": "WSH",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Kevin Lankinen",
+      "team": "VAN",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.947
+     }
+    ],
+    "venue": "Capital One Arena",
+    "finStats": [
+     {
+      "name": "Kevin Lankinen",
+      "team": "VAN",
+      "opp": "WSH",
+      "pos": "MV",
+      "saves": 18,
+      "shots": 19,
+      "dec": "L",
+      "toi": "58:58"
+     }
+    ]
+   }
+  }
+ }
+}
