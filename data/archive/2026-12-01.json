@@ -57,7 +57,7 @@
      "tag": "TM",
      "ast": [
       "R. Strome",
-      "Martin Pospisil"
+      "M. Pospisil"
      ],
      "fin": false,
      "clip": "6409128351112",
@@ -1218,6 +1218,280 @@
       "pm": 1,
       "sog": 1,
       "toi": "20:18"
+     }
+    ]
+   }
+  },
+  "2026020442": {
+   "id": 2026020442,
+   "away": "DAL",
+   "home": "SEA",
+   "awayScore": 4,
+   "homeScore": 2,
+   "start": "2026-12-02T02:40:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "09:05",
+     "team": "DAL",
+     "who": "Wyatt Johnston",
+     "tag": "",
+     "ast": [
+      "M. Rantanen",
+      "J. Hryckowian"
+     ],
+     "fin": false,
+     "clip": "6409127790112",
+     "gtd": 9
+    },
+    {
+     "p": "1",
+     "t": "16:39",
+     "team": "DAL",
+     "who": "Jamie Benn",
+     "tag": "",
+     "ast": [
+      "Esa Lindell",
+      "T. Seguin"
+     ],
+     "fin": false,
+     "clip": "6409129547112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "04:28",
+     "team": "DAL",
+     "who": "Wyatt Johnston",
+     "tag": "",
+     "ast": [
+      "M. Rantanen",
+      "Thomas Harley"
+     ],
+     "fin": false,
+     "clip": "6409131655112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "15:21",
+     "team": "SEA",
+     "who": "Brandon Montour",
+     "tag": "",
+     "ast": [
+      "B. Meyers"
+     ],
+     "fin": false,
+     "clip": "6409130523112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "19:44",
+     "team": "SEA",
+     "who": "Jordan Eberle",
+     "tag": "",
+     "ast": [
+      "M. Beniers",
+      "B. Montour"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "19:49",
+     "team": "DAL",
+     "who": "Wyatt Johnston",
+     "tag": "TM",
+     "ast": [],
+     "fin": false,
+     "clip": "",
+     "gtd": 11
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Climate Pledge Arena",
+   "finStats": [
+    {
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "SEA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "15:48"
+    },
+    {
+     "name": "A. Hyry",
+     "team": "DAL",
+     "opp": "SEA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "14:08"
+    },
+    {
+     "name": "M. Rantanen",
+     "team": "DAL",
+     "opp": "SEA",
+     "pos": "H",
+     "g": 0,
+     "a": 2,
+     "p": 2,
+     "pm": 2,
+     "sog": 2,
+     "toi": "20:13"
+    },
+    {
+     "name": "M. Heiskanen",
+     "team": "DAL",
+     "opp": "SEA",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 3,
+     "toi": "26:08"
+    },
+    {
+     "name": "Esa Lindell",
+     "team": "DAL",
+     "opp": "SEA",
+     "pos": "P",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 4,
+     "toi": "23:14"
+    },
+    {
+     "name": "Jani Nyman",
+     "team": "SEA",
+     "opp": "DAL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "10:08"
+    },
+    {
+     "name": "K. Kakko",
+     "team": "SEA",
+     "opp": "DAL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "17:24"
+    }
+   ],
+   "note": "Wyatt Johnston hattutemppu · Suomalaiset: Lindell 0+1",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Climate Pledge Arena",
+    "finStats": [
+     {
+      "name": "R. Hintz",
+      "team": "DAL",
+      "opp": "SEA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "15:48"
+     },
+     {
+      "name": "A. Hyry",
+      "team": "DAL",
+      "opp": "SEA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "14:08"
+     },
+     {
+      "name": "M. Rantanen",
+      "team": "DAL",
+      "opp": "SEA",
+      "pos": "H",
+      "g": 0,
+      "a": 2,
+      "p": 2,
+      "pm": 2,
+      "sog": 2,
+      "toi": "20:13"
+     },
+     {
+      "name": "M. Heiskanen",
+      "team": "DAL",
+      "opp": "SEA",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 3,
+      "toi": "26:08"
+     },
+     {
+      "name": "Esa Lindell",
+      "team": "DAL",
+      "opp": "SEA",
+      "pos": "P",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 4,
+      "toi": "23:14"
+     },
+     {
+      "name": "Jani Nyman",
+      "team": "SEA",
+      "opp": "DAL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "10:08"
+     },
+     {
+      "name": "K. Kakko",
+      "team": "SEA",
+      "opp": "DAL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "17:24"
      }
     ]
    }
