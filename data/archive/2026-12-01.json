@@ -911,7 +911,7 @@
      "tag": "TM",
      "ast": [],
      "fin": false,
-     "clip": "",
+     "clip": "6409130263112",
      "gtd": 7
     },
     {
@@ -924,7 +924,7 @@
       "B. Nelson"
      ],
      "fin": false,
-     "clip": "",
+     "clip": "6409130076112",
      "gtd": 4
     }
    ],
@@ -1026,6 +1026,198 @@
       "pm": 2,
       "sog": 3,
       "toi": "19:36"
+     }
+    ]
+   }
+  },
+  "2026020441": {
+   "id": 2026020441,
+   "away": "BUF",
+   "home": "EDM",
+   "awayScore": 2,
+   "homeScore": 3,
+   "start": "2026-12-02T01:00:00Z",
+   "final": "VL",
+   "goals": [
+    {
+     "p": "1",
+     "t": "15:31",
+     "team": "BUF",
+     "who": "Josh Doan",
+     "tag": "",
+     "ast": [
+      "R. McLeod",
+      "Jason Zucker"
+     ],
+     "fin": false,
+     "clip": "6409123834112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "03:59",
+     "team": "BUF",
+     "who": "Josh Norris",
+     "tag": "",
+     "ast": [
+      "O. Zellweger",
+      "K. Helenius"
+     ],
+     "fin": false,
+     "clip": "6409125681112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "18:55",
+     "team": "EDM",
+     "who": "Leon Draisaitl",
+     "tag": "YV",
+     "ast": [
+      "C. McDavid",
+      "E. Bouchard"
+     ],
+     "fin": false,
+     "clip": "6409127655112",
+     "gtd": 26
+    },
+    {
+     "p": "3",
+     "t": "00:37",
+     "team": "EDM",
+     "who": "Connor McDavid",
+     "tag": "",
+     "ast": [
+      "R. Nugent-Hopkins",
+      "M. Ekholm"
+     ],
+     "fin": false,
+     "clip": "6409129031112",
+     "gtd": 17
+    }
+   ],
+   "goalies": "Colten Ellis (BUF) 20 torjuntaa · Devon Levi (EDM) 29 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "C. McDavid",
+     "team": "EDM",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Devon Levi",
+     "team": "EDM",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.935
+    },
+    {
+     "star": 3,
+     "name": "Colten Ellis",
+     "team": "BUF",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.909
+    }
+   ],
+   "venue": "Rogers Place",
+   "finStats": [
+    {
+     "name": "K. Helenius",
+     "team": "BUF",
+     "opp": "EDM",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 0,
+     "sog": 2,
+     "toi": "17:14"
+    },
+    {
+     "name": "K. Kapanen",
+     "team": "EDM",
+     "opp": "BUF",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 1,
+     "toi": "20:18"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Colten Ellis (BUF) 20 torjuntaa · Devon Levi (EDM) 29 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "C. McDavid",
+      "team": "EDM",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Devon Levi",
+      "team": "EDM",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.935
+     },
+     {
+      "star": 3,
+      "name": "Colten Ellis",
+      "team": "BUF",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.909
+     }
+    ],
+    "venue": "Rogers Place",
+    "finStats": [
+     {
+      "name": "K. Helenius",
+      "team": "BUF",
+      "opp": "EDM",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 0,
+      "sog": 2,
+      "toi": "17:14"
+     },
+     {
+      "name": "K. Kapanen",
+      "team": "EDM",
+      "opp": "BUF",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 1,
+      "toi": "20:18"
      }
     ]
    }
