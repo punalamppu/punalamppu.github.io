@@ -291,7 +291,7 @@
    "gamesStarted": 55,
    "goals": 0,
    "goalsAgainst": 169,
-   "goalsAgainstAvg": 3.196501,
+   "goalsAgainstAvg": 3.196503,
    "leagueAbbrev": "NHL",
    "losses": 24,
    "otLosses": 5,
@@ -581,7 +581,7 @@
    "sv": 0.913
   }
  ],
- "_fetched": "2026-12-03",
+ "_fetched": "2026-12-04",
  "gameLog": [
   [
    "2026-10-01",

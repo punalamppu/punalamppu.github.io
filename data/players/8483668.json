@@ -125,7 +125,9 @@
    "goalsAgainst": 2,
    "goalsAgainstAvg": 4.006678,
    "leagueAbbrev": "NHL",
+   "losses": 0,
    "otLosses": 0,
+   "pim": 0,
    "savePctg": 0.666667,
    "season": 20242025,
    "sequence": 1,
@@ -142,7 +144,8 @@
     "default": "Seattle",
     "fr": "de Seattle"
    },
-   "timeOnIce": "29:57"
+   "timeOnIce": "29:57",
+   "wins": 0
   },
   {
    "assists": 0,
@@ -328,5 +331,5 @@
    "sv": 0.897
   }
  ],
- "_fetched": "2026-12-03"
+ "_fetched": "2026-12-04"
 }

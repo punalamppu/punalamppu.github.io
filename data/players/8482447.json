@@ -184,10 +184,11 @@
    "gamesStarted": 11,
    "goals": 0,
    "goalsAgainst": 22,
-   "goalsAgainstAvg": 1.990998,
+   "goalsAgainstAvg": 1.991,
    "leagueAbbrev": "NHL",
    "losses": 3,
    "otLosses": 1,
+   "pim": 0,
    "savePctg": 0.925424,
    "season": 20242025,
    "sequence": 1,
@@ -404,7 +405,7 @@
    "sv": 0.909
   }
  ],
- "_fetched": "2026-12-03",
+ "_fetched": "2026-12-04",
  "gameLog": [
   [
    "2026-10-01",

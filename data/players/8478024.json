@@ -324,10 +324,11 @@
    "gamesStarted": 8,
    "goals": 0,
    "goalsAgainst": 27,
-   "goalsAgainstAvg": 3.691746,
+   "goalsAgainstAvg": 3.691747,
    "leagueAbbrev": "NHL",
    "losses": 5,
    "otLosses": 2,
+   "pim": 0,
    "savePctg": 0.866337,
    "season": 20242025,
    "sequence": 1,
@@ -354,10 +355,11 @@
    "gamesStarted": 3,
    "goals": 0,
    "goalsAgainst": 10,
-   "goalsAgainstAvg": 2.985815,
+   "goalsAgainstAvg": 2.985817,
    "leagueAbbrev": "NHL",
    "losses": 1,
    "otLosses": 1,
+   "pim": 0,
    "savePctg": 0.925373,
    "season": 20242025,
    "sequence": 2,
@@ -663,7 +665,7 @@
    "sv": 0.903
   }
  ],
- "_fetched": "2026-12-03",
+ "_fetched": "2026-12-04",
  "gameLog": [
   [
    "2026-10-07",
