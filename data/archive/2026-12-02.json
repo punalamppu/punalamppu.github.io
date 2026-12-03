@@ -128,6 +128,212 @@
     "venue": "Centre Bell",
     "finStats": []
    }
+  },
+  "2026020446": {
+   "id": 2026020446,
+   "away": "PIT",
+   "home": "STL",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-12-03T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "13:36",
+     "team": "STL",
+     "who": "Colton Parayko",
+     "tag": "",
+     "ast": [
+      "Pavel Butšnevitš",
+      "A. Kaskimäki"
+     ],
+     "fin": false,
+     "clip": "6409185629112",
+     "gtd": 1
+    },
+    {
+     "p": "1",
+     "t": "18:20",
+     "team": "PIT",
+     "who": "Spencer Stastney",
+     "tag": "",
+     "ast": [
+      "S. Crosby",
+      "R. Rakell"
+     ],
+     "fin": false,
+     "clip": "6409186704112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "01:22",
+     "team": "PIT",
+     "who": "Jevgeni Malkin",
+     "tag": "",
+     "ast": [
+      "K. Korczak",
+      "B. Kindel"
+     ],
+     "fin": false,
+     "clip": "6409187237112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "04:47",
+     "team": "STL",
+     "who": "Jake Neighbours",
+     "tag": "YV",
+     "ast": [
+      "P. Broberg",
+      "J. Snuggerud"
+     ],
+     "fin": false,
+     "clip": "6409187824112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "17:26",
+     "team": "PIT",
+     "who": "Ben Kindel",
+     "tag": "",
+     "ast": [
+      "E. Malkin",
+      "E. Karlsson"
+     ],
+     "fin": false,
+     "clip": "6409190080112",
+     "gtd": 6
+    }
+   ],
+   "goalies": "Arturs Silovs (PIT) 20 torjuntaa · Joel Hofer (STL) 25 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "B. Kindel",
+     "team": "PIT",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "E. Malkin",
+     "team": "PIT",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Neighbours",
+     "team": "STL",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Enterprise Center",
+   "finStats": [
+    {
+     "name": "V. Koivunen",
+     "team": "PIT",
+     "opp": "STL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 2,
+     "toi": "14:57"
+    },
+    {
+     "name": "A. Kaskimäki",
+     "team": "STL",
+     "opp": "PIT",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": -1,
+     "sog": 1,
+     "toi": "11:19"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Arturs Silovs (PIT) 20 torjuntaa · Joel Hofer (STL) 25 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "B. Kindel",
+      "team": "PIT",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "E. Malkin",
+      "team": "PIT",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Neighbours",
+      "team": "STL",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Enterprise Center",
+    "finStats": [
+     {
+      "name": "V. Koivunen",
+      "team": "PIT",
+      "opp": "STL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 2,
+      "toi": "14:57"
+     },
+     {
+      "name": "A. Kaskimäki",
+      "team": "STL",
+      "opp": "PIT",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": -1,
+      "sog": 1,
+      "toi": "11:19"
+     }
+    ]
+   }
   }
  }
 }
