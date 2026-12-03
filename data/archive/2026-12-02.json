@@ -1,0 +1,133 @@
+{
+ "gameDate": "2026-12-02",
+ "games": {
+  "2026020445": {
+   "id": 2026020445,
+   "away": "TBL",
+   "home": "MTL",
+   "awayScore": 2,
+   "homeScore": 1,
+   "start": "2026-12-03T00:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "15:15",
+     "team": "TBL",
+     "who": "Lucas Mercuri",
+     "tag": "",
+     "ast": [
+      "Scott Sabourin",
+      "J. Guentzel"
+     ],
+     "fin": false,
+     "clip": "6409185570112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "01:34",
+     "team": "MTL",
+     "who": "Juraj Slafkovský",
+     "tag": "",
+     "ast": [
+      "L. Hutson",
+      "D. Reinbacher"
+     ],
+     "fin": false,
+     "clip": "6409188444112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "09:52",
+     "team": "TBL",
+     "who": "Sam O'Reilly",
+     "tag": "",
+     "ast": [
+      "J. Carlson",
+      "Brayden Point"
+     ],
+     "fin": false,
+     "clip": "6409188152112",
+     "gtd": 3
+    }
+   ],
+   "goalies": "Andrei Vasilevski (TBL) 21 torjuntaa · Jacob Fowler (MTL) 17 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Andrei Vasilevski",
+     "team": "TBL",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.955
+    },
+    {
+     "star": 2,
+     "name": "L. Mercuri",
+     "team": "TBL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "A. Newhook",
+     "team": "MTL",
+     "pos": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "svp": null
+    }
+   ],
+   "venue": "Centre Bell",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Andrei Vasilevski (TBL) 21 torjuntaa · Jacob Fowler (MTL) 17 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Andrei Vasilevski",
+      "team": "TBL",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.955
+     },
+     {
+      "star": 2,
+      "name": "L. Mercuri",
+      "team": "TBL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "A. Newhook",
+      "team": "MTL",
+      "pos": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "svp": null
+     }
+    ],
+    "venue": "Centre Bell",
+    "finStats": []
+   }
+  }
+ }
+}
