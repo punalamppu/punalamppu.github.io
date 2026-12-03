@@ -17,7 +17,7 @@
      "who": "Lucas Mercuri",
      "tag": "",
      "ast": [
-      "Scott Sabourin",
+      "S. Sabourin",
       "J. Guentzel"
      ],
      "fin": false,
@@ -333,6 +333,164 @@
       "toi": "11:19"
      }
     ]
+   }
+  },
+  "2026020447": {
+   "id": 2026020447,
+   "away": "WPG",
+   "home": "UTA",
+   "awayScore": 5,
+   "homeScore": 6,
+   "start": "2026-12-03T02:30:00Z",
+   "final": "VL",
+   "goals": [
+    {
+     "p": "1",
+     "t": "04:05",
+     "team": "WPG",
+     "who": "Adam Lowry",
+     "tag": "",
+     "ast": [
+      "N. Pionk",
+      "V. Björck"
+     ],
+     "fin": false,
+     "clip": "6409187472112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "09:49",
+     "team": "UTA",
+     "who": "Clayton Keller",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409188461112",
+     "gtd": 7
+    },
+    {
+     "p": "1",
+     "t": "18:55",
+     "team": "UTA",
+     "who": "Vincent Trocheck",
+     "tag": "AV",
+     "ast": [
+      "J. McBain"
+     ],
+     "fin": false,
+     "clip": "6409189663112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "03:52",
+     "team": "WPG",
+     "who": "Adam Lowry",
+     "tag": "",
+     "ast": [
+      "A. Iafallo"
+     ],
+     "fin": false,
+     "clip": "6409191552112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "04:16",
+     "team": "WPG",
+     "who": "Morgan Barron",
+     "tag": "",
+     "ast": [
+      "D. Mercer",
+      "D. Samberg"
+     ],
+     "fin": false,
+     "clip": "6409191361112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "15:29",
+     "team": "UTA",
+     "who": "Anders Lee",
+     "tag": "",
+     "ast": [
+      "G. Biber",
+      "V. Trocheck"
+     ],
+     "fin": false,
+     "clip": "6409191683112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "16:57",
+     "team": "UTA",
+     "who": "Clayton Keller",
+     "tag": "",
+     "ast": [
+      "K. Stenlund",
+      "J. McBain"
+     ],
+     "fin": false,
+     "clip": "6409192372112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "04:37",
+     "team": "WPG",
+     "who": "Dylan Samberg",
+     "tag": "YV",
+     "ast": [
+      "B. Yager"
+     ],
+     "fin": false,
+     "clip": "6409194114112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "06:22",
+     "team": "WPG",
+     "who": "Alex Iafallo",
+     "tag": "",
+     "ast": [
+      "C. Perfetti",
+      "E. Salomonsson"
+     ],
+     "fin": false,
+     "clip": "6409193435112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "19:11",
+     "team": "UTA",
+     "who": "Vincent Trocheck",
+     "tag": "",
+     "ast": [
+      "A. Lee",
+      "D. Guenther"
+     ],
+     "fin": false,
+     "clip": "6409194729112",
+     "gtd": 9
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Delta Center",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Delta Center",
+    "finStats": []
    }
   }
  }
