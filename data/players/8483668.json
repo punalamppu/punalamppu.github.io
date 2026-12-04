@@ -27,91 +27,61 @@
   "overallPick": 58
  },
  "featuredStats": {
-  "season": 20252026,
+  "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "gamesPlayed": 3,
-    "goalsAgainstAvg": 3.039115,
-    "losses": 2,
+    "gamesPlayed": 1,
+    "goalsAgainstAvg": 3.751303,
+    "losses": 0,
     "otLosses": 0,
-    "savePctg": 0.890244,
+    "savePctg": 0.869565,
     "shutouts": 0,
     "wins": 1
    },
    "career": {
-    "gamesPlayed": 4,
-    "goalsAgainstAvg": 3.178678,
+    "gamesPlayed": 5,
+    "goalsAgainstAvg": 3.28617,
     "losses": 2,
     "otLosses": 0,
-    "savePctg": 0.875,
+    "savePctg": 0.873874,
     "shutouts": 0,
-    "wins": 1
+    "wins": 2
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 0,
-   "gamesPlayed": 4,
-   "gamesStarted": 3,
+   "gamesPlayed": 5,
+   "gamesStarted": 4,
    "goals": 0,
-   "goalsAgainst": 11,
-   "goalsAgainstAvg": 3.178678,
+   "goalsAgainst": 14,
+   "goalsAgainstAvg": 3.28617,
    "losses": 2,
    "otLosses": 0,
    "pim": 0,
-   "savePctg": 0.875,
-   "shotsAgainst": 88,
+   "savePctg": 0.873874,
+   "shotsAgainst": 111,
    "shutouts": 0,
-   "timeOnIce": "207:38",
-   "wins": 1
+   "timeOnIce": "255:37",
+   "wins": 2
   }
  },
  "last5Games": [
   {
-   "decision": "L",
-   "gameDate": "2026-04-15",
-   "gameId": 2025021306,
-   "gameTypeId": 2,
-   "gamesStarted": 1,
-   "goalsAgainst": 4,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "VGK",
-   "penaltyMins": 0,
-   "savePctg": 0.846154,
-   "shotsAgainst": 26,
-   "teamAbbrev": "SEA",
-   "toi": "60:00"
-  },
-  {
-   "decision": "L",
-   "gameDate": "2026-04-13",
-   "gameId": 2025021291,
-   "gameTypeId": 2,
-   "gamesStarted": 1,
-   "goalsAgainst": 4,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "LAK",
-   "penaltyMins": 0,
-   "savePctg": 0.862069,
-   "shotsAgainst": 29,
-   "teamAbbrev": "SEA",
-   "toi": "57:41"
-  },
-  {
    "decision": "W",
-   "gameDate": "2026-04-11",
-   "gameId": 2025021273,
+   "gameDate": "2026-12-03",
+   "gameId": 2026020457,
    "gameTypeId": 2,
    "gamesStarted": 1,
-   "goalsAgainst": 1,
+   "goalsAgainst": 3,
    "homeRoadFlag": "H",
-   "opponentAbbrev": "CGY",
+   "opponentAbbrev": "DAL",
    "penaltyMins": 0,
-   "savePctg": 0.962963,
-   "shotsAgainst": 27,
+   "savePctg": 0.869565,
+   "shotsAgainst": 23,
    "teamAbbrev": "SEA",
-   "toi": "60:00"
+   "toi": "47:59"
   }
  ],
  "isActive": true,
@@ -176,6 +146,37 @@
     "fr": "de Seattle"
    },
    "timeOnIce": "177:41",
+   "wins": 1
+  },
+  {
+   "assists": 0,
+   "gameTypeId": 2,
+   "gamesPlayed": 1,
+   "gamesStarted": 1,
+   "goals": 0,
+   "goalsAgainst": 3,
+   "goalsAgainstAvg": 3.751303,
+   "leagueAbbrev": "NHL",
+   "losses": 0,
+   "otLosses": 0,
+   "pim": 0,
+   "savePctg": 0.869565,
+   "season": 20262027,
+   "sequence": 1,
+   "shotsAgainst": 23,
+   "shutouts": 0,
+   "teamCommonName": {
+    "default": "Kraken"
+   },
+   "teamName": {
+    "default": "Seattle Kraken",
+    "fr": "Kraken de Seattle"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Seattle",
+    "fr": "de Seattle"
+   },
+   "timeOnIce": "47:59",
    "wins": 1
   }
  ],
@@ -331,7 +332,7 @@
    "sv": 0.897
   }
  ],
- "_fetched": "2026-12-04",
+ "_fetched": "2026-12-05",
  "gameLog": [
   [
    "2026-12-03",

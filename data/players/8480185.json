@@ -35,7 +35,7 @@
    "subSeason": {
     "assists": 4,
     "gameWinningGoals": 0,
-    "gamesPlayed": 28,
+    "gamesPlayed": 29,
     "goals": 4,
     "otGoals": 0,
     "pim": 24,
@@ -51,7 +51,7 @@
    "career": {
     "assists": 105,
     "gameWinningGoals": 11,
-    "gamesPlayed": 475,
+    "gamesPlayed": 476,
     "goals": 65,
     "otGoals": 1,
     "pim": 162,
@@ -70,9 +70,9 @@
   "regularSeason": {
    "assists": 105,
    "avgToi": "15:10",
-   "faceoffWinningPctg": 0.43799999999999994,
+   "faceoffWinningPctg": 0.4382,
    "gameWinningGoals": 11,
-   "gamesPlayed": 475,
+   "gamesPlayed": 476,
    "goals": 65,
    "otGoals": 1,
    "pim": 162,
@@ -105,6 +105,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-03",
+   "gameId": 2026020448,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "TOR",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 22,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "FLA",
+   "toi": "15:32"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-01",
@@ -176,24 +194,6 @@
    "shots": 1,
    "teamAbbrev": "FLA",
    "toi": "14:16"
-  },
-  {
-   "assists": 1,
-   "gameDate": "2026-11-21",
-   "gameId": 2026020361,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "BUF",
-   "pim": 0,
-   "plusMinus": 3,
-   "points": 1,
-   "powerPlayGoals": 0,
-   "shifts": 22,
-   "shorthandedGoals": 0,
-   "shots": 3,
-   "teamAbbrev": "FLA",
-   "toi": "19:15"
   }
  ],
  "isActive": true,
@@ -563,11 +563,11 @@
   },
   {
    "assists": 4,
-   "avgToi": "16:01",
-   "faceoffWinningPctg": 0.285714,
+   "avgToi": "16:00",
+   "faceoffWinningPctg": 0.310345,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 28,
+   "gamesPlayed": 29,
    "goals": 4,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
@@ -727,7 +727,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-04",
+ "_fetched": "2026-12-05",
  "gameLog": [
   [
    "2026-09-29",

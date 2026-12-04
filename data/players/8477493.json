@@ -32,7 +32,7 @@
    "subSeason": {
     "assists": 2,
     "gameWinningGoals": 0,
-    "gamesPlayed": 6,
+    "gamesPlayed": 7,
     "goals": 1,
     "otGoals": 0,
     "pim": 2,
@@ -48,7 +48,7 @@
    "career": {
     "assists": 498,
     "gameWinningGoals": 52,
-    "gamesPlayed": 810,
+    "gamesPlayed": 811,
     "goals": 287,
     "otGoals": 10,
     "pim": 166,
@@ -67,9 +67,9 @@
   "regularSeason": {
    "assists": 498,
    "avgToi": "20:06",
-   "faceoffWinningPctg": 0.5306000000000001,
+   "faceoffWinningPctg": 0.5303,
    "gameWinningGoals": 52,
-   "gamesPlayed": 810,
+   "gamesPlayed": 811,
    "goals": 287,
    "otGoals": 10,
    "pim": 166,
@@ -102,6 +102,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-03",
+   "gameId": 2026020448,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "TOR",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 23,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "FLA",
+   "toi": "19:06"
+  },
   {
    "assists": 2,
    "gameDate": "2026-12-01",
@@ -173,24 +191,6 @@
    "shots": 2,
    "teamAbbrev": "FLA",
    "toi": "18:19"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-10-01",
-   "gameId": 2026020016,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "SJS",
-   "pim": 0,
-   "plusMinus": 0,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 11,
-   "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "FLA",
-   "toi": "9:15"
   }
  ],
  "isActive": true,
@@ -824,11 +824,11 @@
   },
   {
    "assists": 2,
-   "avgToi": "17:38",
-   "faceoffWinningPctg": 0.601852,
+   "avgToi": "17:50",
+   "faceoffWinningPctg": 0.5625,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 6,
+   "gamesPlayed": 7,
    "goals": 1,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
@@ -918,7 +918,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-04",
+ "_fetched": "2026-12-05",
  "gameLog": [
   [
    "2026-09-29",
