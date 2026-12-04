@@ -1923,6 +1923,313 @@
      }
     ]
    }
+  },
+  "2026020457": {
+   "id": 2026020457,
+   "away": "DAL",
+   "home": "SEA",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-04T03:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "08:30",
+     "team": "SEA",
+     "who": "Brandon Montour",
+     "tag": "",
+     "ast": [
+      "J. Firkus"
+     ],
+     "fin": false,
+     "clip": "6409249058112",
+     "gtd": 5
+    },
+    {
+     "p": "1",
+     "t": "10:45",
+     "team": "DAL",
+     "who": "Mikko Rantanen",
+     "tag": "",
+     "ast": [
+      "J. Hryckowian",
+      "W. Johnston"
+     ],
+     "fin": true,
+     "clip": "6409248175112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "19:35",
+     "team": "SEA",
+     "who": "Jordan Eberle",
+     "tag": "",
+     "ast": [
+      "A. Larsson",
+      "V. Dunn"
+     ],
+     "fin": false,
+     "clip": "6409249553112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "00:31",
+     "team": "SEA",
+     "who": "Mackie Samoskevich",
+     "tag": "",
+     "ast": [
+      "M. Beniers",
+      "K. Kakko"
+     ],
+     "fin": false,
+     "clip": "6409250418112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "03:32",
+     "team": "DAL",
+     "who": "Arttu Hyry",
+     "tag": "",
+     "ast": [
+      "J. Robertson",
+      "Nils Lundkvist"
+     ],
+     "fin": true,
+     "clip": "6409251639112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "04:59",
+     "team": "SEA",
+     "who": "Ryan Winterton",
+     "tag": "",
+     "ast": [
+      "V. Dunn"
+     ],
+     "fin": false,
+     "clip": "6409250369112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "07:25",
+     "team": "DAL",
+     "who": "Jason Robertson",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409252078112",
+     "gtd": 15
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Climate Pledge Arena",
+   "finStats": [
+    {
+     "name": "J. Kiviranta",
+     "team": "DAL",
+     "opp": "SEA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "10:45"
+    },
+    {
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "SEA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 3,
+     "toi": "18:22"
+    },
+    {
+     "name": "A. Hyry",
+     "team": "DAL",
+     "opp": "SEA",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": -1,
+     "sog": 1,
+     "toi": "12:00"
+    },
+    {
+     "name": "M. Rantanen",
+     "team": "DAL",
+     "opp": "SEA",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 1,
+     "sog": 3,
+     "toi": "22:35"
+    },
+    {
+     "name": "M. Heiskanen",
+     "team": "DAL",
+     "opp": "SEA",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 0,
+     "toi": "28:39"
+    },
+    {
+     "name": "Esa Lindell",
+     "team": "DAL",
+     "opp": "SEA",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "20:32"
+    },
+    {
+     "name": "K. Kakko",
+     "team": "SEA",
+     "opp": "DAL",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": -1,
+     "sog": 1,
+     "toi": "16:20"
+    },
+    {
+     "name": "N. Kokko",
+     "team": "SEA",
+     "opp": "DAL",
+     "pos": "MV",
+     "saves": 20,
+     "shots": 23,
+     "dec": "",
+     "toi": "47:59"
+    }
+   ],
+   "note": "Suomalaiset: Rantanen 1+0, Hyry 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Climate Pledge Arena",
+    "finStats": [
+     {
+      "name": "J. Kiviranta",
+      "team": "DAL",
+      "opp": "SEA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "10:45"
+     },
+     {
+      "name": "R. Hintz",
+      "team": "DAL",
+      "opp": "SEA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 3,
+      "toi": "18:22"
+     },
+     {
+      "name": "A. Hyry",
+      "team": "DAL",
+      "opp": "SEA",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": -1,
+      "sog": 1,
+      "toi": "12:00"
+     },
+     {
+      "name": "M. Rantanen",
+      "team": "DAL",
+      "opp": "SEA",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 1,
+      "sog": 3,
+      "toi": "22:35"
+     },
+     {
+      "name": "M. Heiskanen",
+      "team": "DAL",
+      "opp": "SEA",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 0,
+      "toi": "28:39"
+     },
+     {
+      "name": "Esa Lindell",
+      "team": "DAL",
+      "opp": "SEA",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "20:32"
+     },
+     {
+      "name": "K. Kakko",
+      "team": "SEA",
+      "opp": "DAL",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": -1,
+      "sog": 1,
+      "toi": "16:20"
+     },
+     {
+      "name": "N. Kokko",
+      "team": "SEA",
+      "opp": "DAL",
+      "pos": "MV",
+      "saves": 20,
+      "shots": 23,
+      "dec": "",
+      "toi": "47:59"
+     }
+    ]
+   }
   }
  }
 }
