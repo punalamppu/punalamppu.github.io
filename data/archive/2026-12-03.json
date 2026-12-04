@@ -2409,6 +2409,250 @@
     "venue": "T-Mobile Arena",
     "finStats": []
    }
+  },
+  "2026020459": {
+   "id": 2026020459,
+   "away": "MIN",
+   "home": "LAK",
+   "awayScore": 5,
+   "homeScore": 3,
+   "start": "2026-12-04T03:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "04:19",
+     "team": "MIN",
+     "who": "Maxim Shabanov",
+     "tag": "",
+     "ast": [
+      "R. Hartman",
+      "J. Brodin"
+     ],
+     "fin": false,
+     "clip": "6409247373112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "06:29",
+     "team": "LAK",
+     "who": "Trevor Moore",
+     "tag": "",
+     "ast": [
+      "Erik Haula"
+     ],
+     "fin": false,
+     "clip": "6409250191112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "17:55",
+     "team": "MIN",
+     "who": "Ryan Hartman",
+     "tag": "",
+     "ast": [
+      "Quinn Hughes",
+      "B. Faber"
+     ],
+     "fin": false,
+     "clip": "6409251293112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "02:18",
+     "team": "LAK",
+     "who": "Kevin Fiala",
+     "tag": "",
+     "ast": [
+      "M. Zuccarello",
+      "Quinton Byfield"
+     ],
+     "fin": false,
+     "clip": "6409251326112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "04:31",
+     "team": "MIN",
+     "who": "Matt Boldy",
+     "tag": "",
+     "ast": [
+      "B. Faber",
+      "K. Kaprizov"
+     ],
+     "fin": false,
+     "clip": "6409252484112",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "09:57",
+     "team": "LAK",
+     "who": "Artemi Panarin",
+     "tag": "YV",
+     "ast": [
+      "B. Clarke",
+      "A. Kempe"
+     ],
+     "fin": false,
+     "clip": "6409251226112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "13:16",
+     "team": "MIN",
+     "who": "Matt Kiersted",
+     "tag": "",
+     "ast": [
+      "Nick Foligno",
+      "N. Sturm"
+     ],
+     "fin": false,
+     "clip": "6409253000112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "18:25",
+     "team": "MIN",
+     "who": "Jesper Wallstedt",
+     "tag": "TM",
+     "ast": [],
+     "fin": false,
+     "clip": "",
+     "gtd": 1
+    }
+   ],
+   "goalies": "Jesper Wallstedt (MIN) 20 torjuntaa · Darcy Kuemper (LAK) 24 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "R. Hartman",
+     "team": "MIN",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "B. Faber",
+     "team": "MIN",
+     "pos": "D",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Jesper Wallstedt",
+     "team": "MIN",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.87
+    }
+   ],
+   "venue": "Crypto.com Arena",
+   "finStats": [
+    {
+     "name": "J. Armia",
+     "team": "LAK",
+     "opp": "MIN",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "12:27"
+    },
+    {
+     "name": "Erik Haula",
+     "team": "LAK",
+     "opp": "MIN",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": -1,
+     "sog": 1,
+     "toi": "13:45"
+    }
+   ],
+   "note": "Suomalaiset: Haula 0+1",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Jesper Wallstedt (MIN) 20 torjuntaa · Darcy Kuemper (LAK) 24 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "R. Hartman",
+      "team": "MIN",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "B. Faber",
+      "team": "MIN",
+      "pos": "D",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Jesper Wallstedt",
+      "team": "MIN",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.87
+     }
+    ],
+    "venue": "Crypto.com Arena",
+    "finStats": [
+     {
+      "name": "J. Armia",
+      "team": "LAK",
+      "opp": "MIN",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "12:27"
+     },
+     {
+      "name": "Erik Haula",
+      "team": "LAK",
+      "opp": "MIN",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": -1,
+      "sog": 1,
+      "toi": "13:45"
+     }
+    ]
+   }
   }
  }
 }
