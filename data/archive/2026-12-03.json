@@ -2127,7 +2127,7 @@
     }
    ],
    "note": "Suomalaiset: Rantanen 1+0, Hyry 1+0",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/dal-at-sea-recap-6409254078112",
    "videoId": "",
    "details": {
     "goalies": "",
@@ -2229,6 +2229,185 @@
       "toi": "47:59"
      }
     ]
+   }
+  },
+  "2026020458": {
+   "id": 2026020458,
+   "away": "UTA",
+   "home": "VGK",
+   "awayScore": 1,
+   "homeScore": 6,
+   "start": "2026-12-04T03:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "00:58",
+     "team": "UTA",
+     "who": "Logan Cooley",
+     "tag": "",
+     "ast": [
+      "D. Guenther",
+      "A. Lee"
+     ],
+     "fin": false,
+     "clip": "6409247831112",
+     "gtd": 16
+    },
+    {
+     "p": "1",
+     "t": "06:37",
+     "team": "VGK",
+     "who": "Jack Eichel",
+     "tag": "",
+     "ast": [
+      "M. Marner",
+      "R. Andersson"
+     ],
+     "fin": false,
+     "clip": "6409247273112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "12:34",
+     "team": "VGK",
+     "who": "Shea Theodore",
+     "tag": "",
+     "ast": [
+      "Brayden McNabb",
+      "Brett Howden"
+     ],
+     "fin": false,
+     "clip": "6409247697112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "19:12",
+     "team": "VGK",
+     "who": "Shea Theodore",
+     "tag": "",
+     "ast": [
+      "Nic Dowd"
+     ],
+     "fin": false,
+     "clip": "6409251869112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "11:42",
+     "team": "VGK",
+     "who": "Jeremy Lauzon",
+     "tag": "",
+     "ast": [
+      "D. Coghlan",
+      "Victor Olofsson"
+     ],
+     "fin": false,
+     "clip": "6409253966112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "18:25",
+     "team": "VGK",
+     "who": "Brayden McNabb",
+     "tag": "TM",
+     "ast": [],
+     "fin": false,
+     "clip": "6409253902112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "18:43",
+     "team": "VGK",
+     "who": "Raphael Lavoie",
+     "tag": "",
+     "ast": [
+      "Marc Gatcomb"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 2
+    }
+   ],
+   "goalies": "Sebastian Cossa (UTA) 27 torjuntaa · Adin Hill (VGK) 22 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Shea Theodore",
+     "team": "VGK",
+     "pos": "D",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Lauzon",
+     "team": "VGK",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "R. Lavoie",
+     "team": "VGK",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "T-Mobile Arena",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Sebastian Cossa (UTA) 27 torjuntaa · Adin Hill (VGK) 22 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Shea Theodore",
+      "team": "VGK",
+      "pos": "D",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Lauzon",
+      "team": "VGK",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "R. Lavoie",
+      "team": "VGK",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "T-Mobile Arena",
+    "finStats": []
    }
   }
  }
