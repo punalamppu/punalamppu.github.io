@@ -331,7 +331,7 @@
     }
    ],
    "note": "Suomalaiset: Lehkonen 1+0",
-   "recapUrl": "https://www.nhl.com/video/col-at-det-recap-6409245551112",
+   "recapUrl": "https://www.nhl.com/video/col-at-det-recap-6409247597112",
    "videoId": "",
    "details": {
     "goalies": "Scott Wedgewood (COL) 31 torjuntaa · Daniil Tarasov (DET) 21 torjuntaa",
@@ -518,7 +518,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/fla-at-tor-recap-6409245761112",
    "videoId": "",
    "details": {
     "goalies": "Jacob Markström (FLA) 28 torjuntaa · Sergei Bobrovski (TOR) 22 torjuntaa",
@@ -603,6 +603,525 @@
       "pm": 0,
       "sog": 1,
       "toi": "20:56"
+     }
+    ]
+   }
+  },
+  "2026020451": {
+   "id": 2026020451,
+   "away": "SJS",
+   "home": "NYR",
+   "awayScore": 3,
+   "homeScore": 10,
+   "start": "2026-12-04T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "00:34",
+     "team": "NYR",
+     "who": "Mika Zibanejad",
+     "tag": "",
+     "ast": [
+      "S. Durzi",
+      "E. Tolvanen"
+     ],
+     "fin": false,
+     "clip": "6409239953112",
+     "gtd": 8
+    },
+    {
+     "p": "1",
+     "t": "04:24",
+     "team": "NYR",
+     "who": "J.T. Miller",
+     "tag": "",
+     "ast": [
+      "A. Lafrenière",
+      "T. Kartye"
+     ],
+     "fin": false,
+     "clip": "6409239982112",
+     "gtd": 6
+    },
+    {
+     "p": "1",
+     "t": "05:14",
+     "team": "NYR",
+     "who": "Mika Zibanejad",
+     "tag": "YV",
+     "ast": [
+      "J. Miller",
+      "A. Fox"
+     ],
+     "fin": false,
+     "clip": "6409239498112",
+     "gtd": 9
+    },
+    {
+     "p": "1",
+     "t": "13:53",
+     "team": "NYR",
+     "who": "Marcus Pettersson",
+     "tag": "",
+     "ast": [
+      "G. Gawdin",
+      "T. Raddysh"
+     ],
+     "fin": false,
+     "clip": "6409241756112",
+     "gtd": 1
+    },
+    {
+     "p": "1",
+     "t": "15:41",
+     "team": "SJS",
+     "who": "Mason Marchment",
+     "tag": "YV",
+     "ast": [
+      "A. Wennberg",
+      "Macklin Celebrini"
+     ],
+     "fin": false,
+     "clip": "6409240780112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "00:18",
+     "team": "SJS",
+     "who": "Alexander Wennberg",
+     "tag": "",
+     "ast": [
+      "C. Graf",
+      "T. Toffoli"
+     ],
+     "fin": false,
+     "clip": "6409240826112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "04:02",
+     "team": "NYR",
+     "who": "Alexis Lafrenière",
+     "tag": "YV",
+     "ast": [
+      "J. Miller",
+      "M. Zibanejad"
+     ],
+     "fin": false,
+     "clip": "6409242337112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "14:51",
+     "team": "SJS",
+     "who": "Macklin Celebrini",
+     "tag": "",
+     "ast": [
+      "I. Stenberg",
+      "A. Wennberg"
+     ],
+     "fin": false,
+     "clip": "6409243625112",
+     "gtd": 14
+    },
+    {
+     "p": "2",
+     "t": "16:33",
+     "team": "NYR",
+     "who": "Will Cuylle",
+     "tag": "",
+     "ast": [
+      "A. Lafrenière",
+      "J. Miller"
+     ],
+     "fin": false,
+     "clip": "6409244413112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "17:25",
+     "team": "NYR",
+     "who": "Will Cuylle",
+     "tag": "",
+     "ast": [
+      "M. Sasson"
+     ],
+     "fin": false,
+     "clip": "6409243147112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "19:51",
+     "team": "NYR",
+     "who": "J.T. Miller",
+     "tag": "",
+     "ast": [
+      "A. Lafrenière"
+     ],
+     "fin": false,
+     "clip": "6409243650112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "07:53",
+     "team": "NYR",
+     "who": "Tye Kartye",
+     "tag": "YV",
+     "ast": [
+      "A. Lafrenière",
+      "A. Fox"
+     ],
+     "fin": false,
+     "clip": "6409246410112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "09:01",
+     "team": "NYR",
+     "who": "Max Sasson",
+     "tag": "",
+     "ast": [
+      "Noah Laba",
+      "W. Cuylle"
+     ],
+     "fin": false,
+     "clip": "6409245340112",
+     "gtd": 6
+    }
+   ],
+   "goalies": "Alex Nedeljkovic (SJS) 13 torjuntaa · Dylan Garand (NYR) 21 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Miller",
+     "team": "NYR",
+     "pos": "C",
+     "goals": 2,
+     "assists": 3,
+     "points": 5,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "A. Lafrenière",
+     "team": "NYR",
+     "pos": "L",
+     "goals": 1,
+     "assists": 4,
+     "points": 5,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "M. Zibanejad",
+     "team": "NYR",
+     "pos": "C",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    }
+   ],
+   "venue": "Madison Square Garden",
+   "finStats": [
+    {
+     "name": "E. Tolvanen",
+     "team": "NYR",
+     "opp": "SJS",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 0,
+     "sog": 3,
+     "toi": "16:47"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Alex Nedeljkovic (SJS) 13 torjuntaa · Dylan Garand (NYR) 21 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Miller",
+      "team": "NYR",
+      "pos": "C",
+      "goals": 2,
+      "assists": 3,
+      "points": 5,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "A. Lafrenière",
+      "team": "NYR",
+      "pos": "L",
+      "goals": 1,
+      "assists": 4,
+      "points": 5,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "M. Zibanejad",
+      "team": "NYR",
+      "pos": "C",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     }
+    ],
+    "venue": "Madison Square Garden",
+    "finStats": [
+     {
+      "name": "E. Tolvanen",
+      "team": "NYR",
+      "opp": "SJS",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 0,
+      "sog": 3,
+      "toi": "16:47"
+     }
+    ]
+   }
+  },
+  "2026020453": {
+   "id": 2026020453,
+   "away": "CBJ",
+   "home": "CAR",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-12-04T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:31",
+     "team": "CAR",
+     "who": "Seth Jarvis",
+     "tag": "YV",
+     "ast": [
+      "Taylor Hall",
+      "J. Blake"
+     ],
+     "fin": false,
+     "clip": "6409239298112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "02:49",
+     "team": "CBJ",
+     "who": "Matthew Knies",
+     "tag": "",
+     "ast": [
+      "L. Del Bel Belluz",
+      "K. Johnson"
+     ],
+     "fin": false,
+     "clip": "6409243061112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "15:59",
+     "team": "CAR",
+     "who": "Sean Walker",
+     "tag": "",
+     "ast": [
+      "J. Kotkaniemi",
+      "K. Miller"
+     ],
+     "fin": false,
+     "clip": "6409244390112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "12:03",
+     "team": "CBJ",
+     "who": "Kent Johnson",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409245834112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "12:49",
+     "team": "CBJ",
+     "who": "Charlie Coyle",
+     "tag": "",
+     "ast": [
+      "Cole Sillinger",
+      "Z. Werenski"
+     ],
+     "fin": false,
+     "clip": "6409245646112",
+     "gtd": 6
+    }
+   ],
+   "goalies": "Jet Greaves (CBJ) 40 torjuntaa · Pjotr Kotšetkov (CAR) 25 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Jet Greaves",
+     "team": "CBJ",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.952
+    },
+    {
+     "star": 2,
+     "name": "C. Coyle",
+     "team": "CBJ",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "S. Jarvis",
+     "team": "CAR",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Lenovo Center",
+   "finStats": [
+    {
+     "name": "M. Pyyhtiä",
+     "team": "CBJ",
+     "opp": "CAR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "12:33"
+    },
+    {
+     "name": "Sebastian Aho",
+     "team": "CAR",
+     "opp": "CBJ",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 4,
+     "toi": "24:24"
+    },
+    {
+     "name": "J. Kotkaniemi",
+     "team": "CAR",
+     "opp": "CBJ",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 0,
+     "toi": "08:19"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Jet Greaves (CBJ) 40 torjuntaa · Pjotr Kotšetkov (CAR) 25 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Jet Greaves",
+      "team": "CBJ",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.952
+     },
+     {
+      "star": 2,
+      "name": "C. Coyle",
+      "team": "CBJ",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "S. Jarvis",
+      "team": "CAR",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Lenovo Center",
+    "finStats": [
+     {
+      "name": "M. Pyyhtiä",
+      "team": "CBJ",
+      "opp": "CAR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "12:33"
+     },
+     {
+      "name": "Sebastian Aho",
+      "team": "CAR",
+      "opp": "CBJ",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 4,
+      "toi": "24:24"
+     },
+     {
+      "name": "J. Kotkaniemi",
+      "team": "CAR",
+      "opp": "CBJ",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 0,
+      "toi": "08:19"
      }
     ]
    }
