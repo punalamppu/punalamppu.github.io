@@ -1329,6 +1329,600 @@
      }
     ]
    }
+  },
+  "2026020454": {
+   "id": 2026020454,
+   "away": "CHI",
+   "home": "NSH",
+   "awayScore": 0,
+   "homeScore": 6,
+   "start": "2026-12-04T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:55",
+     "team": "NSH",
+     "who": "Ross Colton",
+     "tag": "",
+     "ast": [
+      "Brady Skjei"
+     ],
+     "fin": false,
+     "clip": "6409241938112",
+     "gtd": 8
+    },
+    {
+     "p": "1",
+     "t": "04:33",
+     "team": "NSH",
+     "who": "Roman Josi",
+     "tag": "",
+     "ast": [
+      "S. Stamkos",
+      "R. O'Reilly"
+     ],
+     "fin": false,
+     "clip": "6409242394112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "04:25",
+     "team": "NSH",
+     "who": "Steven Stamkos",
+     "tag": "",
+     "ast": [
+      "R. O'Reilly",
+      "M. Bourque"
+     ],
+     "fin": false,
+     "clip": "6409246303112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "06:19",
+     "team": "NSH",
+     "who": "Jonathan Marchessault",
+     "tag": "YV",
+     "ast": [
+      "R. O'Reilly",
+      "F. Forsberg"
+     ],
+     "fin": false,
+     "clip": "6409244841112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "09:58",
+     "team": "NSH",
+     "who": "Steven Stamkos",
+     "tag": "",
+     "ast": [
+      "M. Bourque",
+      "Brady Skjei"
+     ],
+     "fin": false,
+     "clip": "6409246699112",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "05:58",
+     "team": "NSH",
+     "who": "Jonathan Marchessault",
+     "tag": "",
+     "ast": [
+      "A. Kerfoot",
+      "Jayden Struble"
+     ],
+     "fin": false,
+     "clip": "6409249119112",
+     "gtd": 6
+    }
+   ],
+   "goalies": "Spencer Knight (CHI) 12 torjuntaa · Juuse Saros (NSH) 11 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "S. Stamkos",
+     "team": "NSH",
+     "pos": "C",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Juuse Saros",
+     "team": "NSH",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 1.0
+    },
+    {
+     "star": 3,
+     "name": "J. Marchessault",
+     "team": "NSH",
+     "pos": "R",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Bridgestone Arena",
+   "finStats": [
+    {
+     "name": "T. Teräväinen",
+     "team": "CHI",
+     "opp": "NSH",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "14:49"
+    },
+    {
+     "name": "Juuse Saros",
+     "team": "NSH",
+     "opp": "CHI",
+     "pos": "MV",
+     "saves": 11,
+     "shots": 11,
+     "dec": "W",
+     "toi": "59:52"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Spencer Knight (CHI) 12 torjuntaa · Juuse Saros (NSH) 11 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "S. Stamkos",
+      "team": "NSH",
+      "pos": "C",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Juuse Saros",
+      "team": "NSH",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 1.0
+     },
+     {
+      "star": 3,
+      "name": "J. Marchessault",
+      "team": "NSH",
+      "pos": "R",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Bridgestone Arena",
+    "finStats": [
+     {
+      "name": "T. Teräväinen",
+      "team": "CHI",
+      "opp": "NSH",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "14:49"
+     },
+     {
+      "name": "Juuse Saros",
+      "team": "NSH",
+      "opp": "CHI",
+      "pos": "MV",
+      "saves": 11,
+      "shots": 11,
+      "dec": "W",
+      "toi": "59:52"
+     }
+    ]
+   }
+  },
+  "2026020455": {
+   "id": 2026020455,
+   "away": "BUF",
+   "home": "CGY",
+   "awayScore": 4,
+   "homeScore": 0,
+   "start": "2026-12-04T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "13:14",
+     "team": "BUF",
+     "who": "Mattias Samuelsson",
+     "tag": "",
+     "ast": [
+      "J.Kulich"
+     ],
+     "fin": false,
+     "clip": "6409246809112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "19:41",
+     "team": "BUF",
+     "who": "Zach Benson",
+     "tag": "",
+     "ast": [
+      "T. Thompson",
+      "R. Dahlin"
+     ],
+     "fin": false,
+     "clip": "6409246834112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "13:34",
+     "team": "BUF",
+     "who": "Mattias Samuelsson",
+     "tag": "",
+     "ast": [
+      "Jason Zucker",
+      "K. Helenius"
+     ],
+     "fin": false,
+     "clip": "6409248350112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "17:36",
+     "team": "BUF",
+     "who": "Ryan McLeod",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409247980112",
+     "gtd": 2
+    }
+   ],
+   "goalies": "Ukko-Pekka Luukkonen (BUF) 35 torjuntaa · Dustin Wolf (CGY) 19 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Ukko-Pekka Luukkonen",
+     "team": "BUF",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 1.0
+    },
+    {
+     "star": 2,
+     "name": "M. Samuelsson",
+     "team": "BUF",
+     "pos": "D",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Zach Benson",
+     "team": "BUF",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Scotiabank Saddledome",
+   "finStats": [
+    {
+     "name": "K. Helenius",
+     "team": "BUF",
+     "opp": "CGY",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 0,
+     "toi": "11:34"
+    },
+    {
+     "name": "Ukko-Pekka Luukkonen",
+     "team": "BUF",
+     "opp": "CGY",
+     "pos": "MV",
+     "saves": 35,
+     "shots": 35,
+     "dec": "W",
+     "toi": "59:53"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Ukko-Pekka Luukkonen (BUF) 35 torjuntaa · Dustin Wolf (CGY) 19 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Ukko-Pekka Luukkonen",
+      "team": "BUF",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 1.0
+     },
+     {
+      "star": 2,
+      "name": "M. Samuelsson",
+      "team": "BUF",
+      "pos": "D",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Scotiabank Saddledome",
+    "finStats": [
+     {
+      "name": "K. Helenius",
+      "team": "BUF",
+      "opp": "CGY",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 0,
+      "toi": "11:34"
+     },
+     {
+      "name": "Ukko-Pekka Luukkonen",
+      "team": "BUF",
+      "opp": "CGY",
+      "pos": "MV",
+      "saves": 35,
+      "shots": 35,
+      "dec": "W",
+      "toi": "59:53"
+     }
+    ]
+   }
+  },
+  "2026020456": {
+   "id": 2026020456,
+   "away": "WSH",
+   "home": "EDM",
+   "awayScore": 2,
+   "homeScore": 4,
+   "start": "2026-12-04T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "01:30",
+     "team": "EDM",
+     "who": "Vasili Podkolzin",
+     "tag": "",
+     "ast": [
+      "E. Bouchard",
+      "C. McDavid"
+     ],
+     "fin": false,
+     "clip": "6409245124112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "16:09",
+     "team": "WSH",
+     "who": "Alex Tuch",
+     "tag": "YV",
+     "ast": [
+      "C. Hutson",
+      "I. Protas"
+     ],
+     "fin": false,
+     "clip": "6409246911112",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "04:59",
+     "team": "EDM",
+     "who": "Leon Draisaitl",
+     "tag": "",
+     "ast": [
+      "V. Podkolzin",
+      "R. Shea"
+     ],
+     "fin": false,
+     "clip": "6409246568112",
+     "gtd": 27
+    },
+    {
+     "p": "3",
+     "t": "08:39",
+     "team": "EDM",
+     "who": "Connor McDavid",
+     "tag": "",
+     "ast": [
+      "E. Bouchard",
+      "L. Draisaitl"
+     ],
+     "fin": false,
+     "clip": "6409248626112",
+     "gtd": 18
+    },
+    {
+     "p": "3",
+     "t": "15:34",
+     "team": "WSH",
+     "who": "Cole Hutson",
+     "tag": "",
+     "ast": [
+      "R. Leonard",
+      "D. Strome"
+     ],
+     "fin": false,
+     "clip": "6409247774112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "18:36",
+     "team": "EDM",
+     "who": "Vasili Podkolzin",
+     "tag": "TM",
+     "ast": [
+      "C. McDavid"
+     ],
+     "fin": false,
+     "clip": "6409249082112",
+     "gtd": 16
+    }
+   ],
+   "goalies": "Logan Thompson (WSH) 27 torjuntaa · Devon Levi (EDM) 31 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Devon Levi",
+     "team": "EDM",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.939
+    },
+    {
+     "star": 2,
+     "name": "V. Podkolzin",
+     "team": "EDM",
+     "pos": "R",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "C. McDavid",
+     "team": "EDM",
+     "pos": "C",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    }
+   ],
+   "venue": "Rogers Place",
+   "finStats": [
+    {
+     "name": "K. Kapanen",
+     "team": "EDM",
+     "opp": "WSH",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 4,
+     "toi": "18:45"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Logan Thompson (WSH) 27 torjuntaa · Devon Levi (EDM) 31 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Devon Levi",
+      "team": "EDM",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.939
+     },
+     {
+      "star": 2,
+      "name": "V. Podkolzin",
+      "team": "EDM",
+      "pos": "R",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "C. McDavid",
+      "team": "EDM",
+      "pos": "C",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     }
+    ],
+    "venue": "Rogers Place",
+    "finStats": [
+     {
+      "name": "K. Kapanen",
+      "team": "EDM",
+      "opp": "WSH",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 4,
+      "toi": "18:45"
+     }
+    ]
+   }
   }
  }
 }
