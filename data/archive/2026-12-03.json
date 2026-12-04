@@ -1,0 +1,388 @@
+{
+ "gameDate": "2026-12-03",
+ "games": {
+  "2026020449": {
+   "id": 2026020449,
+   "away": "NJD",
+   "home": "OTT",
+   "awayScore": 5,
+   "homeScore": 1,
+   "start": "2026-12-04T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "09:49",
+     "team": "NJD",
+     "who": "Timo Meier",
+     "tag": "",
+     "ast": [
+      "J. Hughes"
+     ],
+     "fin": false,
+     "clip": "6409240364112",
+     "gtd": 10
+    },
+    {
+     "p": "1",
+     "t": "18:36",
+     "team": "OTT",
+     "who": "Shane Pinto",
+     "tag": "",
+     "ast": [
+      "D. Batherson",
+      "W. Foegele"
+     ],
+     "fin": false,
+     "clip": "6409242359112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "04:46",
+     "team": "NJD",
+     "who": "Arseny Gritsyuk",
+     "tag": "",
+     "ast": [
+      "L. Evangelista",
+      "J. Siegenthaler"
+     ],
+     "fin": false,
+     "clip": "6409242491112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "10:44",
+     "team": "NJD",
+     "who": "Nico Hischier",
+     "tag": "",
+     "ast": [
+      "A. Gritsyuk"
+     ],
+     "fin": false,
+     "clip": "6409243092112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "16:55",
+     "team": "NJD",
+     "who": "Jack Hughes",
+     "tag": "",
+     "ast": [
+      "L. Hämeenaho"
+     ],
+     "fin": false,
+     "clip": "6409244105112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "16:17",
+     "team": "NJD",
+     "who": "Connor Brown",
+     "tag": "TM",
+     "ast": [
+      "J. Boqvist"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 10
+    }
+   ],
+   "goalies": "Connor Hellebuyck (NJD) 25 torjuntaa · Linus Ullmark (OTT) 16 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Hughes",
+     "team": "NJD",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "A. Gritsyuk",
+     "team": "NJD",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "S. Pinto",
+     "team": "OTT",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Canadian Tire Centre",
+   "finStats": [
+    {
+     "name": "L. Hämeenaho",
+     "team": "NJD",
+     "opp": "OTT",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 2,
+     "toi": "09:49"
+    },
+    {
+     "name": "N. Matinpalo",
+     "team": "OTT",
+     "opp": "NJD",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "16:16"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Connor Hellebuyck (NJD) 25 torjuntaa · Linus Ullmark (OTT) 16 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Hughes",
+      "team": "NJD",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "A. Gritsyuk",
+      "team": "NJD",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "S. Pinto",
+      "team": "OTT",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Canadian Tire Centre",
+    "finStats": [
+     {
+      "name": "L. Hämeenaho",
+      "team": "NJD",
+      "opp": "OTT",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 2,
+      "toi": "09:49"
+     },
+     {
+      "name": "N. Matinpalo",
+      "team": "OTT",
+      "opp": "NJD",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "16:16"
+     }
+    ]
+   }
+  },
+  "2026020450": {
+   "id": 2026020450,
+   "away": "COL",
+   "home": "DET",
+   "awayScore": 4,
+   "homeScore": 0,
+   "start": "2026-12-04T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "05:16",
+     "team": "COL",
+     "who": "Logan O'Connor",
+     "tag": "",
+     "ast": [
+      "S. Malinski",
+      "P. Kelly"
+     ],
+     "fin": false,
+     "clip": "6409240156112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "07:44",
+     "team": "COL",
+     "who": "Nazem Kadri",
+     "tag": "",
+     "ast": [
+      "N. Roy",
+      "S. Malinski"
+     ],
+     "fin": false,
+     "clip": "6409242778112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "11:55",
+     "team": "COL",
+     "who": "Artturi Lehkonen",
+     "tag": "",
+     "ast": [
+      "S. Malinski",
+      "P. Kelly"
+     ],
+     "fin": true,
+     "clip": "6409242241112",
+     "gtd": 19
+    },
+    {
+     "p": "2",
+     "t": "18:24",
+     "team": "COL",
+     "who": "Adam Beckman",
+     "tag": "YV",
+     "ast": [
+      "N. Roy"
+     ],
+     "fin": false,
+     "clip": "6409243223112",
+     "gtd": 1
+    }
+   ],
+   "goalies": "Scott Wedgewood (COL) 31 torjuntaa · Daniil Tarasov (DET) 21 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Scott Wedgewood",
+     "team": "COL",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 1.0
+    },
+    {
+     "star": 2,
+     "name": "S. Malinski",
+     "team": "COL",
+     "pos": "D",
+     "goals": 0,
+     "assists": 3,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Scott Wedgewood",
+     "team": "COL",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 1.0
+    }
+   ],
+   "venue": "Little Caesars Arena",
+   "finStats": [
+    {
+     "name": "A. Lehkonen",
+     "team": "COL",
+     "opp": "DET",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 1,
+     "sog": 2,
+     "toi": "16:55"
+    }
+   ],
+   "note": "Suomalaiset: Lehkonen 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Scott Wedgewood (COL) 31 torjuntaa · Daniil Tarasov (DET) 21 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Scott Wedgewood",
+      "team": "COL",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 1.0
+     },
+     {
+      "star": 2,
+      "name": "S. Malinski",
+      "team": "COL",
+      "pos": "D",
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Scott Wedgewood",
+      "team": "COL",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 1.0
+     }
+    ],
+    "venue": "Little Caesars Arena",
+    "finStats": [
+     {
+      "name": "A. Lehkonen",
+      "team": "COL",
+      "opp": "DET",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 1,
+      "sog": 2,
+      "toi": "16:55"
+     }
+    ]
+   }
+  }
+ }
+}
