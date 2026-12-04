@@ -87,7 +87,7 @@
       "J. Boqvist"
      ],
      "fin": false,
-     "clip": "",
+     "clip": "6409246898112",
      "gtd": 10
     }
    ],
@@ -152,7 +152,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/njd-at-ott-recap-6409246821112",
    "videoId": "",
    "details": {
     "goalies": "Connor Hellebuyck (NJD) 25 torjuntaa · Linus Ullmark (OTT) 16 torjuntaa",
@@ -331,7 +331,7 @@
     }
    ],
    "note": "Suomalaiset: Lehkonen 1+0",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/col-at-det-recap-6409245551112",
    "videoId": "",
    "details": {
     "goalies": "Scott Wedgewood (COL) 31 torjuntaa · Daniil Tarasov (DET) 21 torjuntaa",
@@ -380,6 +380,229 @@
       "pm": 1,
       "sog": 2,
       "toi": "16:55"
+     }
+    ]
+   }
+  },
+  "2026020448": {
+   "id": 2026020448,
+   "away": "FLA",
+   "home": "TOR",
+   "awayScore": 2,
+   "homeScore": 1,
+   "start": "2026-12-04T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:37",
+     "team": "FLA",
+     "who": "Brad Marchand",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409237995112",
+     "gtd": 2
+    },
+    {
+     "p": "1",
+     "t": "17:17",
+     "team": "TOR",
+     "who": "Auston Matthews",
+     "tag": "YV",
+     "ast": [
+      "G. McKenna",
+      "D. Raddysh"
+     ],
+     "fin": false,
+     "clip": "6409241562112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "12:26",
+     "team": "FLA",
+     "who": "Seth Jones",
+     "tag": "",
+     "ast": [
+      "M. Tkachuk",
+      "S. Bennett"
+     ],
+     "fin": false,
+     "clip": "6409244092112",
+     "gtd": 4
+    }
+   ],
+   "goalies": "Jacob Markström (FLA) 28 torjuntaa · Sergei Bobrovski (TOR) 22 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Jacob Markström",
+     "team": "FLA",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.966
+    },
+    {
+     "star": 2,
+     "name": "Seth Jones",
+     "team": "FLA",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "A. Matthews",
+     "team": "TOR",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Scotiabank Arena",
+   "finStats": [
+    {
+     "name": "A. Lundell",
+     "team": "FLA",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 0,
+     "toi": "14:45"
+    },
+    {
+     "name": "A. Barkov",
+     "team": "FLA",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "19:06"
+    },
+    {
+     "name": "E. Luostarinen",
+     "team": "FLA",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "15:32"
+    },
+    {
+     "name": "Niko Mikkola",
+     "team": "FLA",
+     "opp": "TOR",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "20:56"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Jacob Markström (FLA) 28 torjuntaa · Sergei Bobrovski (TOR) 22 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Jacob Markström",
+      "team": "FLA",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.966
+     },
+     {
+      "star": 2,
+      "name": "Seth Jones",
+      "team": "FLA",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "A. Matthews",
+      "team": "TOR",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Scotiabank Arena",
+    "finStats": [
+     {
+      "name": "A. Lundell",
+      "team": "FLA",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 0,
+      "toi": "14:45"
+     },
+     {
+      "name": "A. Barkov",
+      "team": "FLA",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "19:06"
+     },
+     {
+      "name": "E. Luostarinen",
+      "team": "FLA",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "15:32"
+     },
+     {
+      "name": "Niko Mikkola",
+      "team": "FLA",
+      "opp": "TOR",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "20:56"
      }
     ]
    }
