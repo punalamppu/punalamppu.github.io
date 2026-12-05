@@ -502,6 +502,252 @@
      }
     ]
    }
+  },
+  "2026020463": {
+   "id": 2026020463,
+   "away": "SEA",
+   "home": "ANA",
+   "awayScore": 4,
+   "homeScore": 7,
+   "start": "2026-12-05T03:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "04:42",
+     "team": "ANA",
+     "who": "Drew Helleson",
+     "tag": "",
+     "ast": [
+      "M. Granlund",
+      "A. Killorn"
+     ],
+     "fin": false,
+     "clip": "6409299087112",
+     "gtd": 1
+    },
+    {
+     "p": "1",
+     "t": "08:56",
+     "team": "ANA",
+     "who": "Cutter Gauthier",
+     "tag": "",
+     "ast": [
+      "L. Carlsson"
+     ],
+     "fin": false,
+     "clip": "6409298690112",
+     "gtd": 25
+    },
+    {
+     "p": "1",
+     "t": "11:42",
+     "team": "SEA",
+     "who": "Brandon Montour",
+     "tag": "",
+     "ast": [
+      "C. Stephenson"
+     ],
+     "fin": false,
+     "clip": "6409300937112",
+     "gtd": 6
+    },
+    {
+     "p": "1",
+     "t": "18:40",
+     "team": "ANA",
+     "who": "Troy Terry",
+     "tag": "",
+     "ast": [
+      "A. Killorn",
+      "T. Luneau"
+     ],
+     "fin": false,
+     "clip": "6409299306112",
+     "gtd": 1
+    },
+    {
+     "p": "1",
+     "t": "19:21",
+     "team": "SEA",
+     "who": "Chandler Stephenson",
+     "tag": "",
+     "ast": [
+      "F. Gaudreau",
+      "J. Eberle"
+     ],
+     "fin": false,
+     "clip": "6409301659112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "07:29",
+     "team": "ANA",
+     "who": "Stian Solberg",
+     "tag": "",
+     "ast": [
+      "Frank Vatrano"
+     ],
+     "fin": false,
+     "clip": "6409301021112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "07:56",
+     "team": "SEA",
+     "who": "Matthew Wood",
+     "tag": "",
+     "ast": [
+      "B. Montour",
+      "J. Firkus"
+     ],
+     "fin": false,
+     "clip": "6409301787112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "11:35",
+     "team": "ANA",
+     "who": "Beckett Sennecke",
+     "tag": "YV",
+     "ast": [
+      "J. LaCombe",
+      "Lukas Dostal"
+     ],
+     "fin": false,
+     "clip": "6409302113112",
+     "gtd": 15
+    },
+    {
+     "p": "3",
+     "t": "03:36",
+     "team": "SEA",
+     "who": "Ryan Lindgren",
+     "tag": "",
+     "ast": [
+      "V. Ottavainen",
+      "M. Wood"
+     ],
+     "fin": false,
+     "clip": "6409306691112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "09:21",
+     "team": "ANA",
+     "who": "Judd Caulfield",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409306119112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "15:03",
+     "team": "ANA",
+     "who": "Mikael Granlund",
+     "tag": "YV",
+     "ast": [
+      "C. Gauthier",
+      "J. LaCombe"
+     ],
+     "fin": true,
+     "clip": "6409307196112",
+     "gtd": 9
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Honda Center",
+   "finStats": [
+    {
+     "name": "K. Kakko",
+     "team": "SEA",
+     "opp": "ANA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "18:46"
+    },
+    {
+     "name": "V. Ottavainen",
+     "team": "SEA",
+     "opp": "ANA",
+     "pos": "P",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 1,
+     "toi": "07:40"
+    },
+    {
+     "name": "M. Granlund",
+     "team": "ANA",
+     "opp": "SEA",
+     "pos": "H",
+     "g": 1,
+     "a": 1,
+     "p": 2,
+     "pm": 1,
+     "sog": 1,
+     "toi": "19:53"
+    }
+   ],
+   "note": "Suomalaiset: Granlund 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Honda Center",
+    "finStats": [
+     {
+      "name": "K. Kakko",
+      "team": "SEA",
+      "opp": "ANA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "18:46"
+     },
+     {
+      "name": "V. Ottavainen",
+      "team": "SEA",
+      "opp": "ANA",
+      "pos": "P",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 1,
+      "toi": "07:40"
+     },
+     {
+      "name": "M. Granlund",
+      "team": "ANA",
+      "opp": "SEA",
+      "pos": "H",
+      "g": 1,
+      "a": 1,
+      "p": 2,
+      "pm": 1,
+      "sog": 1,
+      "toi": "19:53"
+     }
+    ]
+   }
   }
  }
 }
