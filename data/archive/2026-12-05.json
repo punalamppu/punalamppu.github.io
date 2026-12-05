@@ -58,7 +58,7 @@
      "who": "Morgan Geekie",
      "tag": "",
      "ast": [
-      "F. Minten",
+      "Fraser Minten",
       "JJ Peterka"
      ],
      "fin": false,
@@ -87,7 +87,7 @@
      "tag": "",
      "ast": [
       "W. Borgen",
-      "F. Minten"
+      "Fraser Minten"
      ],
      "fin": false,
      "clip": "6409322620112",
@@ -644,6 +644,290 @@
       "shots": 25,
       "dec": "L",
       "toi": "58:51"
+     }
+    ]
+   }
+  },
+  "2026020467": {
+   "id": 2026020467,
+   "away": "NJD",
+   "home": "PIT",
+   "awayScore": 7,
+   "homeScore": 4,
+   "start": "2026-12-05T20:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:01",
+     "team": "NJD",
+     "who": "Jack Hughes",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409323215112",
+     "gtd": 14
+    },
+    {
+     "p": "1",
+     "t": "13:10",
+     "team": "NJD",
+     "who": "Arseny Gritsyuk",
+     "tag": "",
+     "ast": [
+      "N. Hischier"
+     ],
+     "fin": false,
+     "clip": "6409323243112",
+     "gtd": 11
+    },
+    {
+     "p": "1",
+     "t": "13:44",
+     "team": "NJD",
+     "who": "Luke Evangelista",
+     "tag": "",
+     "ast": [
+      "A. Gritsyuk"
+     ],
+     "fin": false,
+     "clip": "6409325384112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "09:25",
+     "team": "PIT",
+     "who": "Rickard Rakell",
+     "tag": "",
+     "ast": [
+      "C. Dewar",
+      "Trevor van Riemsdyk"
+     ],
+     "fin": false,
+     "clip": "6409325945112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "09:59",
+     "team": "PIT",
+     "who": "Sidney Crosby",
+     "tag": "",
+     "ast": [
+      "K. Letang",
+      "E. Malkin"
+     ],
+     "fin": false,
+     "clip": "6409326247112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "04:15",
+     "team": "NJD",
+     "who": "Connor Brown",
+     "tag": "",
+     "ast": [
+      "T. Meier",
+      "J. Hughes"
+     ],
+     "fin": false,
+     "clip": "6409328614112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "05:52",
+     "team": "PIT",
+     "who": "Rutger McGroarty",
+     "tag": "",
+     "ast": [
+      "E. Karlsson",
+      "V. Koivunen"
+     ],
+     "fin": false,
+     "clip": "6409328234112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "06:31",
+     "team": "PIT",
+     "who": "Tommy Novak",
+     "tag": "",
+     "ast": [
+      "K. Korczak",
+      "B. Kindel"
+     ],
+     "fin": false,
+     "clip": "6409328033112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "09:02",
+     "team": "NJD",
+     "who": "Jack Hughes",
+     "tag": "YV",
+     "ast": [
+      "N. Hischier",
+      "A. Gritsyuk"
+     ],
+     "fin": false,
+     "clip": "6409327655112",
+     "gtd": 15
+    },
+    {
+     "p": "3",
+     "t": "17:55",
+     "team": "NJD",
+     "who": "Connor Brown",
+     "tag": "TM",
+     "ast": [
+      "J. Hughes"
+     ],
+     "fin": false,
+     "clip": "6409329728112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "18:11",
+     "team": "NJD",
+     "who": "Luke Evangelista",
+     "tag": "TM",
+     "ast": [
+      "C. Glass",
+      "D. Hamilton"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 7
+    }
+   ],
+   "goalies": "Jake Allen (NJD) 30 torjuntaa · Arturs Silovs (PIT) 29 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Hughes",
+     "team": "NJD",
+     "pos": "C",
+     "goals": 2,
+     "assists": 2,
+     "points": 4,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "C. Brown",
+     "team": "NJD",
+     "pos": "R",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "S. Crosby",
+     "team": "PIT",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "PPG Paints Arena",
+   "finStats": [
+    {
+     "name": "L. Hämeenaho",
+     "team": "NJD",
+     "opp": "PIT",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "10:34"
+    },
+    {
+     "name": "V. Koivunen",
+     "team": "PIT",
+     "opp": "NJD",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": -1,
+     "sog": 0,
+     "toi": "13:14"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Jake Allen (NJD) 30 torjuntaa · Arturs Silovs (PIT) 29 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Hughes",
+      "team": "NJD",
+      "pos": "C",
+      "goals": 2,
+      "assists": 2,
+      "points": 4,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "C. Brown",
+      "team": "NJD",
+      "pos": "R",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "S. Crosby",
+      "team": "PIT",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "PPG Paints Arena",
+    "finStats": [
+     {
+      "name": "L. Hämeenaho",
+      "team": "NJD",
+      "opp": "PIT",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "10:34"
+     },
+     {
+      "name": "V. Koivunen",
+      "team": "PIT",
+      "opp": "NJD",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": -1,
+      "sog": 0,
+      "toi": "13:14"
      }
     ]
    }
