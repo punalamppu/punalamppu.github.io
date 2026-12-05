@@ -119,6 +119,121 @@
      }
     ]
    }
+  },
+  "2026020461": {
+   "id": 2026020461,
+   "away": "CHI",
+   "home": "STL",
+   "awayScore": 0,
+   "homeScore": 3,
+   "start": "2026-12-05T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "11:28",
+     "team": "STL",
+     "who": "Jimmy Snuggerud",
+     "tag": "",
+     "ast": [
+      "L. Mailloux",
+      "R. Thomas"
+     ],
+     "fin": false,
+     "clip": "6409294419112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "17:28",
+     "team": "STL",
+     "who": "Pius Suter",
+     "tag": "YV",
+     "ast": [
+      "J. Snuggerud",
+      "P. Broberg"
+     ],
+     "fin": false,
+     "clip": "6409298740112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "18:38",
+     "team": "STL",
+     "who": "Jimmy Snuggerud",
+     "tag": "TM",
+     "ast": [
+      "R. Thomas"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 16
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Enterprise Center",
+   "finStats": [
+    {
+     "name": "T. Teräväinen",
+     "team": "CHI",
+     "opp": "STL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "13:34"
+    },
+    {
+     "name": "A. Kaskimäki",
+     "team": "STL",
+     "opp": "CHI",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "13:37"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Enterprise Center",
+    "finStats": [
+     {
+      "name": "T. Teräväinen",
+      "team": "CHI",
+      "opp": "STL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "13:34"
+     },
+     {
+      "name": "A. Kaskimäki",
+      "team": "STL",
+      "opp": "CHI",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "13:37"
+     }
+    ]
+   }
   }
  }
 }
