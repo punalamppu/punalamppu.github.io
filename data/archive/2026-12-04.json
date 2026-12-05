@@ -1,0 +1,124 @@
+{
+ "gameDate": "2026-12-04",
+ "games": {
+  "2026020460": {
+   "id": 2026020460,
+   "away": "SJS",
+   "home": "NYI",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-12-05T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "08:22",
+     "team": "NYI",
+     "who": "Emil Heineman",
+     "tag": "",
+     "ast": [
+      "L. Stanley",
+      "M. Barzal"
+     ],
+     "fin": false,
+     "clip": "6409293798112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "10:07",
+     "team": "SJS",
+     "who": "Mason Marchment",
+     "tag": "",
+     "ast": [
+      "S. Dickinson"
+     ],
+     "fin": false,
+     "clip": "6409295210112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "15:30",
+     "team": "SJS",
+     "who": "Macklin Celebrini",
+     "tag": "YV",
+     "ast": [
+      "I. Stenberg",
+      "L. Cagnoni"
+     ],
+     "fin": false,
+     "clip": "6409296987112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "19:21",
+     "team": "SJS",
+     "who": "Mason Marchment",
+     "tag": "",
+     "ast": [
+      "D. Nurse",
+      "M. Kesselring"
+     ],
+     "fin": false,
+     "clip": "6409294334112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "04:43",
+     "team": "NYI",
+     "who": "Mathew Barzal",
+     "tag": "YV",
+     "ast": [
+      "Bo Horvat",
+      "M. Maccelli"
+     ],
+     "fin": false,
+     "clip": "6409296041112",
+     "gtd": 3
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "UBS Arena",
+   "finStats": [
+    {
+     "name": "M. Maccelli",
+     "team": "NYI",
+     "opp": "SJS",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": -1,
+     "sog": 1,
+     "toi": "17:47"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "UBS Arena",
+    "finStats": [
+     {
+      "name": "M. Maccelli",
+      "team": "NYI",
+      "opp": "SJS",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": -1,
+      "sog": 1,
+      "toi": "17:47"
+     }
+    ]
+   }
+  }
+ }
+}
