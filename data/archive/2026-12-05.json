@@ -1,0 +1,652 @@
+{
+ "gameDate": "2026-12-05",
+ "games": {
+  "2026020464": {
+   "id": 2026020464,
+   "away": "DET",
+   "home": "BOS",
+   "awayScore": 3,
+   "homeScore": 6,
+   "start": "2026-12-05T18:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "06:48",
+     "team": "DET",
+     "who": "Andrew Copp",
+     "tag": "YV",
+     "ast": [
+      "M. Seider",
+      "V. Arvidsson"
+     ],
+     "fin": false,
+     "clip": "6409320389112",
+     "gtd": 5
+    },
+    {
+     "p": "1",
+     "t": "10:35",
+     "team": "BOS",
+     "who": "James Hagens",
+     "tag": "YV",
+     "ast": [
+      "JJ Peterka",
+      "M. Lohrei"
+     ],
+     "fin": false,
+     "clip": "6409322540112",
+     "gtd": 8
+    },
+    {
+     "p": "1",
+     "t": "15:49",
+     "team": "BOS",
+     "who": "Casey Mittelstadt",
+     "tag": "",
+     "ast": [
+      "D. Pastrnak"
+     ],
+     "fin": false,
+     "clip": "6409322256112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "04:04",
+     "team": "BOS",
+     "who": "Morgan Geekie",
+     "tag": "",
+     "ast": [
+      "Fraser Minten",
+      "JJ Peterka"
+     ],
+     "fin": false,
+     "clip": "6409322965112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "10:49",
+     "team": "BOS",
+     "who": "Mason Lohrei",
+     "tag": "",
+     "ast": [
+      "M. Poitras",
+      "J. Hagens"
+     ],
+     "fin": false,
+     "clip": "6409322208112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "02:12",
+     "team": "BOS",
+     "who": "Morgan Geekie",
+     "tag": "",
+     "ast": [
+      "W. Borgen",
+      "Fraser Minten"
+     ],
+     "fin": false,
+     "clip": "6409322620112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "08:26",
+     "team": "DET",
+     "who": "Keegan Kolesar",
+     "tag": "",
+     "ast": [
+      "M. Kasper"
+     ],
+     "fin": false,
+     "clip": "6409324963112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "09:48",
+     "team": "DET",
+     "who": "Andrew Copp",
+     "tag": "",
+     "ast": [
+      "Andreas Englund",
+      "L. Raymond"
+     ],
+     "fin": false,
+     "clip": "6409324199112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "18:27",
+     "team": "BOS",
+     "who": "Fraser Minten",
+     "tag": "TM",
+     "ast": [
+      "M. Geekie",
+      "JJ Peterka"
+     ],
+     "fin": false,
+     "clip": "6409323836112",
+     "gtd": 10
+    }
+   ],
+   "goalies": "John Gibson (DET) 15 torjuntaa · Jeremy Swayman (BOS) 28 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "M. Geekie",
+     "team": "BOS",
+     "pos": "C",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Hagens",
+     "team": "BOS",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "A. Copp",
+     "team": "DET",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "TD Garden",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/det-at-bos-recap-6409324353112",
+   "videoId": "",
+   "details": {
+    "goalies": "John Gibson (DET) 15 torjuntaa · Jeremy Swayman (BOS) 28 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "M. Geekie",
+      "team": "BOS",
+      "pos": "C",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Hagens",
+      "team": "BOS",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "A. Copp",
+      "team": "DET",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "TD Garden",
+    "finStats": []
+   }
+  },
+  "2026020465": {
+   "id": 2026020465,
+   "away": "FLA",
+   "home": "MTL",
+   "awayScore": 2,
+   "homeScore": 4,
+   "start": "2026-12-05T18:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:17",
+     "team": "FLA",
+     "who": "Sam Reinhart",
+     "tag": "",
+     "ast": [
+      "A. Ekblad",
+      "A. Barkov"
+     ],
+     "fin": false,
+     "clip": "6409321733112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "17:28",
+     "team": "MTL",
+     "who": "Oliver Kapanen",
+     "tag": "",
+     "ast": [
+      "Owen Beck",
+      "A. Texier"
+     ],
+     "fin": false,
+     "clip": "6409322253112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "04:43",
+     "team": "FLA",
+     "who": "Anton Lundell",
+     "tag": "",
+     "ast": [
+      "Niko Mikkola",
+      "Seth Jones"
+     ],
+     "fin": true,
+     "clip": "6409321495112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "15:16",
+     "team": "MTL",
+     "who": "Noah Dobson",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409323760112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "00:22",
+     "team": "MTL",
+     "who": "Nick Suzuki",
+     "tag": "YV",
+     "ast": [
+      "L. Hutson",
+      "J. Slafkovský"
+     ],
+     "fin": false,
+     "clip": "6409324473112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "19:41",
+     "team": "MTL",
+     "who": "Oliver Kapanen",
+     "tag": "TM",
+     "ast": [
+      "N. Suzuki"
+     ],
+     "fin": false,
+     "clip": "6409323548112",
+     "gtd": 4
+    }
+   ],
+   "goalies": "Akira Schmid (FLA) 26 torjuntaa · Jacob Fowler (MTL) 23 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Xhekaj",
+     "team": "MTL",
+     "pos": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Oliver Kapanen",
+     "team": "MTL",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Noah Dobson",
+     "team": "MTL",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Centre Bell",
+   "finStats": [
+    {
+     "name": "A. Lundell",
+     "team": "FLA",
+     "opp": "MTL",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 1,
+     "sog": 1,
+     "toi": "15:32"
+    },
+    {
+     "name": "A. Barkov",
+     "team": "FLA",
+     "opp": "MTL",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 1,
+     "toi": "22:09"
+    },
+    {
+     "name": "E. Luostarinen",
+     "team": "FLA",
+     "opp": "MTL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 1,
+     "toi": "17:22"
+    },
+    {
+     "name": "Niko Mikkola",
+     "team": "FLA",
+     "opp": "MTL",
+     "pos": "P",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 0,
+     "toi": "22:53"
+    }
+   ],
+   "note": "Suomalaiset: Lundell 1+0, Mikkola 0+1",
+   "recapUrl": "https://www.nhl.com/video/fla-at-mtl-recap-6409324330112",
+   "videoId": "",
+   "details": {
+    "goalies": "Akira Schmid (FLA) 26 torjuntaa · Jacob Fowler (MTL) 23 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Xhekaj",
+      "team": "MTL",
+      "pos": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Oliver Kapanen",
+      "team": "MTL",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Noah Dobson",
+      "team": "MTL",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Centre Bell",
+    "finStats": [
+     {
+      "name": "A. Lundell",
+      "team": "FLA",
+      "opp": "MTL",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 1,
+      "sog": 1,
+      "toi": "15:32"
+     },
+     {
+      "name": "A. Barkov",
+      "team": "FLA",
+      "opp": "MTL",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 1,
+      "toi": "22:09"
+     },
+     {
+      "name": "E. Luostarinen",
+      "team": "FLA",
+      "opp": "MTL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 1,
+      "toi": "17:22"
+     },
+     {
+      "name": "Niko Mikkola",
+      "team": "FLA",
+      "opp": "MTL",
+      "pos": "P",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 0,
+      "toi": "22:53"
+     }
+    ]
+   }
+  },
+  "2026020466": {
+   "id": 2026020466,
+   "away": "CBJ",
+   "home": "NSH",
+   "awayScore": 2,
+   "homeScore": 1,
+   "start": "2026-12-05T19:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "00:50",
+     "team": "NSH",
+     "who": "Filip Forsberg",
+     "tag": "YV",
+     "ast": [
+      "R. Josi",
+      "S. Stamkos"
+     ],
+     "fin": false,
+     "clip": "6409322771112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "15:35",
+     "team": "CBJ",
+     "who": "Valeri Nitšuškin",
+     "tag": "",
+     "ast": [
+      "D. Voronkov"
+     ],
+     "fin": false,
+     "clip": "6409324203112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "15:09",
+     "team": "CBJ",
+     "who": "Valeri Nitšuškin",
+     "tag": "",
+     "ast": [
+      "A. Fantilli",
+      "D. Severson"
+     ],
+     "fin": false,
+     "clip": "6409326411112",
+     "gtd": 4
+    }
+   ],
+   "goalies": "Cam Talbot (CBJ) 20 torjuntaa · Juuse Saros (NSH) 23 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "V. Nichushkin",
+     "team": "CBJ",
+     "pos": "R",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "R. Josi",
+     "team": "NSH",
+     "pos": "D",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "F. Forsberg",
+     "team": "NSH",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Bridgestone Arena",
+   "finStats": [
+    {
+     "name": "M. Pyyhtiä",
+     "team": "CBJ",
+     "opp": "NSH",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "08:16"
+    },
+    {
+     "name": "Juuse Saros",
+     "team": "NSH",
+     "opp": "CBJ",
+     "pos": "MV",
+     "saves": 23,
+     "shots": 25,
+     "dec": "L",
+     "toi": "58:51"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/cbj-at-nsh-recap-6409327117112",
+   "videoId": "",
+   "details": {
+    "goalies": "Cam Talbot (CBJ) 20 torjuntaa · Juuse Saros (NSH) 23 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "V. Nichushkin",
+      "team": "CBJ",
+      "pos": "R",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "R. Josi",
+      "team": "NSH",
+      "pos": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "F. Forsberg",
+      "team": "NSH",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Bridgestone Arena",
+    "finStats": [
+     {
+      "name": "M. Pyyhtiä",
+      "team": "CBJ",
+      "opp": "NSH",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "08:16"
+     },
+     {
+      "name": "Juuse Saros",
+      "team": "NSH",
+      "opp": "CBJ",
+      "pos": "MV",
+      "saves": 23,
+      "shots": 25,
+      "dec": "L",
+      "toi": "58:51"
+     }
+    ]
+   }
+  }
+ }
+}

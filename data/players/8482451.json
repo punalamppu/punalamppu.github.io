@@ -36,7 +36,7 @@
    "subSeason": {
     "assists": 0,
     "gameWinningGoals": 0,
-    "gamesPlayed": 5,
+    "gamesPlayed": 6,
     "goals": 1,
     "otGoals": 0,
     "pim": 0,
@@ -44,10 +44,10 @@
     "points": 1,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.25,
+    "shootingPctg": 0.166667,
     "shorthandedGoals": 1,
     "shorthandedPoints": 1,
-    "shots": 4
+    "shots": 6
    },
    "career": {
     "assists": 6,
@@ -88,6 +88,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-05",
+   "gameId": 2026020466,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "NSH",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 13,
+   "shorthandedGoals": 0,
+   "shots": 2,
+   "teamAbbrev": "CBJ",
+   "toi": "8:16"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-03",
@@ -159,24 +177,6 @@
    "shots": 0,
    "teamAbbrev": "CBJ",
    "toi": "5:47"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-11-23",
-   "gameId": 2026020378,
-   "gameTypeId": 2,
-   "goals": 1,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "NJD",
-   "pim": 0,
-   "plusMinus": 0,
-   "points": 1,
-   "powerPlayGoals": 0,
-   "shifts": 12,
-   "shorthandedGoals": 1,
-   "shots": 2,
-   "teamAbbrev": "CBJ",
-   "toi": "8:38"
   }
  ],
  "isActive": true,
@@ -315,11 +315,11 @@
   },
   {
    "assists": 0,
-   "avgToi": "8:56",
+   "avgToi": "8:50",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 5,
+   "gamesPlayed": 6,
    "goals": 1,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
@@ -330,10 +330,10 @@
    "powerPlayPoints": 0,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.25,
+   "shootingPctg": 0.166667,
    "shorthandedGoals": 1,
    "shorthandedPoints": 1,
-   "shots": 4,
+   "shots": 6,
    "teamCommonName": {
     "default": "Blue Jackets"
    },
@@ -529,5 +529,5 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-05"
+ "_fetched": "2026-12-06"
 }
