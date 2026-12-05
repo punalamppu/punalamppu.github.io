@@ -641,7 +641,10 @@
      "team": "ANA",
      "who": "Judd Caulfield",
      "tag": "",
-     "ast": [],
+     "ast": [
+      "T. Luneau",
+      "S. Solberg"
+     ],
      "fin": false,
      "clip": "6409306119112",
      "gtd": 6
@@ -703,7 +706,7 @@
     }
    ],
    "note": "Suomalaiset: Granlund 1+0",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/sea-at-ana-recap-6409305250112",
    "videoId": "",
    "details": {
     "goalies": "",
