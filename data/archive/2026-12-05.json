@@ -867,7 +867,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "https://www.nhl.com/video/njd-at-pit-recap-6409327070112",
+   "recapUrl": "https://www.nhl.com/video/njd-at-pit-recap-6409328960112",
    "videoId": "",
    "details": {
     "goalies": "Jake Allen (NJD) 30 torjuntaa · Arturs Silovs (PIT) 29 torjuntaa",
@@ -930,6 +930,265 @@
       "toi": "13:14"
      }
     ]
+   }
+  },
+  "2026020468": {
+   "id": 2026020468,
+   "away": "WSH",
+   "home": "CGY",
+   "awayScore": 10,
+   "homeScore": 3,
+   "start": "2026-12-05T20:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "00:43",
+     "team": "WSH",
+     "who": "Pierre-Luc Dubois",
+     "tag": "",
+     "ast": [
+      "A. Protas",
+      "V. Desharnais"
+     ],
+     "fin": false,
+     "clip": "6409325400112",
+     "gtd": 8
+    },
+    {
+     "p": "1",
+     "t": "06:47",
+     "team": "WSH",
+     "who": "Ryan Leonard",
+     "tag": "YV",
+     "ast": [
+      "C. Hutson",
+      "Ilya Protas"
+     ],
+     "fin": false,
+     "clip": "6409325497112",
+     "gtd": 11
+    },
+    {
+     "p": "1",
+     "t": "09:32",
+     "team": "WSH",
+     "who": "Ilya Protas",
+     "tag": "",
+     "ast": [
+      "T. Wilson",
+      "R. Leonard"
+     ],
+     "fin": false,
+     "clip": "6409325812112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "13:52",
+     "team": "WSH",
+     "who": "Dylan Strome",
+     "tag": "",
+     "ast": [
+      "C. Hutson",
+      "A. Ovechkin"
+     ],
+     "fin": false,
+     "clip": "6409326592112",
+     "gtd": 6
+    },
+    {
+     "p": "1",
+     "t": "15:00",
+     "team": "CGY",
+     "who": "Martin Pospisil",
+     "tag": "",
+     "ast": [
+      "S. Nemec",
+      "M. Gridin"
+     ],
+     "fin": false,
+     "clip": "6409326496112",
+     "gtd": 5
+    },
+    {
+     "p": "1",
+     "t": "16:14",
+     "team": "CGY",
+     "who": "Maksim Tsyplakov",
+     "tag": "",
+     "ast": [
+      "J. Castagna"
+     ],
+     "fin": false,
+     "clip": "6409324659112",
+     "gtd": 2
+    },
+    {
+     "p": "1",
+     "t": "18:19",
+     "team": "WSH",
+     "who": "Boone Jenner",
+     "tag": "",
+     "ast": [
+      "J. Sourdif",
+      "Matt Roy"
+     ],
+     "fin": false,
+     "clip": "6409327088112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "05:31",
+     "team": "WSH",
+     "who": "Tom Wilson",
+     "tag": "AV",
+     "ast": [],
+     "fin": false,
+     "clip": "6409326436112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "06:19",
+     "team": "WSH",
+     "who": "Boone Jenner",
+     "tag": "",
+     "ast": [
+      "A. Tuch"
+     ],
+     "fin": false,
+     "clip": "6409327997112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "13:03",
+     "team": "WSH",
+     "who": "Dylan Strome",
+     "tag": "",
+     "ast": [
+      "J. St. Ivany",
+      "C. Hutson"
+     ],
+     "fin": false,
+     "clip": "6409327252112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "19:13",
+     "team": "WSH",
+     "who": "Aleksandr Ovetškin",
+     "tag": "YV",
+     "ast": [
+      "C. Hutson",
+      "D. Strome"
+     ],
+     "fin": false,
+     "clip": "6409327638112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "07:40",
+     "team": "WSH",
+     "who": "Ethen Frank",
+     "tag": "AV",
+     "ast": [],
+     "fin": false,
+     "clip": "6409327964112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "10:48",
+     "team": "CGY",
+     "who": "Jacob Middleton",
+     "tag": "",
+     "ast": [
+      "J. Farabee"
+     ],
+     "fin": false,
+     "clip": "6409328060112",
+     "gtd": 3
+    }
+   ],
+   "goalies": "Logan Thompson (WSH) 22 torjuntaa · Devin Cooley (CGY) 6 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Ovechkin",
+     "team": "WSH",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "C. Hutson",
+     "team": "WSH",
+     "pos": "D",
+     "goals": 0,
+     "assists": 4,
+     "points": 4,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "D. Strome",
+     "team": "WSH",
+     "pos": "C",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    }
+   ],
+   "venue": "Scotiabank Saddledome",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Logan Thompson (WSH) 22 torjuntaa · Devin Cooley (CGY) 6 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Ovechkin",
+      "team": "WSH",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "C. Hutson",
+      "team": "WSH",
+      "pos": "D",
+      "goals": 0,
+      "assists": 4,
+      "points": 4,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "D. Strome",
+      "team": "WSH",
+      "pos": "C",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     }
+    ],
+    "venue": "Scotiabank Saddledome",
+    "finStats": []
    }
   }
  }
