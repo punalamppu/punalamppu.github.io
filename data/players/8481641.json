@@ -26,10 +26,10 @@
    "subSeason": {
     "assists": 1,
     "gameWinningGoals": 1,
-    "gamesPlayed": 20,
+    "gamesPlayed": 21,
     "goals": 3,
     "otGoals": 0,
-    "pim": 0,
+    "pim": 5,
     "plusMinus": 2,
     "points": 4,
     "powerPlayGoals": 0,
@@ -42,10 +42,10 @@
    "career": {
     "assists": 32,
     "gameWinningGoals": 3,
-    "gamesPlayed": 369,
+    "gamesPlayed": 370,
     "goals": 41,
     "otGoals": 0,
-    "pim": 100,
+    "pim": 105,
     "plusMinus": 10,
     "points": 73,
     "powerPlayGoals": 1,
@@ -63,10 +63,10 @@
    "avgToi": "11:09",
    "faceoffWinningPctg": 0.36729999999999996,
    "gameWinningGoals": 3,
-   "gamesPlayed": 369,
+   "gamesPlayed": 370,
    "goals": 41,
    "otGoals": 0,
-   "pim": 100,
+   "pim": 105,
    "plusMinus": 10,
    "points": 73,
    "powerPlayGoals": 1,
@@ -96,6 +96,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-05",
+   "gameId": 2026020475,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "VAN",
+   "pim": 5,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 16,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "DAL",
+   "toi": "11:01"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-03",
@@ -167,24 +185,6 @@
    "shots": 1,
    "teamAbbrev": "DAL",
    "toi": "12:07"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-11-19",
-   "gameId": 2026020358,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "VGK",
-   "pim": 0,
-   "plusMinus": 1,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 15,
-   "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "DAL",
-   "toi": "9:18"
   }
  ],
  "isActive": true,
@@ -620,15 +620,15 @@
   },
   {
    "assists": 1,
-   "avgToi": "11:26",
+   "avgToi": "11:25",
    "faceoffWinningPctg": 0.230769,
    "gameTypeId": 2,
    "gameWinningGoals": 1,
-   "gamesPlayed": 20,
+   "gamesPlayed": 21,
    "goals": 3,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
-   "pim": 0,
+   "pim": 5,
    "plusMinus": 2,
    "points": 4,
    "powerPlayGoals": 0,
@@ -844,7 +844,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-06",
+ "_fetched": "2026-12-07",
  "gameLog": [
   [
    "2026-10-02",

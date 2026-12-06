@@ -31,34 +31,34 @@
    "subSeason": {
     "assists": 3,
     "gameWinningGoals": 0,
-    "gamesPlayed": 28,
+    "gamesPlayed": 29,
     "goals": 4,
     "otGoals": 0,
     "pim": 6,
-    "plusMinus": 4,
+    "plusMinus": 2,
     "points": 7,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.121212,
+    "shootingPctg": 0.114286,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 33
+    "shots": 35
    },
    "career": {
     "assists": 101,
     "gameWinningGoals": 15,
-    "gamesPlayed": 451,
+    "gamesPlayed": 452,
     "goals": 96,
     "otGoals": 1,
     "pim": 117,
-    "plusMinus": -33,
+    "plusMinus": -35,
     "points": 197,
     "powerPlayGoals": 19,
     "powerPlayPoints": 55,
-    "shootingPctg": 0.1198,
+    "shootingPctg": 0.1195,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 801
+    "shots": 803
    }
   }
  },
@@ -68,18 +68,18 @@
    "avgToi": "14:38",
    "faceoffWinningPctg": 0.2837,
    "gameWinningGoals": 15,
-   "gamesPlayed": 451,
+   "gamesPlayed": 452,
    "goals": 96,
    "otGoals": 1,
    "pim": 117,
-   "plusMinus": -33,
+   "plusMinus": -35,
    "points": 197,
    "powerPlayGoals": 19,
    "powerPlayPoints": 55,
-   "shootingPctg": 0.1198,
+   "shootingPctg": 0.1195,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 801
+   "shots": 803
   },
   "playoffs": {
    "assists": 5,
@@ -101,6 +101,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-05",
+   "gameId": 2026020470,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "COL",
+   "pim": 0,
+   "plusMinus": -2,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 20,
+   "shorthandedGoals": 0,
+   "shots": 2,
+   "teamAbbrev": "NYR",
+   "toi": "14:27"
+  },
   {
    "assists": 1,
    "gameDate": "2026-12-03",
@@ -172,24 +190,6 @@
    "shots": 3,
    "teamAbbrev": "NYR",
    "toi": "13:05"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-11-25",
-   "gameId": 2026020387,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "BUF",
-   "pim": 0,
-   "plusMinus": 1,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 20,
-   "shorthandedGoals": 0,
-   "shots": 2,
-   "teamAbbrev": "NYR",
-   "toi": "13:44"
   }
  ],
  "isActive": true,
@@ -592,25 +592,25 @@
   },
   {
    "assists": 3,
-   "avgToi": "12:22",
+   "avgToi": "12:26",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 28,
+   "gamesPlayed": 29,
    "goals": 4,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
    "pim": 6,
-   "plusMinus": 4,
+   "plusMinus": 2,
    "points": 7,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.121212,
+   "shootingPctg": 0.114286,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 33,
+   "shots": 35,
    "teamCommonName": {
     "default": "Rangers"
    },
@@ -746,7 +746,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-06",
+ "_fetched": "2026-12-07",
  "gameLog": [
   [
    "2026-09-29",

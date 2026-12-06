@@ -32,58 +32,76 @@
    "subSeason": {
     "assists": 4,
     "gameWinningGoals": 0,
-    "gamesPlayed": 5,
+    "gamesPlayed": 6,
     "goals": 2,
     "otGoals": 0,
     "pim": 2,
-    "plusMinus": 4,
+    "plusMinus": 3,
     "points": 6,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.285714,
+    "shootingPctg": 0.25,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 7
+    "shots": 8
    },
    "career": {
     "assists": 10,
     "gameWinningGoals": 0,
-    "gamesPlayed": 38,
+    "gamesPlayed": 39,
     "goals": 4,
     "otGoals": 0,
     "pim": 16,
-    "plusMinus": 1,
+    "plusMinus": 0,
     "points": 14,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.07400000000000001,
+    "shootingPctg": 0.0727,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 54
+    "shots": 55
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 10,
-   "avgToi": "11:51",
+   "avgToi": "11:49",
    "faceoffWinningPctg": 0.0,
    "gameWinningGoals": 0,
-   "gamesPlayed": 38,
+   "gamesPlayed": 39,
    "goals": 4,
    "otGoals": 0,
    "pim": 16,
-   "plusMinus": 1,
+   "plusMinus": 0,
    "points": 14,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
-   "shootingPctg": 0.07400000000000001,
+   "shootingPctg": 0.0727,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 54
+   "shots": 55
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-05",
+   "gameId": 2026020467,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "PIT",
+   "pim": 0,
+   "plusMinus": -1,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 14,
+   "shorthandedGoals": 0,
+   "shots": 1,
+   "teamAbbrev": "NJD",
+   "toi": "10:34"
+  },
   {
    "assists": 1,
    "gameDate": "2026-12-03",
@@ -155,24 +173,6 @@
    "shots": 2,
    "teamAbbrev": "NJD",
    "toi": "8:06"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-11-12",
-   "gameId": 2026020303,
-   "gameTypeId": 2,
-   "goals": 1,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "WSH",
-   "pim": 0,
-   "plusMinus": 1,
-   "points": 1,
-   "powerPlayGoals": 0,
-   "shifts": 15,
-   "shorthandedGoals": 0,
-   "shots": 3,
-   "teamAbbrev": "NJD",
-   "toi": "10:21"
   }
  ],
  "isActive": true,
@@ -212,25 +212,25 @@
   },
   {
    "assists": 4,
-   "avgToi": "9:37",
+   "avgToi": "9:47",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 5,
+   "gamesPlayed": 6,
    "goals": 2,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
    "pim": 2,
-   "plusMinus": 4,
+   "plusMinus": 3,
    "points": 6,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.285714,
+   "shootingPctg": 0.25,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 7,
+   "shots": 8,
    "teamCommonName": {
     "default": "Devils"
    },
@@ -376,7 +376,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-06",
+ "_fetched": "2026-12-07",
  "gameLog": [
   [
    "2026-11-12",

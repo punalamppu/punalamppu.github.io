@@ -1,0 +1,187 @@
+{
+ "gameDate": "2026-12-06",
+ "games": {
+  "2026020476": {
+   "id": 2026020476,
+   "away": "SJS",
+   "home": "PIT",
+   "awayScore": 2,
+   "homeScore": 3,
+   "start": "2026-12-06T20:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "11:59",
+     "team": "PIT",
+     "who": "Rutger McGroarty",
+     "tag": "",
+     "ast": [
+      "B. Kindel",
+      "E. Malkin"
+     ],
+     "fin": false,
+     "clip": "6409356612112",
+     "gtd": 3
+    },
+    {
+     "p": "1",
+     "t": "19:07",
+     "team": "SJS",
+     "who": "Will Smith",
+     "tag": "",
+     "ast": [
+      "Macklin Celebrini",
+      "D. Orlov"
+     ],
+     "fin": false,
+     "clip": "6409356034112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "10:55",
+     "team": "SJS",
+     "who": "Ivar Stenberg",
+     "tag": "YV",
+     "ast": [
+      "A. Wennberg",
+      "Macklin Celebrini"
+     ],
+     "fin": false,
+     "clip": "6409357224112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "07:37",
+     "team": "PIT",
+     "who": "Sidney Crosby",
+     "tag": "YV",
+     "ast": [
+      "E. Malkin",
+      "E. Karlsson"
+     ],
+     "fin": false,
+     "clip": "6409358529112",
+     "gtd": 8
+    },
+    {
+     "p": "JA",
+     "t": "03:05",
+     "team": "PIT",
+     "who": "Sidney Crosby",
+     "tag": "",
+     "ast": [
+      "B. Rust",
+      "E. Karlsson"
+     ],
+     "fin": false,
+     "clip": "6409359226112",
+     "gtd": 9
+    }
+   ],
+   "goalies": "Yaroslav Askarov (SJS) 30 torjuntaa · Sergei Murashov (PIT) 29 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "S. Crosby",
+     "team": "PIT",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "E. Malkin",
+     "team": "PIT",
+     "pos": "C",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Sergei Murashov",
+     "team": "PIT",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.935
+    }
+   ],
+   "venue": "PPG Paints Arena",
+   "finStats": [
+    {
+     "name": "V. Koivunen",
+     "team": "PIT",
+     "opp": "SJS",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 3,
+     "toi": "12:49"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/sjs-at-pit-recap-6409359441112",
+   "videoId": "",
+   "details": {
+    "goalies": "Yaroslav Askarov (SJS) 30 torjuntaa · Sergei Murashov (PIT) 29 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "S. Crosby",
+      "team": "PIT",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "E. Malkin",
+      "team": "PIT",
+      "pos": "C",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Sergei Murashov",
+      "team": "PIT",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.935
+     }
+    ],
+    "venue": "PPG Paints Arena",
+    "finStats": [
+     {
+      "name": "V. Koivunen",
+      "team": "PIT",
+      "opp": "SJS",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 3,
+      "toi": "12:49"
+     }
+    ]
+   }
+  }
+ }
+}
