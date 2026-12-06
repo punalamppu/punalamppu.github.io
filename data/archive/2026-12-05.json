@@ -1190,6 +1190,576 @@
     "venue": "Scotiabank Saddledome",
     "finStats": []
    }
+  },
+  "2026020469": {
+   "id": 2026020469,
+   "away": "TBL",
+   "home": "OTT",
+   "awayScore": 0,
+   "homeScore": 4,
+   "start": "2026-12-06T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "17:28",
+     "team": "OTT",
+     "who": "Tyler Kleven",
+     "tag": "",
+     "ast": [
+      "T. Stützle",
+      "D. Cozens"
+     ],
+     "fin": false,
+     "clip": "6409330611112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "01:33",
+     "team": "OTT",
+     "who": "Dylan Cozens",
+     "tag": "",
+     "ast": [
+      "T. Stützle",
+      "T. Chabot"
+     ],
+     "fin": false,
+     "clip": "6409331614112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "05:25",
+     "team": "OTT",
+     "who": "Jake Sanderson",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409333858112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "12:03",
+     "team": "OTT",
+     "who": "Nick Cousins",
+     "tag": "TM",
+     "ast": [
+      "H. Hodgson"
+     ],
+     "fin": false,
+     "clip": "6409335477112",
+     "gtd": 4
+    }
+   ],
+   "goalies": "Andrei Vasilevski (TBL) 13 torjuntaa · Linus Ullmark (OTT) 27 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Linus Ullmark",
+     "team": "OTT",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 1.0
+    },
+    {
+     "star": 2,
+     "name": "T. Stützle",
+     "team": "OTT",
+     "pos": "C",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Sanderson",
+     "team": "OTT",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Canadian Tire Centre",
+   "finStats": [
+    {
+     "name": "N. Matinpalo",
+     "team": "OTT",
+     "opp": "TBL",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 2,
+     "sog": 0,
+     "toi": "19:02"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Andrei Vasilevski (TBL) 13 torjuntaa · Linus Ullmark (OTT) 27 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Linus Ullmark",
+      "team": "OTT",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 1.0
+     },
+     {
+      "star": 2,
+      "name": "T. Stützle",
+      "team": "OTT",
+      "pos": "C",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Sanderson",
+      "team": "OTT",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Canadian Tire Centre",
+    "finStats": [
+     {
+      "name": "N. Matinpalo",
+      "team": "OTT",
+      "opp": "TBL",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 2,
+      "sog": 0,
+      "toi": "19:02"
+     }
+    ]
+   }
+  },
+  "2026020470": {
+   "id": 2026020470,
+   "away": "COL",
+   "home": "NYR",
+   "awayScore": 4,
+   "homeScore": 3,
+   "start": "2026-12-06T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "16:08",
+     "team": "COL",
+     "who": "Brent Burns",
+     "tag": "",
+     "ast": [
+      "Gabriel Landeskog",
+      "M. Necas"
+     ],
+     "fin": false,
+     "clip": "6409330790112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "09:31",
+     "team": "NYR",
+     "who": "Will Cuylle",
+     "tag": "",
+     "ast": [
+      "J. Chmelar",
+      "Noah Laba"
+     ],
+     "fin": false,
+     "clip": "6409333272112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "10:58",
+     "team": "NYR",
+     "who": "J.T. Miller",
+     "tag": "",
+     "ast": [
+      "S. Durzi",
+      "V. Gavrikov"
+     ],
+     "fin": false,
+     "clip": "6409333859112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "15:49",
+     "team": "COL",
+     "who": "Artturi Lehkonen",
+     "tag": "YV",
+     "ast": [
+      "T. Hughes",
+      "B. Nelson"
+     ],
+     "fin": true,
+     "clip": "6409333874112",
+     "gtd": 20
+    },
+    {
+     "p": "2",
+     "t": "16:25",
+     "team": "NYR",
+     "who": "Will Cuylle",
+     "tag": "YV",
+     "ast": [
+      "M. Zibanejad",
+      "S. Morrow"
+     ],
+     "fin": false,
+     "clip": "6409334073112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "17:13",
+     "team": "COL",
+     "who": "T.J. Hughes",
+     "tag": "",
+     "ast": [
+      "B. Burns",
+      "A. Lehkonen"
+     ],
+     "fin": false,
+     "clip": "6409334221112",
+     "gtd": 5
+    },
+    {
+     "p": "JA",
+     "t": "03:43",
+     "team": "COL",
+     "who": "Nazem Kadri",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "",
+     "gtd": 8
+    }
+   ],
+   "goalies": "Scott Wedgewood (COL) 15 torjuntaa · Joonas Korpisalo (NYR) 34 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "N. Kadri",
+     "team": "COL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "B. Burns",
+     "team": "COL",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "W. Cuylle",
+     "team": "NYR",
+     "pos": "L",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Madison Square Garden",
+   "finStats": [
+    {
+     "name": "A. Lehkonen",
+     "team": "COL",
+     "opp": "NYR",
+     "pos": "H",
+     "g": 1,
+     "a": 1,
+     "p": 2,
+     "pm": 0,
+     "sog": 2,
+     "toi": "19:16"
+    },
+    {
+     "name": "E. Tolvanen",
+     "team": "NYR",
+     "opp": "COL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 2,
+     "toi": "14:27"
+    },
+    {
+     "name": "Joonas Korpisalo",
+     "team": "NYR",
+     "opp": "COL",
+     "pos": "MV",
+     "saves": 34,
+     "shots": 38,
+     "dec": "O",
+     "toi": "63:43"
+    }
+   ],
+   "note": "Suomalaiset: Lehkonen 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Scott Wedgewood (COL) 15 torjuntaa · Joonas Korpisalo (NYR) 34 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "N. Kadri",
+      "team": "COL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "B. Burns",
+      "team": "COL",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "W. Cuylle",
+      "team": "NYR",
+      "pos": "L",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Madison Square Garden",
+    "finStats": [
+     {
+      "name": "A. Lehkonen",
+      "team": "COL",
+      "opp": "NYR",
+      "pos": "H",
+      "g": 1,
+      "a": 1,
+      "p": 2,
+      "pm": 0,
+      "sog": 2,
+      "toi": "19:16"
+     },
+     {
+      "name": "E. Tolvanen",
+      "team": "NYR",
+      "opp": "COL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 2,
+      "toi": "14:27"
+     },
+     {
+      "name": "Joonas Korpisalo",
+      "team": "NYR",
+      "opp": "COL",
+      "pos": "MV",
+      "saves": 34,
+      "shots": 38,
+      "dec": "O",
+      "toi": "63:43"
+     }
+    ]
+   }
+  },
+  "2026020472": {
+   "id": 2026020472,
+   "away": "WPG",
+   "home": "VGK",
+   "awayScore": 2,
+   "homeScore": 3,
+   "start": "2026-12-06T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "04:03",
+     "team": "WPG",
+     "who": "Mark Scheifele",
+     "tag": "",
+     "ast": [
+      "K. Connor",
+      "G. Vilardi"
+     ],
+     "fin": false,
+     "clip": "6409332968112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "06:19",
+     "team": "WPG",
+     "who": "Cole Koepke",
+     "tag": "",
+     "ast": [
+      "Isak Rosén"
+     ],
+     "fin": false,
+     "clip": "6409332625112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "14:40",
+     "team": "VGK",
+     "who": "Raphael Lavoie",
+     "tag": "",
+     "ast": [
+      "Marc Gatcomb",
+      "Brett Howden"
+     ],
+     "fin": false,
+     "clip": "6409332893112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "04:20",
+     "team": "VGK",
+     "who": "Mitchell Marner",
+     "tag": "",
+     "ast": [
+      "T. Connelly",
+      "P. Wotherspoon"
+     ],
+     "fin": false,
+     "clip": "6409332729112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "15:31",
+     "team": "VGK",
+     "who": "Tomas Hertl",
+     "tag": "YV",
+     "ast": [
+      "M. Marner",
+      "J. Eichel"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 12
+    }
+   ],
+   "goalies": "Nico Daws (WPG) 30 torjuntaa · Carter Hart (VGK) 19 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "T. Hertl",
+     "team": "VGK",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "M. Marner",
+     "team": "VGK",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "R. Lavoie",
+     "team": "VGK",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "T-Mobile Arena",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Nico Daws (WPG) 30 torjuntaa · Carter Hart (VGK) 19 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "T. Hertl",
+      "team": "VGK",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "M. Marner",
+      "team": "VGK",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "R. Lavoie",
+      "team": "VGK",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "T-Mobile Arena",
+    "finStats": []
+   }
   }
  }
 }
