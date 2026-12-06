@@ -1992,6 +1992,98 @@
      }
     ]
    }
+  },
+  "2026020473": {
+   "id": 2026020473,
+   "away": "PHI",
+   "home": "MIN",
+   "awayScore": 1,
+   "homeScore": 2,
+   "start": "2026-12-06T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "15:09",
+     "team": "MIN",
+     "who": "Maxim Shabanov",
+     "tag": "",
+     "ast": [
+      "Quinn Hughes",
+      "M. Boldy"
+     ],
+     "fin": false,
+     "clip": "6409333748112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "15:36",
+     "team": "PHI",
+     "who": "Travis Konecny",
+     "tag": "",
+     "ast": [
+      "M. Michkov",
+      "T. Sanheim"
+     ],
+     "fin": false,
+     "clip": "6409334522112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "08:21",
+     "team": "MIN",
+     "who": "Bobby Brink",
+     "tag": "",
+     "ast": [
+      "M. Kiersted",
+      "Z. Bogosian"
+     ],
+     "fin": false,
+     "clip": "6409336018112",
+     "gtd": 5
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Grand Casino Arena",
+   "finStats": [
+    {
+     "name": "R. Ristolainen",
+     "team": "PHI",
+     "opp": "MIN",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 1,
+     "toi": "22:38"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Grand Casino Arena",
+    "finStats": [
+     {
+      "name": "R. Ristolainen",
+      "team": "PHI",
+      "opp": "MIN",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 1,
+      "toi": "22:38"
+     }
+    ]
+   }
   }
  }
 }
