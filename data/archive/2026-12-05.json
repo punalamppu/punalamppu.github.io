@@ -1456,7 +1456,7 @@
      "tag": "",
      "ast": [],
      "fin": false,
-     "clip": "",
+     "clip": "6409335687112",
      "gtd": 8
     }
    ],
@@ -1681,7 +1681,7 @@
       "J. Eichel"
      ],
      "fin": false,
-     "clip": "",
+     "clip": "6409335020112",
      "gtd": 12
     }
    ],
@@ -1759,6 +1759,238 @@
     ],
     "venue": "T-Mobile Arena",
     "finStats": []
+   }
+  },
+  "2026020471": {
+   "id": 2026020471,
+   "away": "TOR",
+   "home": "CAR",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-06T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "08:37",
+     "team": "TOR",
+     "who": "Nick Paul",
+     "tag": "YV",
+     "ast": [
+      "Oliver Ekman-Larsson",
+      "Anthony Stolarz"
+     ],
+     "fin": false,
+     "clip": "6409331571112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "10:18",
+     "team": "CAR",
+     "who": "Taylor Hall",
+     "tag": "YV",
+     "ast": [
+      "Sebastian Aho",
+      "S. Gostisbehere"
+     ],
+     "fin": false,
+     "clip": "6409330300112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "14:31",
+     "team": "CAR",
+     "who": "Jackson Blake",
+     "tag": "",
+     "ast": [
+      "K. Miller"
+     ],
+     "fin": false,
+     "clip": "6409334370112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "17:08",
+     "team": "TOR",
+     "who": "Colton Sissons",
+     "tag": "",
+     "ast": [
+      "E. Cowan",
+      "Oliver Ekman-Larsson"
+     ],
+     "fin": false,
+     "clip": "6409333189112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "07:07",
+     "team": "TOR",
+     "who": "Brandon Duhaime",
+     "tag": "",
+     "ast": [
+      "Dakota Mermis"
+     ],
+     "fin": false,
+     "clip": "6409334496112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "12:40",
+     "team": "CAR",
+     "who": "Jordan Martinook",
+     "tag": "",
+     "ast": [
+      "J. Slavin",
+      "J. Chatfield"
+     ],
+     "fin": false,
+     "clip": "6409334802112",
+     "gtd": 6
+    },
+    {
+     "p": "JA",
+     "t": "01:49",
+     "team": "CAR",
+     "who": "Shayne Gostisbehere",
+     "tag": "YV",
+     "ast": [
+      "Sebastian Aho",
+      "J. Blake"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 4
+    }
+   ],
+   "goalies": "Anthony Stolarz (TOR) 35 torjuntaa · Brandon Bussi (CAR) 22 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "S. Gostisbehere",
+     "team": "CAR",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Blake",
+     "team": "CAR",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Slavin",
+     "team": "CAR",
+     "pos": "D",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Lenovo Center",
+   "finStats": [
+    {
+     "name": "Sebastian Aho",
+     "team": "CAR",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 2,
+     "p": 2,
+     "pm": 0,
+     "sog": 1,
+     "toi": "20:43"
+    },
+    {
+     "name": "J. Kotkaniemi",
+     "team": "CAR",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "12:00"
+    }
+   ],
+   "note": "Suomalaiset: Aho 0+2",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Anthony Stolarz (TOR) 35 torjuntaa · Brandon Bussi (CAR) 22 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "S. Gostisbehere",
+      "team": "CAR",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Blake",
+      "team": "CAR",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Slavin",
+      "team": "CAR",
+      "pos": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Lenovo Center",
+    "finStats": [
+     {
+      "name": "Sebastian Aho",
+      "team": "CAR",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 2,
+      "p": 2,
+      "pm": 0,
+      "sog": 1,
+      "toi": "20:43"
+     },
+     {
+      "name": "J. Kotkaniemi",
+      "team": "CAR",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "12:00"
+     }
+    ]
    }
   }
  }
