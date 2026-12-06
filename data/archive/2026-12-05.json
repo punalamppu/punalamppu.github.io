@@ -2084,6 +2084,293 @@
      }
     ]
    }
+  },
+  "2026020475": {
+   "id": 2026020475,
+   "away": "DAL",
+   "home": "VAN",
+   "awayScore": 5,
+   "homeScore": 2,
+   "start": "2026-12-06T03:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "06:24",
+     "team": "DAL",
+     "who": "Miro Heiskanen",
+     "tag": "",
+     "ast": [
+      "W. Johnston"
+     ],
+     "fin": true,
+     "clip": "6409334952112",
+     "gtd": 7
+    },
+    {
+     "p": "1",
+     "t": "11:47",
+     "team": "DAL",
+     "who": "Roope Hintz",
+     "tag": "",
+     "ast": [
+      "J. Robertson",
+      "A. Hyry"
+     ],
+     "fin": true,
+     "clip": "6409336630112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "01:57",
+     "team": "VAN",
+     "who": "Liam Öhgren",
+     "tag": "YV",
+     "ast": [
+      "M. Rossi",
+      "F. Hronek"
+     ],
+     "fin": false,
+     "clip": "6409336662112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "10:48",
+     "team": "DAL",
+     "who": "Mikko Rantanen",
+     "tag": "",
+     "ast": [
+      "Thomas Harley",
+      "W. Johnston"
+     ],
+     "fin": true,
+     "clip": "6409337063112",
+     "gtd": 14
+    },
+    {
+     "p": "2",
+     "t": "15:22",
+     "team": "DAL",
+     "who": "Justin Hryckowian",
+     "tag": "YV",
+     "ast": [
+      "J. Robertson",
+      "M. Rantanen"
+     ],
+     "fin": false,
+     "clip": "6409338717112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "04:35",
+     "team": "DAL",
+     "who": "Mikko Rantanen",
+     "tag": "",
+     "ast": [
+      "W. Johnston",
+      "J. Hryckowian"
+     ],
+     "fin": true,
+     "clip": "6409338239112",
+     "gtd": 15
+    },
+    {
+     "p": "3",
+     "t": "05:43",
+     "team": "VAN",
+     "who": "Jonathan Lekkerimäki",
+     "tag": "YV",
+     "ast": [
+      "M. Rossi",
+      "F. Hronek"
+     ],
+     "fin": false,
+     "clip": "6409339246112",
+     "gtd": 10
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Rogers Arena",
+   "finStats": [
+    {
+     "name": "J. Kiviranta",
+     "team": "DAL",
+     "opp": "VAN",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "11:01"
+    },
+    {
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "VAN",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 1,
+     "sog": 2,
+     "toi": "15:43"
+    },
+    {
+     "name": "A. Hyry",
+     "team": "DAL",
+     "opp": "VAN",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 0,
+     "toi": "16:38"
+    },
+    {
+     "name": "M. Rantanen",
+     "team": "DAL",
+     "opp": "VAN",
+     "pos": "H",
+     "g": 2,
+     "a": 1,
+     "p": 3,
+     "pm": 3,
+     "sog": 6,
+     "toi": "17:55"
+    },
+    {
+     "name": "M. Heiskanen",
+     "team": "DAL",
+     "opp": "VAN",
+     "pos": "P",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 4,
+     "sog": 2,
+     "toi": "23:42"
+    },
+    {
+     "name": "Esa Lindell",
+     "team": "DAL",
+     "opp": "VAN",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 3,
+     "sog": 1,
+     "toi": "19:59"
+    },
+    {
+     "name": "Kevin Lankinen",
+     "team": "VAN",
+     "opp": "DAL",
+     "pos": "MV",
+     "saves": 27,
+     "shots": 32,
+     "dec": "",
+     "toi": "60:00"
+    }
+   ],
+   "note": "Suomalaiset: Heiskanen 1+0, Hintz 1+0, Rantanen 2+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Rogers Arena",
+    "finStats": [
+     {
+      "name": "J. Kiviranta",
+      "team": "DAL",
+      "opp": "VAN",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "11:01"
+     },
+     {
+      "name": "R. Hintz",
+      "team": "DAL",
+      "opp": "VAN",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 1,
+      "sog": 2,
+      "toi": "15:43"
+     },
+     {
+      "name": "A. Hyry",
+      "team": "DAL",
+      "opp": "VAN",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 0,
+      "toi": "16:38"
+     },
+     {
+      "name": "M. Rantanen",
+      "team": "DAL",
+      "opp": "VAN",
+      "pos": "H",
+      "g": 2,
+      "a": 1,
+      "p": 3,
+      "pm": 3,
+      "sog": 6,
+      "toi": "17:55"
+     },
+     {
+      "name": "M. Heiskanen",
+      "team": "DAL",
+      "opp": "VAN",
+      "pos": "P",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 4,
+      "sog": 2,
+      "toi": "23:42"
+     },
+     {
+      "name": "Esa Lindell",
+      "team": "DAL",
+      "opp": "VAN",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 3,
+      "sog": 1,
+      "toi": "19:59"
+     },
+     {
+      "name": "Kevin Lankinen",
+      "team": "VAN",
+      "opp": "DAL",
+      "pos": "MV",
+      "saves": 27,
+      "shots": 32,
+      "dec": "",
+      "toi": "60:00"
+     }
+    ]
+   }
   }
  }
 }
