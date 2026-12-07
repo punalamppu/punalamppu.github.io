@@ -1,0 +1,169 @@
+{
+ "gameDate": "2026-12-07",
+ "games": {
+  "2026020482": {
+   "id": 2026020482,
+   "away": "COL",
+   "home": "NYI",
+   "awayScore": 2,
+   "homeScore": 1,
+   "start": "2026-12-07T18:00:00Z",
+   "final": "VL",
+   "goals": [
+    {
+     "p": "2",
+     "t": "01:40",
+     "team": "COL",
+     "who": "Nazem Kadri",
+     "tag": "",
+     "ast": [
+      "C. Makar",
+      "Gabriel Landeskog"
+     ],
+     "fin": false,
+     "clip": "6409392469112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "06:24",
+     "team": "NYI",
+     "who": "Mitchell Chaffee",
+     "tag": "",
+     "ast": [
+      "T. DeAngelo",
+      "A. Pelech"
+     ],
+     "fin": false,
+     "clip": "6409393245112",
+     "gtd": 3
+    }
+   ],
+   "goalies": "Ilya Nabokov (COL) 27 torjuntaa · Ilja Sorokin (NYI) 35 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "N. Kadri",
+     "team": "COL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Ilja Sorokin",
+     "team": "NYI",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.972
+    },
+    {
+     "star": 3,
+     "name": "Ilya Nabokov",
+     "team": "COL",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.964
+    }
+   ],
+   "venue": "UBS Arena",
+   "finStats": [
+    {
+     "name": "A. Lehkonen",
+     "team": "COL",
+     "opp": "NYI",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "20:41"
+    },
+    {
+     "name": "M. Maccelli",
+     "team": "NYI",
+     "opp": "COL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "17:35"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/col-at-nyi-recap-6409395935112",
+   "videoId": "",
+   "details": {
+    "goalies": "Ilya Nabokov (COL) 27 torjuntaa · Ilja Sorokin (NYI) 35 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "N. Kadri",
+      "team": "COL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Ilja Sorokin",
+      "team": "NYI",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.972
+     },
+     {
+      "star": 3,
+      "name": "Ilya Nabokov",
+      "team": "COL",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.964
+     }
+    ],
+    "venue": "UBS Arena",
+    "finStats": [
+     {
+      "name": "A. Lehkonen",
+      "team": "COL",
+      "opp": "NYI",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "20:41"
+     },
+     {
+      "name": "M. Maccelli",
+      "team": "NYI",
+      "opp": "COL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "17:35"
+     }
+    ]
+   }
+  }
+ }
+}
