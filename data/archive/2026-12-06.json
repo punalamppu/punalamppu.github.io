@@ -182,6 +182,655 @@
      }
     ]
    }
+  },
+  "2026020477": {
+   "id": 2026020477,
+   "away": "NSH",
+   "home": "STL",
+   "awayScore": 4,
+   "homeScore": 5,
+   "start": "2026-12-06T22:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "08:08",
+     "team": "NSH",
+     "who": "Steven Stamkos",
+     "tag": "YV",
+     "ast": [
+      "R. O'Reilly",
+      "F. Forsberg"
+     ],
+     "fin": false,
+     "clip": "6409359429112",
+     "gtd": 17
+    },
+    {
+     "p": "1",
+     "t": "12:59",
+     "team": "NSH",
+     "who": "Roman Josi",
+     "tag": "YV",
+     "ast": [
+      "F. Forsberg"
+     ],
+     "fin": false,
+     "clip": "6409358746112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "00:12",
+     "team": "STL",
+     "who": "Jake Neighbours",
+     "tag": "",
+     "ast": [
+      "R. Thomas",
+      "L. Mailloux"
+     ],
+     "fin": false,
+     "clip": "6409358380112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "03:57",
+     "team": "STL",
+     "who": "Pius Suter",
+     "tag": "AV",
+     "ast": [
+      "C. Parayko"
+     ],
+     "fin": false,
+     "clip": "6409360160112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "07:09",
+     "team": "STL",
+     "who": "Colton Parayko",
+     "tag": "",
+     "ast": [
+      "R. Thomas"
+     ],
+     "fin": false,
+     "clip": "6409358994112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "02:33",
+     "team": "NSH",
+     "who": "Jonathan Marchessault",
+     "tag": "YV",
+     "ast": [
+      "F. Forsberg",
+      "R. Josi"
+     ],
+     "fin": false,
+     "clip": "6409361453112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "04:37",
+     "team": "STL",
+     "who": "Colton Parayko",
+     "tag": "",
+     "ast": [
+      "P. Broberg",
+      "O. Stenberg"
+     ],
+     "fin": false,
+     "clip": "6409361845112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "19:11",
+     "team": "NSH",
+     "who": "Roman Josi",
+     "tag": "",
+     "ast": [
+      "F. Forsberg",
+      "R. O'Reilly"
+     ],
+     "fin": false,
+     "clip": "6409363289112",
+     "gtd": 6
+    },
+    {
+     "p": "JA",
+     "t": "01:46",
+     "team": "STL",
+     "who": "Justin Barron",
+     "tag": "",
+     "ast": [
+      "M. McTavish",
+      "D. Holloway"
+     ],
+     "fin": false,
+     "clip": "6409363302112",
+     "gtd": 5
+    }
+   ],
+   "goalies": "Justus Annunen (NSH) 23 torjuntaa · Jordan Binnington (STL) 31 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "C. Parayko",
+     "team": "STL",
+     "pos": "D",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "R. Josi",
+     "team": "NSH",
+     "pos": "D",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Barron",
+     "team": "STL",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Enterprise Center",
+   "finStats": [
+    {
+     "name": "Justus Annunen",
+     "team": "NSH",
+     "opp": "STL",
+     "pos": "MV",
+     "saves": 23,
+     "shots": 28,
+     "dec": "O",
+     "toi": "60:20"
+    },
+    {
+     "name": "A. Kaskimäki",
+     "team": "STL",
+     "opp": "NSH",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "14:04"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/nsh-at-stl-recap-6409363468112",
+   "videoId": "",
+   "details": {
+    "goalies": "Justus Annunen (NSH) 23 torjuntaa · Jordan Binnington (STL) 31 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "C. Parayko",
+      "team": "STL",
+      "pos": "D",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "R. Josi",
+      "team": "NSH",
+      "pos": "D",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Barron",
+      "team": "STL",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Enterprise Center",
+    "finStats": [
+     {
+      "name": "Justus Annunen",
+      "team": "NSH",
+      "opp": "STL",
+      "pos": "MV",
+      "saves": 23,
+      "shots": 28,
+      "dec": "O",
+      "toi": "60:20"
+     },
+     {
+      "name": "A. Kaskimäki",
+      "team": "STL",
+      "opp": "NSH",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "14:04"
+     }
+    ]
+   }
+  },
+  "2026020478": {
+   "id": 2026020478,
+   "away": "OTT",
+   "home": "MTL",
+   "awayScore": 2,
+   "homeScore": 1,
+   "start": "2026-12-07T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "16:42",
+     "team": "MTL",
+     "who": "Nick Suzuki",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409362086112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "12:41",
+     "team": "OTT",
+     "who": "Dylan Cozens",
+     "tag": "",
+     "ast": [
+      "A. Burakovsky",
+      "T. Stützle"
+     ],
+     "fin": false,
+     "clip": "6409365994112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "13:20",
+     "team": "OTT",
+     "who": "Stephen Halliday",
+     "tag": "",
+     "ast": [
+      "T. Kleven",
+      "N. Cousins"
+     ],
+     "fin": false,
+     "clip": "6409364727112",
+     "gtd": 6
+    }
+   ],
+   "goalies": "Samuel Ersson (OTT) 32 torjuntaa · Jakub Dobes (MTL) 17 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Samuel Ersson",
+     "team": "OTT",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.97
+    },
+    {
+     "star": 2,
+     "name": "J. Slafkovský",
+     "team": "MTL",
+     "pos": "L",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "T. Stützle",
+     "team": "OTT",
+     "pos": "C",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Centre Bell",
+   "finStats": [
+    {
+     "name": "N. Matinpalo",
+     "team": "OTT",
+     "opp": "MTL",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 2,
+     "sog": 1,
+     "toi": "13:59"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Samuel Ersson (OTT) 32 torjuntaa · Jakub Dobes (MTL) 17 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Samuel Ersson",
+      "team": "OTT",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.97
+     },
+     {
+      "star": 2,
+      "name": "J. Slafkovský",
+      "team": "MTL",
+      "pos": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "T. Stützle",
+      "team": "OTT",
+      "pos": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Centre Bell",
+    "finStats": [
+     {
+      "name": "N. Matinpalo",
+      "team": "OTT",
+      "opp": "MTL",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 2,
+      "sog": 1,
+      "toi": "13:59"
+     }
+    ]
+   }
+  },
+  "2026020479": {
+   "id": 2026020479,
+   "away": "EDM",
+   "home": "CHI",
+   "awayScore": 4,
+   "homeScore": 2,
+   "start": "2026-12-07T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "14:02",
+     "team": "CHI",
+     "who": "Frank Nazar",
+     "tag": "",
+     "ast": [
+      "A. Vlasic",
+      "R. Donato"
+     ],
+     "fin": false,
+     "clip": "6409362155112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "14:31",
+     "team": "CHI",
+     "who": "Anton Frondell",
+     "tag": "",
+     "ast": [
+      "R. Kantserov"
+     ],
+     "fin": false,
+     "clip": "6409363153112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "02:08",
+     "team": "EDM",
+     "who": "Mathieu Joseph",
+     "tag": "",
+     "ast": [
+      "Alex Formenton",
+      "J. Dickinson"
+     ],
+     "fin": false,
+     "clip": "6409363666112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "03:42",
+     "team": "EDM",
+     "who": "Mattias Ekholm",
+     "tag": "",
+     "ast": [
+      "L. Draisaitl",
+      "E. Bouchard"
+     ],
+     "fin": false,
+     "clip": "6409362982112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "10:39",
+     "team": "EDM",
+     "who": "Leon Draisaitl",
+     "tag": "",
+     "ast": [
+      "C. McDavid",
+      "M. Ekholm"
+     ],
+     "fin": false,
+     "clip": "6409363969112",
+     "gtd": 28
+    },
+    {
+     "p": "3",
+     "t": "19:00",
+     "team": "EDM",
+     "who": "Vasili Podkolzin",
+     "tag": "TM",
+     "ast": [
+      "L. Draisaitl",
+      "C. McDavid"
+     ],
+     "fin": false,
+     "clip": "6409366306112",
+     "gtd": 17
+    }
+   ],
+   "goalies": "Devon Levi (EDM) 26 torjuntaa · Spencer Knight (CHI) 30 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "L. Draisaitl",
+     "team": "EDM",
+     "pos": "C",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "M. Ekholm",
+     "team": "EDM",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "F. Nazar",
+     "team": "CHI",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "United Center",
+   "finStats": [
+    {
+     "name": "K. Kapanen",
+     "team": "EDM",
+     "opp": "CHI",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 3,
+     "toi": "16:38"
+    },
+    {
+     "name": "V. Marjala",
+     "team": "EDM",
+     "opp": "CHI",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "09:24"
+    },
+    {
+     "name": "T. Teräväinen",
+     "team": "CHI",
+     "opp": "EDM",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "10:08"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/edm-at-chi-recap-6409365222112",
+   "videoId": "",
+   "details": {
+    "goalies": "Devon Levi (EDM) 26 torjuntaa · Spencer Knight (CHI) 30 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "L. Draisaitl",
+      "team": "EDM",
+      "pos": "C",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "M. Ekholm",
+      "team": "EDM",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "F. Nazar",
+      "team": "CHI",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "United Center",
+    "finStats": [
+     {
+      "name": "K. Kapanen",
+      "team": "EDM",
+      "opp": "CHI",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 3,
+      "toi": "16:38"
+     },
+     {
+      "name": "V. Marjala",
+      "team": "EDM",
+      "opp": "CHI",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "09:24"
+     },
+     {
+      "name": "T. Teräväinen",
+      "team": "CHI",
+      "opp": "EDM",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "10:08"
+     }
+    ]
+   }
   }
  }
 }
