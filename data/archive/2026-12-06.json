@@ -831,6 +831,463 @@
      }
     ]
    }
+  },
+  "2026020480": {
+   "id": 2026020480,
+   "away": "WPG",
+   "home": "ANA",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-07T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "05:08",
+     "team": "WPG",
+     "who": "Morgan Barron",
+     "tag": "",
+     "ast": [
+      "D. Mercer"
+     ],
+     "fin": false,
+     "clip": "6409364766112",
+     "gtd": 8
+    },
+    {
+     "p": "1",
+     "t": "09:19",
+     "team": "ANA",
+     "who": "Ryan Poehling",
+     "tag": "",
+     "ast": [
+      "N. Nesterenko",
+      "S. Solberg"
+     ],
+     "fin": false,
+     "clip": "6409362317112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "16:21",
+     "team": "WPG",
+     "who": "Cole Perfetti",
+     "tag": "YV",
+     "ast": [
+      "M. Scheifele",
+      "N. Pionk"
+     ],
+     "fin": false,
+     "clip": "6409363236112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "17:52",
+     "team": "WPG",
+     "who": "Mario Ferraro",
+     "tag": "",
+     "ast": [
+      "C. Perfetti",
+      "M. Barron"
+     ],
+     "fin": false,
+     "clip": "6409364928112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "07:33",
+     "team": "ANA",
+     "who": "Jackson LaCombe",
+     "tag": "YV",
+     "ast": [
+      "C. Gauthier",
+      "B. Sennecke"
+     ],
+     "fin": false,
+     "clip": "6409367192112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "08:51",
+     "team": "ANA",
+     "who": "Nikita Nesterenko",
+     "tag": "",
+     "ast": [
+      "C. Gauthier",
+      "T. Luneau"
+     ],
+     "fin": false,
+     "clip": "6409366039112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "19:19",
+     "team": "ANA",
+     "who": "Jeff Malottt",
+     "tag": "",
+     "ast": [
+      "J. Caulfield",
+      "M. Granlund"
+     ],
+     "fin": false,
+     "clip": "6409367214112",
+     "gtd": 5
+    }
+   ],
+   "goalies": "Stuart Skinner (WPG) 23 torjuntaa · Lukas Dostal (ANA) 22 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "N. Nesterenko",
+     "team": "ANA",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Jeff Malottt",
+     "team": "ANA",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "C. Gauthier",
+     "team": "ANA",
+     "pos": "L",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Honda Center",
+   "finStats": [
+    {
+     "name": "M. Granlund",
+     "team": "ANA",
+     "opp": "WPG",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 1,
+     "toi": "23:57"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Stuart Skinner (WPG) 23 torjuntaa · Lukas Dostal (ANA) 22 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "N. Nesterenko",
+      "team": "ANA",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Jeff Malottt",
+      "team": "ANA",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "C. Gauthier",
+      "team": "ANA",
+      "pos": "L",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Honda Center",
+    "finStats": [
+     {
+      "name": "M. Granlund",
+      "team": "ANA",
+      "opp": "WPG",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 1,
+      "toi": "23:57"
+     }
+    ]
+   }
+  },
+  "2026020481": {
+   "id": 2026020481,
+   "away": "BUF",
+   "home": "SEA",
+   "awayScore": 3,
+   "homeScore": 5,
+   "start": "2026-12-07T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "04:36",
+     "team": "SEA",
+     "who": "Matty Beniers",
+     "tag": "",
+     "ast": [
+      "M. Samoskevich",
+      "B. Montour"
+     ],
+     "fin": false,
+     "clip": "6409362307112",
+     "gtd": 8
+    },
+    {
+     "p": "1",
+     "t": "15:19",
+     "team": "SEA",
+     "who": "Ryan Winterton",
+     "tag": "",
+     "ast": [
+      "R. Lindgren",
+      "M. Wood"
+     ],
+     "fin": false,
+     "clip": "6409363021112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "06:46",
+     "team": "SEA",
+     "who": "Brandon Montour",
+     "tag": "",
+     "ast": [
+      "M. Wood",
+      "R. Evans"
+     ],
+     "fin": false,
+     "clip": "6409366073112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "02:15",
+     "team": "BUF",
+     "who": "Jack Quinn",
+     "tag": "",
+     "ast": [
+      "Z. Metsa"
+     ],
+     "fin": false,
+     "clip": "6409364753112",
+     "gtd": 15
+    },
+    {
+     "p": "3",
+     "t": "12:14",
+     "team": "BUF",
+     "who": "Jack Quinn",
+     "tag": "",
+     "ast": [
+      "R. McLeod"
+     ],
+     "fin": false,
+     "clip": "6409368293112",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "14:39",
+     "team": "SEA",
+     "who": "Ryan Winterton",
+     "tag": "",
+     "ast": [
+      "J. Melanson",
+      "B. Meyers"
+     ],
+     "fin": false,
+     "clip": "6409366628112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "15:16",
+     "team": "BUF",
+     "who": "Konsta Helenius",
+     "tag": "",
+     "ast": [
+      "J. Doan",
+      "O. Zellweger"
+     ],
+     "fin": true,
+     "clip": "",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "19:53",
+     "team": "SEA",
+     "who": "Brandon Montour",
+     "tag": "TM",
+     "ast": [
+      "Nikke Kokko"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 8
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Climate Pledge Arena",
+   "finStats": [
+    {
+     "name": "K. Helenius",
+     "team": "BUF",
+     "opp": "SEA",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": -1,
+     "sog": 1,
+     "toi": "13:20"
+    },
+    {
+     "name": "Ukko-Pekka Luukkonen",
+     "team": "BUF",
+     "opp": "SEA",
+     "pos": "MV",
+     "saves": 17,
+     "shots": 21,
+     "dec": "",
+     "toi": "58:37"
+    },
+    {
+     "name": "J. Nyman",
+     "team": "SEA",
+     "opp": "BUF",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "05:48"
+    },
+    {
+     "name": "K. Kakko",
+     "team": "SEA",
+     "opp": "BUF",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "18:01"
+    },
+    {
+     "name": "Nikke Kokko",
+     "team": "SEA",
+     "opp": "BUF",
+     "pos": "MV",
+     "saves": 34,
+     "shots": 37,
+     "dec": "",
+     "toi": "60:00"
+    }
+   ],
+   "note": "Suomalaiset: Helenius 1+0, Kokko 0+1",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Climate Pledge Arena",
+    "finStats": [
+     {
+      "name": "K. Helenius",
+      "team": "BUF",
+      "opp": "SEA",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": -1,
+      "sog": 1,
+      "toi": "13:20"
+     },
+     {
+      "name": "Ukko-Pekka Luukkonen",
+      "team": "BUF",
+      "opp": "SEA",
+      "pos": "MV",
+      "saves": 17,
+      "shots": 21,
+      "dec": "",
+      "toi": "58:37"
+     },
+     {
+      "name": "J. Nyman",
+      "team": "SEA",
+      "opp": "BUF",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "05:48"
+     },
+     {
+      "name": "K. Kakko",
+      "team": "SEA",
+      "opp": "BUF",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "18:01"
+     },
+     {
+      "name": "Nikke Kokko",
+      "team": "SEA",
+      "opp": "BUF",
+      "pos": "MV",
+      "saves": 34,
+      "shots": 37,
+      "dec": "",
+      "toi": "60:00"
+     }
+    ]
+   }
   }
- }
+ },
+ "clipTries": 1
 }
