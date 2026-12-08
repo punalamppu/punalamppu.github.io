@@ -40,10 +40,10 @@
     "points": 12,
     "powerPlayGoals": 1,
     "powerPlayPoints": 1,
-    "shootingPctg": 0.128205,
+    "shootingPctg": 0.125,
     "shorthandedGoals": 0,
     "shorthandedPoints": 1,
-    "shots": 39
+    "shots": 40
    },
    "career": {
     "assists": 215,
@@ -56,10 +56,10 @@
     "points": 387,
     "powerPlayGoals": 30,
     "powerPlayPoints": 66,
-    "shootingPctg": 0.115,
+    "shootingPctg": 0.1149,
     "shorthandedGoals": 9,
     "shorthandedPoints": 16,
-    "shots": 1495
+    "shots": 1496
    }
   }
  },
@@ -77,10 +77,10 @@
    "points": 387,
    "powerPlayGoals": 30,
    "powerPlayPoints": 66,
-   "shootingPctg": 0.115,
+   "shootingPctg": 0.1149,
    "shorthandedGoals": 9,
    "shorthandedPoints": 16,
-   "shots": 1495
+   "shots": 1496
   },
   "playoffs": {
    "assists": 21,
@@ -116,7 +116,7 @@
    "powerPlayGoals": 0,
    "shifts": 20,
    "shorthandedGoals": 0,
-   "shots": 3,
+   "shots": 4,
    "teamAbbrev": "LAK",
    "toi": "12:54"
   },
@@ -1004,10 +1004,10 @@
    "powerPlayPoints": 1,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.128205,
+   "shootingPctg": 0.125,
    "shorthandedGoals": 0,
    "shorthandedPoints": 1,
-   "shots": 39,
+   "shots": 40,
    "teamCommonName": {
     "default": "Kings"
    },
@@ -1133,7 +1133,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-07",
+ "_fetched": "2026-12-08",
  "gameLog": [
   [
    "2026-09-30",

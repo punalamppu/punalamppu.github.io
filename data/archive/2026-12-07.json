@@ -164,6 +164,670 @@
      }
     ]
    }
+  },
+  "2026020483": {
+   "id": 2026020483,
+   "away": "CBJ",
+   "home": "TBL",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-12-08T00:00:00Z",
+   "final": "VL",
+   "goals": [
+    {
+     "p": "1",
+     "t": "07:45",
+     "team": "CBJ",
+     "who": "Charlie Coyle",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409404054112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "15:36",
+     "team": "CBJ",
+     "who": "Zach Werenski",
+     "tag": "",
+     "ast": [
+      "M. Knies",
+      "K. Johnson"
+     ],
+     "fin": false,
+     "clip": "6409405896112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "09:05",
+     "team": "TBL",
+     "who": "Ilja Mihejev",
+     "tag": "",
+     "ast": [
+      "J. Guentzel"
+     ],
+     "fin": false,
+     "clip": "6409407296112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "12:59",
+     "team": "TBL",
+     "who": "Ilja Mihejev",
+     "tag": "",
+     "ast": [
+      "C. D'Astous",
+      "Andrei Vasilevski"
+     ],
+     "fin": false,
+     "clip": "6409407027112",
+     "gtd": 7
+    }
+   ],
+   "goalies": "Jet Greaves (CBJ) 35 torjuntaa · Andrei Vasilevski (TBL) 19 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Jet Greaves",
+     "team": "CBJ",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.946
+    },
+    {
+     "star": 2,
+     "name": "I. Mikheyev",
+     "team": "TBL",
+     "pos": "R",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Andrei Vasilevski",
+     "team": "TBL",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.905
+    }
+   ],
+   "venue": "Benchmark International Arena",
+   "finStats": [
+    {
+     "name": "M. Pyyhtiä",
+     "team": "CBJ",
+     "opp": "TBL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "10:47"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/cbj-at-tbl-recap-6409409510112",
+   "videoId": "",
+   "details": {
+    "goalies": "Jet Greaves (CBJ) 35 torjuntaa · Andrei Vasilevski (TBL) 19 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Jet Greaves",
+      "team": "CBJ",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.946
+     },
+     {
+      "star": 2,
+      "name": "I. Mikheyev",
+      "team": "TBL",
+      "pos": "R",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Andrei Vasilevski",
+      "team": "TBL",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.905
+     }
+    ],
+    "venue": "Benchmark International Arena",
+    "finStats": [
+     {
+      "name": "M. Pyyhtiä",
+      "team": "CBJ",
+      "opp": "TBL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "10:47"
+     }
+    ]
+   }
+  },
+  "2026020484": {
+   "id": 2026020484,
+   "away": "NJD",
+   "home": "NYR",
+   "awayScore": 9,
+   "homeScore": 2,
+   "start": "2026-12-08T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "16:12",
+     "team": "NJD",
+     "who": "Nico Hischier",
+     "tag": "",
+     "ast": [
+      "L. Evangelista",
+      "L. Hughes"
+     ],
+     "fin": false,
+     "clip": "6409404382112",
+     "gtd": 13
+    },
+    {
+     "p": "2",
+     "t": "00:18",
+     "team": "NYR",
+     "who": "J.T. Miller",
+     "tag": "YV",
+     "ast": [
+      "M. Zibanejad",
+      "A. Fox"
+     ],
+     "fin": false,
+     "clip": "6409405473112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "01:41",
+     "team": "NJD",
+     "who": "Luke Evangelista",
+     "tag": "",
+     "ast": [
+      "A. Gritsyuk",
+      "N. Hischier"
+     ],
+     "fin": false,
+     "clip": "6409403705112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "04:16",
+     "team": "NJD",
+     "who": "Timo Meier",
+     "tag": "",
+     "ast": [
+      "J. Hughes",
+      "J. Siegenthaler"
+     ],
+     "fin": false,
+     "clip": "6409405682112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "07:53",
+     "team": "NJD",
+     "who": "Jonas Siegenthaler",
+     "tag": "",
+     "ast": [
+      "N. Hischier",
+      "L. Evangelista"
+     ],
+     "fin": false,
+     "clip": "6409405598112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "08:08",
+     "team": "NJD",
+     "who": "Connor Brown",
+     "tag": "YV",
+     "ast": [
+      "N. Hischier",
+      "J. Hughes"
+     ],
+     "fin": false,
+     "clip": "6409404435112",
+     "gtd": 13
+    },
+    {
+     "p": "2",
+     "t": "10:00",
+     "team": "NJD",
+     "who": "Jesper Boqvist",
+     "tag": "",
+     "ast": [
+      "T. Meier",
+      "L. Evangelista"
+     ],
+     "fin": false,
+     "clip": "6409405125112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "13:51",
+     "team": "NJD",
+     "who": "Nico Hischier",
+     "tag": "",
+     "ast": [
+      "A. Gritsyuk",
+      "A. Silaev"
+     ],
+     "fin": false,
+     "clip": "6409405621112",
+     "gtd": 14
+    },
+    {
+     "p": "2",
+     "t": "18:59",
+     "team": "NYR",
+     "who": "Tye Kartye",
+     "tag": "",
+     "ast": [
+      "M. Pettersson",
+      "Braden Schneider"
+     ],
+     "fin": false,
+     "clip": "6409405912112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "03:14",
+     "team": "NJD",
+     "who": "Luke Hughes",
+     "tag": "",
+     "ast": [
+      "J. Siegenthaler",
+      "L. Evangelista"
+     ],
+     "fin": false,
+     "clip": "6409407121112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "11:36",
+     "team": "NJD",
+     "who": "Luke Hughes",
+     "tag": "",
+     "ast": [
+      "L. Evangelista"
+     ],
+     "fin": false,
+     "clip": "6409407815112",
+     "gtd": 11
+    }
+   ],
+   "goalies": "Connor Hellebuyck (NJD) 21 torjuntaa · Joonas Korpisalo (NYR) 23 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "N. Hischier",
+     "team": "NJD",
+     "pos": "C",
+     "goals": 2,
+     "assists": 3,
+     "points": 5,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "L. Evangelista",
+     "team": "NJD",
+     "pos": "R",
+     "goals": 1,
+     "assists": 5,
+     "points": 6,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Siegenthaler",
+     "team": "NJD",
+     "pos": "D",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    }
+   ],
+   "venue": "Madison Square Garden",
+   "finStats": [
+    {
+     "name": "L. Hämeenaho",
+     "team": "NJD",
+     "opp": "NYR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "13:55"
+    },
+    {
+     "name": "E. Tolvanen",
+     "team": "NYR",
+     "opp": "NJD",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "06:15"
+    },
+    {
+     "name": "Joonas Korpisalo",
+     "team": "NYR",
+     "opp": "NJD",
+     "pos": "MV",
+     "saves": 23,
+     "shots": 30,
+     "dec": "L",
+     "toi": "40:00"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/njd-at-nyr-recap-6409408128112",
+   "videoId": "",
+   "details": {
+    "goalies": "Connor Hellebuyck (NJD) 21 torjuntaa · Joonas Korpisalo (NYR) 23 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "N. Hischier",
+      "team": "NJD",
+      "pos": "C",
+      "goals": 2,
+      "assists": 3,
+      "points": 5,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "L. Evangelista",
+      "team": "NJD",
+      "pos": "R",
+      "goals": 1,
+      "assists": 5,
+      "points": 6,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Siegenthaler",
+      "team": "NJD",
+      "pos": "D",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     }
+    ],
+    "venue": "Madison Square Garden",
+    "finStats": [
+     {
+      "name": "L. Hämeenaho",
+      "team": "NJD",
+      "opp": "NYR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "13:55"
+     },
+     {
+      "name": "E. Tolvanen",
+      "team": "NYR",
+      "opp": "NJD",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "06:15"
+     },
+     {
+      "name": "Joonas Korpisalo",
+      "team": "NYR",
+      "opp": "NJD",
+      "pos": "MV",
+      "saves": 23,
+      "shots": 30,
+      "dec": "L",
+      "toi": "40:00"
+     }
+    ]
+   }
+  },
+  "2026020485": {
+   "id": 2026020485,
+   "away": "WSH",
+   "home": "VAN",
+   "awayScore": 4,
+   "homeScore": 2,
+   "start": "2026-12-08T02:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "03:57",
+     "team": "WSH",
+     "who": "Ryan Leonard",
+     "tag": "YV",
+     "ast": [
+      "C. Hutson",
+      "A. Tuch"
+     ],
+     "fin": false,
+     "clip": "6409407960112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "10:37",
+     "team": "WSH",
+     "who": "Cole Hutson",
+     "tag": "YV",
+     "ast": [
+      "Ilya Protas",
+      "R. Leonard"
+     ],
+     "fin": false,
+     "clip": "6409409640112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "04:19",
+     "team": "VAN",
+     "who": "Arshdeep Bains",
+     "tag": "",
+     "ast": [
+      "M. Rossi",
+      "B. Boeser"
+     ],
+     "fin": false,
+     "clip": "6409410537112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "07:05",
+     "team": "WSH",
+     "who": "Boone Jenner",
+     "tag": "",
+     "ast": [
+      "J. Sourdif"
+     ],
+     "fin": false,
+     "clip": "6409409881112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "14:55",
+     "team": "VAN",
+     "who": "Filip Hronek",
+     "tag": "",
+     "ast": [
+      "M. Rossi",
+      "L. Ohgren"
+     ],
+     "fin": false,
+     "clip": "6409410078112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "18:12",
+     "team": "WSH",
+     "who": "Justin Sourdif",
+     "tag": "TM",
+     "ast": [
+      "A. Tuch",
+      "A. Protas"
+     ],
+     "fin": false,
+     "clip": "6409410471112",
+     "gtd": 4
+    }
+   ],
+   "goalies": "Logan Thompson (WSH) 17 torjuntaa · Leevi Meriläinen (VAN) 18 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "C. Hutson",
+     "team": "WSH",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "R. Leonard",
+     "team": "WSH",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "M. Rossi",
+     "team": "VAN",
+     "pos": "C",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Rogers Arena",
+   "finStats": [
+    {
+     "name": "Leevi Meriläinen",
+     "team": "VAN",
+     "opp": "WSH",
+     "pos": "MV",
+     "saves": 18,
+     "shots": 21,
+     "dec": "L",
+     "toi": "56:47"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/wsh-at-van-recap-6409411938112",
+   "videoId": "",
+   "details": {
+    "goalies": "Logan Thompson (WSH) 17 torjuntaa · Leevi Meriläinen (VAN) 18 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "C. Hutson",
+      "team": "WSH",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "R. Leonard",
+      "team": "WSH",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "M. Rossi",
+      "team": "VAN",
+      "pos": "C",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Rogers Arena",
+    "finStats": [
+     {
+      "name": "Leevi Meriläinen",
+      "team": "VAN",
+      "opp": "WSH",
+      "pos": "MV",
+      "saves": 18,
+      "shots": 21,
+      "dec": "L",
+      "toi": "56:47"
+     }
+    ]
+   }
   }
  }
 }

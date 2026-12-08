@@ -30,44 +30,59 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "gamesPlayed": 1,
-    "goalsAgainstAvg": 3.751303,
+    "gamesPlayed": 2,
+    "goalsAgainstAvg": 3.333848,
     "losses": 0,
     "otLosses": 0,
-    "savePctg": 0.869565,
-    "shutouts": 0,
-    "wins": 1
-   },
-   "career": {
-    "gamesPlayed": 5,
-    "goalsAgainstAvg": 3.28617,
-    "losses": 2,
-    "otLosses": 0,
-    "savePctg": 0.873874,
+    "savePctg": 0.901639,
     "shutouts": 0,
     "wins": 2
+   },
+   "career": {
+    "gamesPlayed": 6,
+    "goalsAgainstAvg": 3.231767,
+    "losses": 2,
+    "otLosses": 0,
+    "savePctg": 0.885906,
+    "shutouts": 0,
+    "wins": 3
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 0,
-   "gamesPlayed": 5,
-   "gamesStarted": 4,
+   "assists": 1,
+   "gamesPlayed": 6,
+   "gamesStarted": 5,
    "goals": 0,
-   "goalsAgainst": 14,
-   "goalsAgainstAvg": 3.28617,
+   "goalsAgainst": 17,
+   "goalsAgainstAvg": 3.231767,
    "losses": 2,
    "otLosses": 0,
    "pim": 0,
-   "savePctg": 0.873874,
-   "shotsAgainst": 111,
+   "savePctg": 0.885906,
+   "shotsAgainst": 149,
    "shutouts": 0,
-   "timeOnIce": "255:37",
-   "wins": 2
+   "timeOnIce": "315:37",
+   "wins": 3
   }
  },
  "last5Games": [
+  {
+   "decision": "W",
+   "gameDate": "2026-12-06",
+   "gameId": 2026020481,
+   "gameTypeId": 2,
+   "gamesStarted": 1,
+   "goalsAgainst": 3,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "BUF",
+   "penaltyMins": 0,
+   "savePctg": 0.921053,
+   "shotsAgainst": 38,
+   "teamAbbrev": "SEA",
+   "toi": "60:00"
+  },
   {
    "decision": "W",
    "gameDate": "2026-12-03",
@@ -149,21 +164,21 @@
    "wins": 1
   },
   {
-   "assists": 0,
+   "assists": 1,
    "gameTypeId": 2,
-   "gamesPlayed": 1,
-   "gamesStarted": 1,
+   "gamesPlayed": 2,
+   "gamesStarted": 2,
    "goals": 0,
-   "goalsAgainst": 3,
-   "goalsAgainstAvg": 3.751303,
+   "goalsAgainst": 6,
+   "goalsAgainstAvg": 3.333848,
    "leagueAbbrev": "NHL",
    "losses": 0,
    "otLosses": 0,
    "pim": 0,
-   "savePctg": 0.869565,
+   "savePctg": 0.901639,
    "season": 20262027,
    "sequence": 1,
-   "shotsAgainst": 23,
+   "shotsAgainst": 61,
    "shutouts": 0,
    "teamCommonName": {
     "default": "Kraken"
@@ -176,8 +191,8 @@
     "default": "Seattle",
     "fr": "de Seattle"
    },
-   "timeOnIce": "47:59",
-   "wins": 1
+   "timeOnIce": "107:59",
+   "wins": 2
   }
  ],
  "preNhl": [
@@ -332,7 +347,7 @@
    "sv": 0.897
   }
  ],
- "_fetched": "2026-12-07",
+ "_fetched": "2026-12-08",
  "gameLog": [
   [
    "2026-12-03",
