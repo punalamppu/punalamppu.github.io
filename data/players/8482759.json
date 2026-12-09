@@ -31,59 +31,77 @@
   "regularSeason": {
    "subSeason": {
     "assists": 0,
-    "gameWinningGoals": 0,
-    "gamesPlayed": 1,
-    "goals": 0,
+    "gameWinningGoals": 1,
+    "gamesPlayed": 2,
+    "goals": 1,
     "otGoals": 0,
     "pim": 0,
     "plusMinus": 0,
-    "points": 0,
-    "powerPlayGoals": 0,
-    "powerPlayPoints": 0,
-    "shootingPctg": 0.0,
+    "points": 1,
+    "powerPlayGoals": 1,
+    "powerPlayPoints": 1,
+    "shootingPctg": 0.5,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 1
+    "shots": 2
    },
    "career": {
     "assists": 0,
-    "gameWinningGoals": 0,
-    "gamesPlayed": 1,
-    "goals": 0,
+    "gameWinningGoals": 1,
+    "gamesPlayed": 2,
+    "goals": 1,
     "otGoals": 0,
     "pim": 0,
     "plusMinus": 0,
-    "points": 0,
-    "powerPlayGoals": 0,
-    "powerPlayPoints": 0,
-    "shootingPctg": 0.0,
+    "points": 1,
+    "powerPlayGoals": 1,
+    "powerPlayPoints": 1,
+    "shootingPctg": 0.5,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 1
+    "shots": 2
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 0,
-   "avgToi": "9:24",
-   "faceoffWinningPctg": 0.5,
-   "gameWinningGoals": 0,
-   "gamesPlayed": 1,
-   "goals": 0,
+   "avgToi": "9:14",
+   "faceoffWinningPctg": 0.1666,
+   "gameWinningGoals": 1,
+   "gamesPlayed": 2,
+   "goals": 1,
    "otGoals": 0,
    "pim": 0,
    "plusMinus": 0,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "powerPlayPoints": 0,
-   "shootingPctg": 0.0,
+   "points": 1,
+   "powerPlayGoals": 1,
+   "powerPlayPoints": 1,
+   "shootingPctg": 0.5,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 1
+   "shots": 2
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-08",
+   "gameId": 2026020494,
+   "gameTypeId": 2,
+   "goals": 1,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "MIN",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 1,
+   "powerPlayGoals": 1,
+   "shifts": 14,
+   "shorthandedGoals": 0,
+   "shots": 1,
+   "teamAbbrev": "EDM",
+   "toi": "9:04"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-06",
@@ -107,25 +125,25 @@
  "seasonTotals": [
   {
    "assists": 0,
-   "avgToi": "9:24",
-   "faceoffWinningPctg": 0.5,
+   "avgToi": "9:14",
+   "faceoffWinningPctg": 0.166667,
    "gameTypeId": 2,
-   "gameWinningGoals": 0,
-   "gamesPlayed": 1,
-   "goals": 0,
+   "gameWinningGoals": 1,
+   "gamesPlayed": 2,
+   "goals": 1,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
    "pim": 0,
    "plusMinus": 0,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "powerPlayPoints": 0,
+   "points": 1,
+   "powerPlayGoals": 1,
+   "powerPlayPoints": 1,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.0,
+   "shootingPctg": 0.5,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 1,
+   "shots": 2,
    "teamCommonName": {
     "default": "Oilers"
    },
@@ -281,5 +299,5 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-08"
+ "_fetched": "2026-12-09"
 }

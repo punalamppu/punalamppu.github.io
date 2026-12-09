@@ -32,11 +32,11 @@
    "subSeason": {
     "assists": 5,
     "gameWinningGoals": 2,
-    "gamesPlayed": 19,
+    "gamesPlayed": 20,
     "goals": 2,
     "otGoals": 0,
     "pim": 4,
-    "plusMinus": 6,
+    "plusMinus": 7,
     "points": 7,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
@@ -48,11 +48,11 @@
    "career": {
     "assists": 5,
     "gameWinningGoals": 2,
-    "gamesPlayed": 24,
+    "gamesPlayed": 25,
     "goals": 2,
     "otGoals": 0,
     "pim": 4,
-    "plusMinus": 0,
+    "plusMinus": 1,
     "points": 7,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
@@ -66,14 +66,14 @@
  "careerTotals": {
   "regularSeason": {
    "assists": 5,
-   "avgToi": "12:50",
-   "faceoffWinningPctg": 0.6,
+   "avgToi": "13:02",
+   "faceoffWinningPctg": 0.5,
    "gameWinningGoals": 2,
-   "gamesPlayed": 24,
+   "gamesPlayed": 25,
    "goals": 2,
    "otGoals": 0,
    "pim": 4,
-   "plusMinus": 0,
+   "plusMinus": 1,
    "points": 7,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
@@ -84,6 +84,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-08",
+   "gameId": 2026020491,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "COL",
+   "pim": 0,
+   "plusMinus": 1,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 20,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "STL",
+   "toi": "17:36"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-06",
@@ -155,24 +173,6 @@
    "shots": 0,
    "teamAbbrev": "STL",
    "toi": "15:24"
-  },
-  {
-   "assists": 1,
-   "gameDate": "2026-11-27",
-   "gameId": 2026020403,
-   "gameTypeId": 2,
-   "goals": 1,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "DAL",
-   "pim": 0,
-   "plusMinus": 2,
-   "points": 2,
-   "powerPlayGoals": 0,
-   "shifts": 18,
-   "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "STL",
-   "toi": "13:41"
   }
  ],
  "isActive": true,
@@ -212,16 +212,16 @@
   },
   {
    "assists": 5,
-   "avgToi": "13:29",
-   "faceoffWinningPctg": 0.666667,
+   "avgToi": "13:41",
+   "faceoffWinningPctg": 0.5,
    "gameTypeId": 2,
    "gameWinningGoals": 2,
-   "gamesPlayed": 19,
+   "gamesPlayed": 20,
    "goals": 2,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
    "pim": 4,
-   "plusMinus": 6,
+   "plusMinus": 7,
    "points": 7,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
@@ -376,7 +376,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-08",
+ "_fetched": "2026-12-09",
  "gameLog": [
   [
    "2026-10-20",

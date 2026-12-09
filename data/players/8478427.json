@@ -30,57 +30,57 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "assists": 23,
-    "gameWinningGoals": 3,
-    "gamesPlayed": 29,
-    "goals": 15,
+    "assists": 25,
+    "gameWinningGoals": 4,
+    "gamesPlayed": 30,
+    "goals": 16,
     "otGoals": 0,
     "pim": 16,
-    "plusMinus": 14,
-    "points": 38,
+    "plusMinus": 16,
+    "points": 41,
     "powerPlayGoals": 7,
-    "powerPlayPoints": 14,
-    "shootingPctg": 0.189873,
+    "powerPlayPoints": 15,
+    "shootingPctg": 0.195122,
     "shorthandedGoals": 1,
     "shorthandedPoints": 3,
-    "shots": 79
+    "shots": 82
    },
    "career": {
-    "assists": 424,
-    "gameWinningGoals": 71,
-    "gamesPlayed": 785,
-    "goals": 325,
+    "assists": 426,
+    "gameWinningGoals": 72,
+    "gamesPlayed": 786,
+    "goals": 326,
     "otGoals": 18,
     "pim": 358,
-    "plusMinus": 146,
-    "points": 749,
+    "plusMinus": 148,
+    "points": 752,
     "powerPlayGoals": 82,
-    "powerPlayPoints": 231,
-    "shootingPctg": 0.15130000000000002,
+    "powerPlayPoints": 232,
+    "shootingPctg": 0.1516,
     "shorthandedGoals": 23,
     "shorthandedPoints": 40,
-    "shots": 2147
+    "shots": 2150
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 424,
-   "avgToi": "19:10",
-   "faceoffWinningPctg": 0.5146000000000001,
-   "gameWinningGoals": 71,
-   "gamesPlayed": 785,
-   "goals": 325,
+   "assists": 426,
+   "avgToi": "19:09",
+   "faceoffWinningPctg": 0.5141,
+   "gameWinningGoals": 72,
+   "gamesPlayed": 786,
+   "goals": 326,
    "otGoals": 18,
    "pim": 358,
-   "plusMinus": 146,
-   "points": 749,
+   "plusMinus": 148,
+   "points": 752,
    "powerPlayGoals": 82,
-   "powerPlayPoints": 231,
-   "shootingPctg": 0.15130000000000002,
+   "powerPlayPoints": 232,
+   "shootingPctg": 0.1516,
    "shorthandedGoals": 23,
    "shorthandedPoints": 40,
-   "shots": 2147
+   "shots": 2150
   },
   "playoffs": {
    "assists": 58,
@@ -102,6 +102,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 2,
+   "gameDate": "2026-12-08",
+   "gameId": 2026020490,
+   "gameTypeId": 2,
+   "goals": 1,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "NYR",
+   "pim": 0,
+   "plusMinus": 2,
+   "points": 3,
+   "powerPlayGoals": 0,
+   "shifts": 21,
+   "shorthandedGoals": 0,
+   "shots": 3,
+   "teamAbbrev": "CAR",
+   "toi": "16:24"
+  },
   {
    "assists": 2,
    "gameDate": "2026-12-05",
@@ -173,24 +191,6 @@
    "shots": 6,
    "teamAbbrev": "CAR",
    "toi": "20:22"
-  },
-  {
-   "assists": 1,
-   "gameDate": "2026-11-25",
-   "gameId": 2026020388,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "TBL",
-   "pim": 0,
-   "plusMinus": 1,
-   "points": 1,
-   "powerPlayGoals": 0,
-   "shifts": 24,
-   "shorthandedGoals": 0,
-   "shots": 2,
-   "teamAbbrev": "CAR",
-   "toi": "19:21"
   }
  ],
  "isActive": true,
@@ -790,26 +790,26 @@
    }
   },
   {
-   "assists": 23,
-   "avgToi": "19:52",
-   "faceoffWinningPctg": 0.543967,
+   "assists": 25,
+   "avgToi": "19:45",
+   "faceoffWinningPctg": 0.534517,
    "gameTypeId": 2,
-   "gameWinningGoals": 3,
-   "gamesPlayed": 29,
-   "goals": 15,
+   "gameWinningGoals": 4,
+   "gamesPlayed": 30,
+   "goals": 16,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
    "pim": 16,
-   "plusMinus": 14,
-   "points": 38,
+   "plusMinus": 16,
+   "points": 41,
    "powerPlayGoals": 7,
-   "powerPlayPoints": 14,
+   "powerPlayPoints": 15,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.189873,
+   "shootingPctg": 0.195122,
    "shorthandedGoals": 1,
    "shorthandedPoints": 3,
-   "shots": 79,
+   "shots": 82,
    "teamCommonName": {
     "default": "Hurricanes"
    },
@@ -935,7 +935,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-08",
+ "_fetched": "2026-12-09",
  "gameLog": [
   [
    "2026-09-29",
