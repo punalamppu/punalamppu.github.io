@@ -2113,6 +2113,263 @@
      }
     ]
    }
+  },
+  "2026020495": {
+   "id": 2026020495,
+   "away": "SEA",
+   "home": "SJS",
+   "awayScore": 4,
+   "homeScore": 5,
+   "start": "2026-12-09T03:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "04:03",
+     "team": "SEA",
+     "who": "Matty Beniers",
+     "tag": "",
+     "ast": [
+      "M. Samoskevich",
+      "B. Montour"
+     ],
+     "fin": false,
+     "clip": "6409453174112",
+     "gtd": 9
+    },
+    {
+     "p": "1",
+     "t": "06:14",
+     "team": "SEA",
+     "who": "Jacob Melanson",
+     "tag": "",
+     "ast": [
+      "B. McMann",
+      "B. Meyers"
+     ],
+     "fin": false,
+     "clip": "6409453392112",
+     "gtd": 1
+    },
+    {
+     "p": "1",
+     "t": "08:39",
+     "team": "SEA",
+     "who": "Matthew Wood",
+     "tag": "",
+     "ast": [
+      "R. Winterton",
+      "R. Evans"
+     ],
+     "fin": false,
+     "clip": "6409453703112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "11:04",
+     "team": "SJS",
+     "who": "Tyler Toffoli",
+     "tag": "",
+     "ast": [
+      "C. Graf"
+     ],
+     "fin": false,
+     "clip": "6409453706112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "03:27",
+     "team": "SJS",
+     "who": "Tyler Toffoli",
+     "tag": "",
+     "ast": [
+      "C. Graf",
+      "J. Trouba"
+     ],
+     "fin": false,
+     "clip": "6409455626112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "06:22",
+     "team": "SEA",
+     "who": "Vince Dunn",
+     "tag": "YV",
+     "ast": [
+      "J. Eberle",
+      "B. McMann"
+     ],
+     "fin": false,
+     "clip": "6409455240112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "08:03",
+     "team": "SJS",
+     "who": "Alexander Wennberg",
+     "tag": "YV",
+     "ast": [
+      "Macklin Celebrini",
+      "L. Cagnoni"
+     ],
+     "fin": false,
+     "clip": "6409455946112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "09:56",
+     "team": "SJS",
+     "who": "Ivar Stenberg",
+     "tag": "",
+     "ast": [
+      "W. Smith",
+      "Macklin Celebrini"
+     ],
+     "fin": false,
+     "clip": "6409457983112",
+     "gtd": 11
+    },
+    {
+     "p": "JA",
+     "t": "03:53",
+     "team": "SJS",
+     "who": "Will Smith",
+     "tag": "",
+     "ast": [
+      "Macklin Celebrini",
+      "A. Wennberg"
+     ],
+     "fin": false,
+     "clip": "6409459093112",
+     "gtd": 11
+    }
+   ],
+   "goalies": "Nikke Kokko (SEA) 34 torjuntaa · Alex Nedeljkovic (SJS) 14 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "T. Toffoli",
+     "team": "SJS",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "I. Stenberg",
+     "team": "SJS",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "W. Smith",
+     "team": "SJS",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "SAP Center at San Jose",
+   "finStats": [
+    {
+     "name": "K. Kakko",
+     "team": "SEA",
+     "opp": "SJS",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "19:09"
+    },
+    {
+     "name": "Nikke Kokko",
+     "team": "SEA",
+     "opp": "SJS",
+     "pos": "MV",
+     "saves": 34,
+     "shots": 39,
+     "dec": "O",
+     "toi": "63:47"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Nikke Kokko (SEA) 34 torjuntaa · Alex Nedeljkovic (SJS) 14 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "T. Toffoli",
+      "team": "SJS",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "I. Stenberg",
+      "team": "SJS",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "W. Smith",
+      "team": "SJS",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "SAP Center at San Jose",
+    "finStats": [
+     {
+      "name": "K. Kakko",
+      "team": "SEA",
+      "opp": "SJS",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "19:09"
+     },
+     {
+      "name": "Nikke Kokko",
+      "team": "SEA",
+      "opp": "SJS",
+      "pos": "MV",
+      "saves": 34,
+      "shots": 39,
+      "dec": "O",
+      "toi": "63:47"
+     }
+    ]
+   }
   }
  }
 }
