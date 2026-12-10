@@ -1,0 +1,753 @@
+{
+ "gameDate": "2026-12-09",
+ "games": {
+  "2026020496": {
+   "id": 2026020496,
+   "away": "DET",
+   "home": "NJD",
+   "awayScore": 1,
+   "homeScore": 7,
+   "start": "2026-12-10T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "04:21",
+     "team": "DET",
+     "who": "Ben Chiarot",
+     "tag": "",
+     "ast": [
+      "M. Brandsegg-Nygård",
+      "J. Compher"
+     ],
+     "fin": false,
+     "clip": "6409490487112",
+     "gtd": 1
+    },
+    {
+     "p": "1",
+     "t": "06:42",
+     "team": "NJD",
+     "who": "Nico Hischier",
+     "tag": "",
+     "ast": [
+      "L. Evangelista",
+      "J. Siegenthaler"
+     ],
+     "fin": false,
+     "clip": "6409492224112",
+     "gtd": 15
+    },
+    {
+     "p": "1",
+     "t": "09:49",
+     "team": "NJD",
+     "who": "Nico Hischier",
+     "tag": "YV",
+     "ast": [
+      "C. Brown",
+      "J. Hughes"
+     ],
+     "fin": false,
+     "clip": "6409490095112",
+     "gtd": 16
+    },
+    {
+     "p": "1",
+     "t": "11:56",
+     "team": "NJD",
+     "who": "Arseny Gritsyuk",
+     "tag": "",
+     "ast": [
+      "L. Hughes",
+      "J. Siegenthaler"
+     ],
+     "fin": false,
+     "clip": "6409491287112",
+     "gtd": 12
+    },
+    {
+     "p": "1",
+     "t": "19:20",
+     "team": "NJD",
+     "who": "Timo Meier",
+     "tag": "",
+     "ast": [
+      "C. Brown",
+      "J. Hughes"
+     ],
+     "fin": false,
+     "clip": "6409492852112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "06:57",
+     "team": "NJD",
+     "who": "Nico Hischier",
+     "tag": "",
+     "ast": [
+      "L. Hughes"
+     ],
+     "fin": false,
+     "clip": "6409494346112",
+     "gtd": 17
+    },
+    {
+     "p": "2",
+     "t": "10:06",
+     "team": "NJD",
+     "who": "Luke Hughes",
+     "tag": "",
+     "ast": [
+      "J. Boqvist",
+      "L. Hämeenaho"
+     ],
+     "fin": false,
+     "clip": "6409493773112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "15:29",
+     "team": "NJD",
+     "who": "Arseny Gritsyuk",
+     "tag": "",
+     "ast": [
+      "T. Meier"
+     ],
+     "fin": false,
+     "clip": "6409494698112",
+     "gtd": 13
+    }
+   ],
+   "goalies": "Daniil Tarasov (DET) 11 torjuntaa · Connor Hellebuyck (NJD) 25 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "N. Hischier",
+     "team": "NJD",
+     "pos": "C",
+     "goals": 3,
+     "assists": 0,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "L. Hughes",
+     "team": "NJD",
+     "pos": "D",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "C. Brown",
+     "team": "NJD",
+     "pos": "R",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Prudential Center",
+   "finStats": [
+    {
+     "name": "L. Hämeenaho",
+     "team": "NJD",
+     "opp": "DET",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 0,
+     "toi": "12:41"
+    }
+   ],
+   "note": "Nico Hischier hattutemppu",
+   "recapUrl": "https://www.nhl.com/video/det-at-njd-recap-6409495105112",
+   "videoId": "",
+   "details": {
+    "goalies": "Daniil Tarasov (DET) 11 torjuntaa · Connor Hellebuyck (NJD) 25 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "N. Hischier",
+      "team": "NJD",
+      "pos": "C",
+      "goals": 3,
+      "assists": 0,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "L. Hughes",
+      "team": "NJD",
+      "pos": "D",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "C. Brown",
+      "team": "NJD",
+      "pos": "R",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Prudential Center",
+    "finStats": [
+     {
+      "name": "L. Hämeenaho",
+      "team": "NJD",
+      "opp": "DET",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 0,
+      "toi": "12:41"
+     }
+    ]
+   }
+  },
+  "2026020497": {
+   "id": 2026020497,
+   "away": "TOR",
+   "home": "DAL",
+   "awayScore": 0,
+   "homeScore": 3,
+   "start": "2026-12-10T00:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "01:50",
+     "team": "DAL",
+     "who": "Tyler Seguin",
+     "tag": "YV",
+     "ast": [
+      "J. Benn",
+      "J. Hryckowian"
+     ],
+     "fin": false,
+     "clip": "6409493297112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "15:00",
+     "team": "DAL",
+     "who": "Nils Lundkvist",
+     "tag": "",
+     "ast": [
+      "M. Rantanen",
+      "W. Johnston"
+     ],
+     "fin": false,
+     "clip": "6409494199112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "09:56",
+     "team": "DAL",
+     "who": "Jason Robertson",
+     "tag": "",
+     "ast": [
+      "R. Hintz",
+      "A. Hyry"
+     ],
+     "fin": false,
+     "clip": "6409495210112",
+     "gtd": 16
+    }
+   ],
+   "goalies": "Sergei Bobrovski (TOR) 18 torjuntaa · Jake Oettinger (DAL) 30 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Jake Oettinger",
+     "team": "DAL",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 1.0
+    },
+    {
+     "star": 2,
+     "name": "T. Seguin",
+     "team": "DAL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Nils Lundkvist",
+     "team": "DAL",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "American Airlines Center",
+   "finStats": [
+    {
+     "name": "J. Kiviranta",
+     "team": "DAL",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "12:15"
+    },
+    {
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 1,
+     "toi": "14:13"
+    },
+    {
+     "name": "A. Hyry",
+     "team": "DAL",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 0,
+     "sog": 2,
+     "toi": "14:46"
+    },
+    {
+     "name": "M. Rantanen",
+     "team": "DAL",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 2,
+     "sog": 2,
+     "toi": "17:26"
+    },
+    {
+     "name": "M. Heiskanen",
+     "team": "DAL",
+     "opp": "TOR",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 1,
+     "toi": "20:29"
+    },
+    {
+     "name": "Esa Lindell",
+     "team": "DAL",
+     "opp": "TOR",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 0,
+     "toi": "22:38"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/tor-at-dal-recap-6409495810112",
+   "videoId": "",
+   "details": {
+    "goalies": "Sergei Bobrovski (TOR) 18 torjuntaa · Jake Oettinger (DAL) 30 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Jake Oettinger",
+      "team": "DAL",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 1.0
+     },
+     {
+      "star": 2,
+      "name": "T. Seguin",
+      "team": "DAL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Nils Lundkvist",
+      "team": "DAL",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "American Airlines Center",
+    "finStats": [
+     {
+      "name": "J. Kiviranta",
+      "team": "DAL",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "12:15"
+     },
+     {
+      "name": "R. Hintz",
+      "team": "DAL",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 1,
+      "toi": "14:13"
+     },
+     {
+      "name": "A. Hyry",
+      "team": "DAL",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 0,
+      "sog": 2,
+      "toi": "14:46"
+     },
+     {
+      "name": "M. Rantanen",
+      "team": "DAL",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 2,
+      "sog": 2,
+      "toi": "17:26"
+     },
+     {
+      "name": "M. Heiskanen",
+      "team": "DAL",
+      "opp": "TOR",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 1,
+      "toi": "20:29"
+     },
+     {
+      "name": "Esa Lindell",
+      "team": "DAL",
+      "opp": "TOR",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 0,
+      "toi": "22:38"
+     }
+    ]
+   }
+  },
+  "2026020498": {
+   "id": 2026020498,
+   "away": "SJS",
+   "home": "LAK",
+   "awayScore": 3,
+   "homeScore": 6,
+   "start": "2026-12-10T02:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:46",
+     "team": "SJS",
+     "who": "Ivar Stenberg",
+     "tag": "YV",
+     "ast": [
+      "T. Toffoli",
+      "Macklin Celebrini"
+     ],
+     "fin": false,
+     "clip": "6409494911112",
+     "gtd": 12
+    },
+    {
+     "p": "1",
+     "t": "05:33",
+     "team": "LAK",
+     "who": "Alex Laferriere",
+     "tag": "YV",
+     "ast": [
+      "A. Panarin",
+      "Quinton Byfield"
+     ],
+     "fin": false,
+     "clip": "6409495902112",
+     "gtd": 8
+    },
+    {
+     "p": "1",
+     "t": "09:13",
+     "team": "LAK",
+     "who": "Quinton Byfield",
+     "tag": "",
+     "ast": [
+      "M. Zuccarello",
+      "A. Lee"
+     ],
+     "fin": false,
+     "clip": "6409497168112",
+     "gtd": 8
+    },
+    {
+     "p": "1",
+     "t": "13:04",
+     "team": "LAK",
+     "who": "Artemi Panarin",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409495326112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "16:13",
+     "team": "LAK",
+     "who": "Quinton Byfield",
+     "tag": "YV",
+     "ast": [
+      "A. Kempe",
+      "A. Laferriere"
+     ],
+     "fin": false,
+     "clip": "6409497432112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "07:29",
+     "team": "SJS",
+     "who": "Barclay Goodrow",
+     "tag": "",
+     "ast": [
+      "W. Smith"
+     ],
+     "fin": false,
+     "clip": "6409498826112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "10:34",
+     "team": "LAK",
+     "who": "Brian Dumoulin",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409497264112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "14:24",
+     "team": "SJS",
+     "who": "Kiefer Sherwood",
+     "tag": "YV",
+     "ast": [
+      "M. Misa",
+      "D. Orlov"
+     ],
+     "fin": false,
+     "clip": "6409498967112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "15:01",
+     "team": "LAK",
+     "who": "Alex Laferriere",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409499809112",
+     "gtd": 9
+    }
+   ],
+   "goalies": "Yaroslav Askarov (SJS) 23 torjuntaa · Darcy Kuemper (LAK) 27 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Quinton Byfield",
+     "team": "LAK",
+     "pos": "R",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "A. Laferriere",
+     "team": "LAK",
+     "pos": "R",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "A. Panarin",
+     "team": "LAK",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Crypto.com Arena",
+   "finStats": [
+    {
+     "name": "J. Armia",
+     "team": "LAK",
+     "opp": "SJS",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "12:34"
+    },
+    {
+     "name": "Erik Haula",
+     "team": "LAK",
+     "opp": "SJS",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 4,
+     "toi": "15:00"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/sjs-at-lak-recap-6409498580112",
+   "videoId": "",
+   "details": {
+    "goalies": "Yaroslav Askarov (SJS) 23 torjuntaa · Darcy Kuemper (LAK) 27 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Quinton Byfield",
+      "team": "LAK",
+      "pos": "R",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "A. Laferriere",
+      "team": "LAK",
+      "pos": "R",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "A. Panarin",
+      "team": "LAK",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Crypto.com Arena",
+    "finStats": [
+     {
+      "name": "J. Armia",
+      "team": "LAK",
+      "opp": "SJS",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "12:34"
+     },
+     {
+      "name": "Erik Haula",
+      "team": "LAK",
+      "opp": "SJS",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 4,
+      "toi": "15:00"
+     }
+    ]
+   }
+  }
+ }
+}
