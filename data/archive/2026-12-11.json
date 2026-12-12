@@ -1,0 +1,867 @@
+{
+ "gameDate": "2026-12-11",
+ "games": {
+  "2026020510": {
+   "id": 2026020510,
+   "away": "NYR",
+   "home": "DET",
+   "awayScore": 5,
+   "homeScore": 4,
+   "start": "2026-12-12T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:10",
+     "team": "NYR",
+     "who": "Adam Fox",
+     "tag": "YV",
+     "ast": [
+      "V. Tarasenko",
+      "A. Lafrenière"
+     ],
+     "fin": false,
+     "clip": "6409591220112",
+     "gtd": 3
+    },
+    {
+     "p": "1",
+     "t": "12:45",
+     "team": "NYR",
+     "who": "Will Cuylle",
+     "tag": "",
+     "ast": [
+      "A. Fox",
+      "J. Miller"
+     ],
+     "fin": false,
+     "clip": "6409590975112",
+     "gtd": 11
+    },
+    {
+     "p": "1",
+     "t": "17:49",
+     "team": "NYR",
+     "who": "Vladislav Gavrikov",
+     "tag": "",
+     "ast": [
+      "W. Cuylle",
+      "V. Tarasenko"
+     ],
+     "fin": false,
+     "clip": "6409591958112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "08:15",
+     "team": "NYR",
+     "who": "Mika Zibanejad",
+     "tag": "YV",
+     "ast": [
+      "A. Lafrenière",
+      "J. Miller"
+     ],
+     "fin": false,
+     "clip": "6409592502112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "08:48",
+     "team": "DET",
+     "who": "Lucas Raymond",
+     "tag": "",
+     "ast": [
+      "V. Arvidsson",
+      "W. Wallinder"
+     ],
+     "fin": false,
+     "clip": "6409595460112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "09:34",
+     "team": "DET",
+     "who": "J.T. Compher",
+     "tag": "",
+     "ast": [
+      "M. Kasper",
+      "M. Seider"
+     ],
+     "fin": false,
+     "clip": "6409593772112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "13:35",
+     "team": "DET",
+     "who": "Alex DeBrincat",
+     "tag": "YV",
+     "ast": [
+      "E. Finnie",
+      "L. Raymond"
+     ],
+     "fin": false,
+     "clip": "6409593000112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "19:21",
+     "team": "DET",
+     "who": "Justin Faulk",
+     "tag": "",
+     "ast": [
+      "M. Seider",
+      "L. Raymond"
+     ],
+     "fin": false,
+     "clip": "6409597746112",
+     "gtd": 4
+    },
+    {
+     "p": "JA",
+     "t": "01:25",
+     "team": "NYR",
+     "who": "Will Cuylle",
+     "tag": "",
+     "ast": [
+      "V. Gavrikov",
+      "J. Miller"
+     ],
+     "fin": false,
+     "clip": "6409599645112",
+     "gtd": 12
+    }
+   ],
+   "goalies": "Joonas Korpisalo (NYR) 27 torjuntaa · Daniil Tarasov (DET) 16 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "W. Cuylle",
+     "team": "NYR",
+     "pos": "L",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "L. Raymond",
+     "team": "DET",
+     "pos": "L",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "A. Fox",
+     "team": "NYR",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Little Caesars Arena",
+   "finStats": [
+    {
+     "name": "Joonas Korpisalo",
+     "team": "NYR",
+     "opp": "DET",
+     "pos": "MV",
+     "saves": 27,
+     "shots": 31,
+     "dec": "W",
+     "toi": "61:25"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/nyr-at-det-recap-6409599167112",
+   "videoId": "",
+   "details": {
+    "goalies": "Joonas Korpisalo (NYR) 27 torjuntaa · Daniil Tarasov (DET) 16 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "W. Cuylle",
+      "team": "NYR",
+      "pos": "L",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "L. Raymond",
+      "team": "DET",
+      "pos": "L",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "A. Fox",
+      "team": "NYR",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Little Caesars Arena",
+    "finStats": [
+     {
+      "name": "Joonas Korpisalo",
+      "team": "NYR",
+      "opp": "DET",
+      "pos": "MV",
+      "saves": 27,
+      "shots": 31,
+      "dec": "W",
+      "toi": "61:25"
+     }
+    ]
+   }
+  },
+  "2026020511": {
+   "id": 2026020511,
+   "away": "CGY",
+   "home": "PHI",
+   "awayScore": 0,
+   "homeScore": 4,
+   "start": "2026-12-12T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "05:00",
+     "team": "PHI",
+     "who": "Owen Tippett",
+     "tag": "",
+     "ast": [
+      "S. Benoit"
+     ],
+     "fin": false,
+     "clip": "6409591321112",
+     "gtd": 6
+    },
+    {
+     "p": "1",
+     "t": "09:19",
+     "team": "PHI",
+     "who": "Tyson Foerster",
+     "tag": "",
+     "ast": [
+      "J. Drysdale",
+      "Denver Barkey"
+     ],
+     "fin": false,
+     "clip": "6409591138112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "14:45",
+     "team": "PHI",
+     "who": "Tyson Foerster",
+     "tag": "",
+     "ast": [
+      "C. Knuble"
+     ],
+     "fin": false,
+     "clip": "6409594368112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "07:25",
+     "team": "PHI",
+     "who": "Tyson Foerster",
+     "tag": "",
+     "ast": [
+      "C. Knuble",
+      "Denver Barkey"
+     ],
+     "fin": false,
+     "clip": "6409596082112",
+     "gtd": 9
+    }
+   ],
+   "goalies": "Devin Cooley (CGY) 29 torjuntaa · Joseph Woll (PHI) 33 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "T. Foerster",
+     "team": "PHI",
+     "pos": "R",
+     "goals": 3,
+     "assists": 0,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "C. Knuble",
+     "team": "PHI",
+     "pos": "R",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Joseph Woll",
+     "team": "PHI",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 1.0
+    }
+   ],
+   "venue": "Xfinity Mobile Arena",
+   "finStats": [
+    {
+     "name": "R. Ristolainen",
+     "team": "PHI",
+     "opp": "CGY",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 2,
+     "sog": 0,
+     "toi": "19:57"
+    }
+   ],
+   "note": "Tyson Foerster hattutemppu",
+   "recapUrl": "https://www.nhl.com/video/cgy-at-phi-recap-6409599306112",
+   "videoId": "",
+   "details": {
+    "goalies": "Devin Cooley (CGY) 29 torjuntaa · Joseph Woll (PHI) 33 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "T. Foerster",
+      "team": "PHI",
+      "pos": "R",
+      "goals": 3,
+      "assists": 0,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "C. Knuble",
+      "team": "PHI",
+      "pos": "R",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Joseph Woll",
+      "team": "PHI",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 1.0
+     }
+    ],
+    "venue": "Xfinity Mobile Arena",
+    "finStats": [
+     {
+      "name": "R. Ristolainen",
+      "team": "PHI",
+      "opp": "CGY",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 2,
+      "sog": 0,
+      "toi": "19:57"
+     }
+    ]
+   }
+  },
+  "2026020512": {
+   "id": 2026020512,
+   "away": "NYI",
+   "home": "CAR",
+   "awayScore": 2,
+   "homeScore": 3,
+   "start": "2026-12-12T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:31",
+     "team": "CAR",
+     "who": "Andrei Svetšnikov",
+     "tag": "YV",
+     "ast": [
+      "J. Blake",
+      "S. Gostisbehere"
+     ],
+     "fin": false,
+     "clip": "6409591034112",
+     "gtd": 15
+    },
+    {
+     "p": "1",
+     "t": "08:01",
+     "team": "NYI",
+     "who": "Bo Horvat",
+     "tag": "AV",
+     "ast": [
+      "B. Hutton",
+      "L. Stanley"
+     ],
+     "fin": false,
+     "clip": "6409591548112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "19:17",
+     "team": "NYI",
+     "who": "Ondrej Palat",
+     "tag": "",
+     "ast": [
+      "J. Pageau",
+      "L. Stanley"
+     ],
+     "fin": false,
+     "clip": "6409594282112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "01:28",
+     "team": "CAR",
+     "who": "Seth Jarvis",
+     "tag": "AV",
+     "ast": [
+      "Sebastian Aho"
+     ],
+     "fin": false,
+     "clip": "6409594112112",
+     "gtd": 4
+    },
+    {
+     "p": "JA",
+     "t": "00:56",
+     "team": "CAR",
+     "who": "Sebastian Aho",
+     "tag": "",
+     "ast": [
+      "S. Jarvis",
+      "S. Gostisbehere"
+     ],
+     "fin": true,
+     "clip": "6409599439112",
+     "gtd": 17
+    }
+   ],
+   "goalies": "Semjon Varlamov (NYI) 28 torjuntaa · Brandon Bussi (CAR) 32 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Brandon Bussi",
+     "team": "CAR",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.941
+    },
+    {
+     "star": 2,
+     "name": "Sebastian Aho",
+     "team": "CAR",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "S. Jarvis",
+     "team": "CAR",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Lenovo Center",
+   "finStats": [
+    {
+     "name": "M. Maccelli",
+     "team": "NYI",
+     "opp": "CAR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "13:51"
+    },
+    {
+     "name": "Sebastian Aho",
+     "team": "CAR",
+     "opp": "NYI",
+     "pos": "H",
+     "g": 1,
+     "a": 1,
+     "p": 2,
+     "pm": 1,
+     "sog": 2,
+     "toi": "20:21"
+    },
+    {
+     "name": "J. Kotkaniemi",
+     "team": "CAR",
+     "opp": "NYI",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "10:20"
+    }
+   ],
+   "note": "Suomalaiset: Aho 1+1",
+   "recapUrl": "https://www.nhl.com/video/nyi-at-car-recap-6409599760112",
+   "videoId": "",
+   "details": {
+    "goalies": "Semjon Varlamov (NYI) 28 torjuntaa · Brandon Bussi (CAR) 32 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Brandon Bussi",
+      "team": "CAR",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.941
+     },
+     {
+      "star": 2,
+      "name": "Sebastian Aho",
+      "team": "CAR",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "S. Jarvis",
+      "team": "CAR",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Lenovo Center",
+    "finStats": [
+     {
+      "name": "M. Maccelli",
+      "team": "NYI",
+      "opp": "CAR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "13:51"
+     },
+     {
+      "name": "Sebastian Aho",
+      "team": "CAR",
+      "opp": "NYI",
+      "pos": "H",
+      "g": 1,
+      "a": 1,
+      "p": 2,
+      "pm": 1,
+      "sog": 2,
+      "toi": "20:21"
+     },
+     {
+      "name": "J. Kotkaniemi",
+      "team": "CAR",
+      "opp": "NYI",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "10:20"
+     }
+    ]
+   }
+  },
+  "2026020513": {
+   "id": 2026020513,
+   "away": "LAK",
+   "home": "SJS",
+   "awayScore": 2,
+   "homeScore": 5,
+   "start": "2026-12-12T03:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:49",
+     "team": "SJS",
+     "who": "Sam Dickinson",
+     "tag": "",
+     "ast": [
+      "Macklin Celebrini"
+     ],
+     "fin": false,
+     "clip": "6409602616112",
+     "gtd": 2
+    },
+    {
+     "p": "1",
+     "t": "11:06",
+     "team": "LAK",
+     "who": "Alex Laferriere",
+     "tag": "",
+     "ast": [
+      "A. Panarin",
+      "A. Kempe"
+     ],
+     "fin": false,
+     "clip": "6409601376112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "07:57",
+     "team": "SJS",
+     "who": "Will Smith",
+     "tag": "",
+     "ast": [
+      "Macklin Celebrini",
+      "I. Stenberg"
+     ],
+     "fin": false,
+     "clip": "6409603464112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "08:08",
+     "team": "LAK",
+     "who": "Artemi Panarin",
+     "tag": "",
+     "ast": [
+      "A. Laferriere",
+      "A. Kempe"
+     ],
+     "fin": false,
+     "clip": "6409603570112",
+     "gtd": 13
+    },
+    {
+     "p": "2",
+     "t": "19:09",
+     "team": "SJS",
+     "who": "Michael Misa",
+     "tag": "",
+     "ast": [
+      "J. Trouba",
+      "S. Dickinson"
+     ],
+     "fin": false,
+     "clip": "6409605251112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "11:00",
+     "team": "SJS",
+     "who": "Jacob Trouba",
+     "tag": "",
+     "ast": [
+      "S. Dickinson",
+      "Macklin Celebrini"
+     ],
+     "fin": false,
+     "clip": "6409605575112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "18:08",
+     "team": "SJS",
+     "who": "Ivar Stenberg",
+     "tag": "TM",
+     "ast": [
+      "W. Smith",
+      "D. Nurse"
+     ],
+     "fin": false,
+     "clip": "6409604102112",
+     "gtd": 13
+    }
+   ],
+   "goalies": "Darcy Kuemper (LAK) 33 torjuntaa · Alex Nedeljkovic (SJS) 28 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Macklin Celebrini",
+     "team": "SJS",
+     "pos": "C",
+     "goals": 0,
+     "assists": 3,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "S. Dickinson",
+     "team": "SJS",
+     "pos": "D",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "M. Misa",
+     "team": "SJS",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "SAP Center at San Jose",
+   "finStats": [
+    {
+     "name": "J. Armia",
+     "team": "LAK",
+     "opp": "SJS",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "14:07"
+    },
+    {
+     "name": "Erik Haula",
+     "team": "LAK",
+     "opp": "SJS",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "14:34"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/lak-at-sjs-recap-6409604821112",
+   "videoId": "",
+   "details": {
+    "goalies": "Darcy Kuemper (LAK) 33 torjuntaa · Alex Nedeljkovic (SJS) 28 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "pos": "C",
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "S. Dickinson",
+      "team": "SJS",
+      "pos": "D",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "M. Misa",
+      "team": "SJS",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "SAP Center at San Jose",
+    "finStats": [
+     {
+      "name": "J. Armia",
+      "team": "LAK",
+      "opp": "SJS",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "14:07"
+     },
+     {
+      "name": "Erik Haula",
+      "team": "LAK",
+      "opp": "SJS",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "14:34"
+     }
+    ]
+   }
+  }
+ }
+}
