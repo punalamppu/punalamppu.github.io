@@ -32,10 +32,10 @@
    "subSeason": {
     "assists": 0,
     "gameWinningGoals": 1,
-    "gamesPlayed": 2,
+    "gamesPlayed": 3,
     "goals": 1,
     "otGoals": 0,
-    "pim": 0,
+    "pim": 4,
     "plusMinus": 0,
     "points": 1,
     "powerPlayGoals": 1,
@@ -48,10 +48,10 @@
    "career": {
     "assists": 0,
     "gameWinningGoals": 1,
-    "gamesPlayed": 2,
+    "gamesPlayed": 3,
     "goals": 1,
     "otGoals": 0,
-    "pim": 0,
+    "pim": 4,
     "plusMinus": 0,
     "points": 1,
     "powerPlayGoals": 1,
@@ -66,13 +66,13 @@
  "careerTotals": {
   "regularSeason": {
    "assists": 0,
-   "avgToi": "9:14",
-   "faceoffWinningPctg": 0.1666,
+   "avgToi": "8:32",
+   "faceoffWinningPctg": 0.25,
    "gameWinningGoals": 1,
-   "gamesPlayed": 2,
+   "gamesPlayed": 3,
    "goals": 1,
    "otGoals": 0,
-   "pim": 0,
+   "pim": 4,
    "plusMinus": 0,
    "points": 1,
    "powerPlayGoals": 1,
@@ -84,6 +84,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-10",
+   "gameId": 2026020499,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "BUF",
+   "pim": 4,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 14,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "EDM",
+   "toi": "7:08"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-08",
@@ -125,15 +143,15 @@
  "seasonTotals": [
   {
    "assists": 0,
-   "avgToi": "9:14",
-   "faceoffWinningPctg": 0.166667,
+   "avgToi": "8:32",
+   "faceoffWinningPctg": 0.25,
    "gameTypeId": 2,
    "gameWinningGoals": 1,
-   "gamesPlayed": 2,
+   "gamesPlayed": 3,
    "goals": 1,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
-   "pim": 0,
+   "pim": 4,
    "plusMinus": 0,
    "points": 1,
    "powerPlayGoals": 1,
@@ -299,5 +317,5 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-11"
+ "_fetched": "2026-12-12"
 }

@@ -32,41 +32,41 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "gamesPlayed": 10,
-    "goalsAgainstAvg": 3.529165,
+    "gamesPlayed": 11,
+    "goalsAgainstAvg": 3.452116,
     "losses": 5,
     "otLosses": 0,
-    "savePctg": 0.857143,
+    "savePctg": 0.858447,
     "shutouts": 0,
-    "wins": 3
+    "wins": 4
    },
    "career": {
-    "gamesPlayed": 175,
-    "goalsAgainstAvg": 3.094387,
+    "gamesPlayed": 176,
+    "goalsAgainstAvg": 3.09294,
     "losses": 59,
     "otLosses": 21,
-    "savePctg": 0.897785,
+    "savePctg": 0.897654,
     "shutouts": 7,
-    "wins": 84
+    "wins": 85
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 1,
-   "gamesPlayed": 175,
-   "gamesStarted": 164,
+   "gamesPlayed": 176,
+   "gamesStarted": 165,
    "goals": 0,
-   "goalsAgainst": 503,
-   "goalsAgainstAvg": 3.094387,
+   "goalsAgainst": 506,
+   "goalsAgainstAvg": 3.09294,
    "losses": 59,
    "otLosses": 21,
    "pim": 6,
-   "savePctg": 0.897785,
-   "shotsAgainst": 4921,
+   "savePctg": 0.897654,
+   "shotsAgainst": 4944,
    "shutouts": 7,
-   "timeOnIce": "9753:08",
-   "wins": 84
+   "timeOnIce": "9815:54",
+   "wins": 85
   },
   "playoffs": {
    "assists": 0,
@@ -86,6 +86,21 @@
   }
  },
  "last5Games": [
+  {
+   "decision": "W",
+   "gameDate": "2026-12-10",
+   "gameId": 2026020500,
+   "gameTypeId": 2,
+   "gamesStarted": 1,
+   "goalsAgainst": 3,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "MTL",
+   "penaltyMins": 0,
+   "savePctg": 0.869565,
+   "shotsAgainst": 23,
+   "teamAbbrev": "ANA",
+   "toi": "62:46"
+  },
   {
    "gameDate": "2026-12-08",
    "gameId": 2026020487,
@@ -144,21 +159,6 @@
    "shotsAgainst": 21,
    "teamAbbrev": "ANA",
    "toi": "60:00"
-  },
-  {
-   "decision": "W",
-   "gameDate": "2026-11-06",
-   "gameId": 2026020264,
-   "gameTypeId": 2,
-   "gamesStarted": 0,
-   "goalsAgainst": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "CGY",
-   "penaltyMins": 0,
-   "savePctg": 1.0,
-   "shotsAgainst": 10,
-   "teamAbbrev": "ANA",
-   "toi": "39:40"
   }
  ],
  "isActive": true,
@@ -443,19 +443,19 @@
   {
    "assists": 0,
    "gameTypeId": 2,
-   "gamesPlayed": 10,
-   "gamesStarted": 7,
+   "gamesPlayed": 11,
+   "gamesStarted": 8,
    "goals": 0,
-   "goalsAgainst": 28,
-   "goalsAgainstAvg": 3.529165,
+   "goalsAgainst": 31,
+   "goalsAgainstAvg": 3.452116,
    "leagueAbbrev": "NHL",
    "losses": 5,
    "otLosses": 0,
    "pim": 0,
-   "savePctg": 0.857143,
+   "savePctg": 0.858447,
    "season": 20262027,
    "sequence": 1,
-   "shotsAgainst": 196,
+   "shotsAgainst": 219,
    "shutouts": 0,
    "teamCommonName": {
     "default": "Ducks"
@@ -468,8 +468,8 @@
     "default": "Anaheim",
     "fr": "d'Anaheim"
    },
-   "timeOnIce": "476:02",
-   "wins": 3
+   "timeOnIce": "538:48",
+   "wins": 4
   }
  ],
  "preNhl": [
@@ -664,7 +664,7 @@
    "sv": 0.903
   }
  ],
- "_fetched": "2026-12-11",
+ "_fetched": "2026-12-12",
  "gameLog": [
   [
    "2026-10-07",
