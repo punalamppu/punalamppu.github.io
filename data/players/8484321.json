@@ -26,7 +26,7 @@
    "subSeason": {
     "assists": 4,
     "gameWinningGoals": 1,
-    "gamesPlayed": 31,
+    "gamesPlayed": 32,
     "goals": 1,
     "otGoals": 0,
     "pim": 14,
@@ -42,7 +42,7 @@
    "career": {
     "assists": 12,
     "gameWinningGoals": 1,
-    "gamesPlayed": 126,
+    "gamesPlayed": 127,
     "goals": 2,
     "otGoals": 0,
     "pim": 50,
@@ -60,9 +60,9 @@
  "careerTotals": {
   "regularSeason": {
    "assists": 12,
-   "avgToi": "14:16",
+   "avgToi": "14:17",
    "gameWinningGoals": 1,
-   "gamesPlayed": 126,
+   "gamesPlayed": 127,
    "goals": 2,
    "otGoals": 0,
    "pim": 50,
@@ -94,6 +94,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-12",
+   "gameId": 2026020520,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "EDM",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 23,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "OTT",
+   "toi": "15:58"
+  },
   {
    "assists": 1,
    "gameDate": "2026-12-10",
@@ -165,24 +183,6 @@
    "shots": 0,
    "teamAbbrev": "OTT",
    "toi": "19:02"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-12-03",
-   "gameId": 2026020449,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "NJD",
-   "pim": 0,
-   "plusMinus": -1,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 22,
-   "shorthandedGoals": 0,
-   "shots": 0,
-   "teamAbbrev": "OTT",
-   "toi": "16:16"
   }
  ],
  "isActive": true,
@@ -359,11 +359,11 @@
   },
   {
    "assists": 4,
-   "avgToi": "15:13",
+   "avgToi": "15:15",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 1,
-   "gamesPlayed": 31,
+   "gamesPlayed": 32,
    "goals": 1,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
@@ -584,7 +584,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-13",
+ "_fetched": "2026-12-14",
  "gameLog": [
   [
    "2026-10-03",

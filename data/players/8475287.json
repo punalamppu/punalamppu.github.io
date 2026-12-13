@@ -32,7 +32,7 @@
    "subSeason": {
     "assists": 7,
     "gameWinningGoals": 1,
-    "gamesPlayed": 29,
+    "gamesPlayed": 30,
     "goals": 5,
     "otGoals": 0,
     "pim": 22,
@@ -48,7 +48,7 @@
    "career": {
     "assists": 215,
     "gameWinningGoals": 24,
-    "gamesPlayed": 869,
+    "gamesPlayed": 870,
     "goals": 172,
     "otGoals": 1,
     "pim": 469,
@@ -66,10 +66,10 @@
  "careerTotals": {
   "regularSeason": {
    "assists": 215,
-   "avgToi": "15:01",
+   "avgToi": "15:02",
    "faceoffWinningPctg": 0.5204,
    "gameWinningGoals": 24,
-   "gamesPlayed": 869,
+   "gamesPlayed": 870,
    "goals": 172,
    "otGoals": 1,
    "pim": 469,
@@ -102,6 +102,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-12",
+   "gameId": 2026020525,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "VAN",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 24,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "LAK",
+   "toi": "19:05"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-11",
@@ -173,24 +191,6 @@
    "shots": 1,
    "teamAbbrev": "LAK",
    "toi": "13:45"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-12-01",
-   "gameId": 2026020444,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "VGK",
-   "pim": 0,
-   "plusMinus": -1,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 24,
-   "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "LAK",
-   "toi": "17:24"
   }
  ],
  "isActive": true,
@@ -989,11 +989,11 @@
   },
   {
    "assists": 7,
-   "avgToi": "15:31",
-   "faceoffWinningPctg": 0.479452,
+   "avgToi": "15:38",
+   "faceoffWinningPctg": 0.480211,
    "gameTypeId": 2,
    "gameWinningGoals": 1,
-   "gamesPlayed": 29,
+   "gamesPlayed": 30,
    "goals": 5,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
@@ -1133,7 +1133,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-13",
+ "_fetched": "2026-12-14",
  "gameLog": [
   [
    "2026-09-30",

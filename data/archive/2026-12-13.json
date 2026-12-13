@@ -1,0 +1,181 @@
+{
+ "gameDate": "2026-12-13",
+ "games": {
+  "2026020527": {
+   "id": 2026020527,
+   "away": "BOS",
+   "home": "CAR",
+   "awayScore": 1,
+   "homeScore": 4,
+   "start": "2026-12-13T18:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:45",
+     "team": "CAR",
+     "who": "Jordan Staal",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409658104112",
+     "gtd": 2
+    },
+    {
+     "p": "1",
+     "t": "15:49",
+     "team": "BOS",
+     "who": "Marat Husnutdinov",
+     "tag": "",
+     "ast": [
+      "C. Mittelstadt",
+      "J. Aspirot"
+     ],
+     "fin": false,
+     "clip": "6409658830112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "06:03",
+     "team": "CAR",
+     "who": "William Carrier",
+     "tag": "",
+     "ast": [
+      "Sebastian Aho",
+      "Andrei Svetšnikov"
+     ],
+     "fin": false,
+     "clip": "6409659045112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "18:17",
+     "team": "CAR",
+     "who": "Jackson Blake",
+     "tag": "",
+     "ast": [
+      "Taylor Hall",
+      "L. Stankoven"
+     ],
+     "fin": false,
+     "clip": "6409659462112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "11:13",
+     "team": "CAR",
+     "who": "Logan Stankoven",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409661149112",
+     "gtd": 12
+    }
+   ],
+   "goalies": "Michael Dipietro (BOS) 32 torjuntaa · Pjotr Kotšetkov (CAR) 16 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "L. Stankoven",
+     "team": "CAR",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Blake",
+     "team": "CAR",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Staal",
+     "team": "CAR",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Lenovo Center",
+   "finStats": [
+    {
+     "name": "Sebastian Aho",
+     "team": "CAR",
+     "opp": "BOS",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 3,
+     "toi": "17:04"
+    }
+   ],
+   "note": "Suomalaiset: Aho 0+1",
+   "recapUrl": "https://www.nhl.com/video/bos-at-car-recap-6409660861112",
+   "videoId": "",
+   "details": {
+    "goalies": "Michael Dipietro (BOS) 32 torjuntaa · Pjotr Kotšetkov (CAR) 16 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "L. Stankoven",
+      "team": "CAR",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Blake",
+      "team": "CAR",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Staal",
+      "team": "CAR",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Lenovo Center",
+    "finStats": [
+     {
+      "name": "Sebastian Aho",
+      "team": "CAR",
+      "opp": "BOS",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 3,
+      "toi": "17:04"
+     }
+    ]
+   }
+  }
+ }
+}

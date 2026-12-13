@@ -48,7 +48,7 @@
    "career": {
     "assists": 20,
     "gameWinningGoals": 1,
-    "gamesPlayed": 75,
+    "gamesPlayed": 76,
     "goals": 5,
     "otGoals": 1,
     "pim": 22,
@@ -66,10 +66,10 @@
  "careerTotals": {
   "regularSeason": {
    "assists": 20,
-   "avgToi": "13:41",
+   "avgToi": "13:40",
    "faceoffWinningPctg": 0.6428,
    "gameWinningGoals": 1,
-   "gamesPlayed": 75,
+   "gamesPlayed": 76,
    "goals": 5,
    "otGoals": 1,
    "pim": 22,
@@ -369,7 +369,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-13",
+ "_fetched": "2026-12-14",
  "gameLog": [
   [
    "2026-09-30",

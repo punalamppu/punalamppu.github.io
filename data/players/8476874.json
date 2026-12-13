@@ -51,11 +51,11 @@
    "career": {
     "assists": 171,
     "gameWinningGoals": 8,
-    "gamesPlayed": 822,
+    "gamesPlayed": 823,
     "goals": 45,
     "otGoals": 0,
     "pim": 188,
-    "plusMinus": 87,
+    "plusMinus": 88,
     "points": 216,
     "powerPlayGoals": 4,
     "powerPlayPoints": 21,
@@ -71,11 +71,11 @@
    "assists": 171,
    "avgToi": "18:24",
    "gameWinningGoals": 8,
-   "gamesPlayed": 822,
+   "gamesPlayed": 823,
    "goals": 45,
    "otGoals": 0,
    "pim": 188,
-   "plusMinus": 87,
+   "plusMinus": 88,
    "points": 216,
    "powerPlayGoals": 4,
    "powerPlayPoints": 21,
@@ -1039,7 +1039,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-13",
+ "_fetched": "2026-12-14",
  "gameLog": [
   [
    "2026-10-01",

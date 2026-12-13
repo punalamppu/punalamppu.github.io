@@ -29,41 +29,41 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "gamesPlayed": 24,
-    "goalsAgainstAvg": 2.51672,
+    "gamesPlayed": 25,
+    "goalsAgainstAvg": 2.493966,
     "losses": 7,
     "otLosses": 5,
-    "savePctg": 0.912536,
+    "savePctg": 0.912921,
     "shutouts": 2,
-    "wins": 11
+    "wins": 12
    },
    "career": {
-    "gamesPlayed": 491,
-    "goalsAgainstAvg": 2.729725,
+    "gamesPlayed": 492,
+    "goalsAgainstAvg": 2.728066,
     "losses": 179,
     "otLosses": 51,
-    "savePctg": 0.911751,
+    "savePctg": 0.911771,
     "shutouts": 29,
-    "wins": 241
+    "wins": 242
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 8,
-   "gamesPlayed": 491,
-   "gamesStarted": 473,
+   "gamesPlayed": 492,
+   "gamesStarted": 474,
    "goals": 0,
-   "goalsAgainst": 1286,
-   "goalsAgainstAvg": 2.729725,
+   "goalsAgainst": 1288,
+   "goalsAgainstAvg": 2.728066,
    "losses": 179,
    "otLosses": 51,
    "pim": 10,
-   "savePctg": 0.911751,
-   "shotsAgainst": 14561,
+   "savePctg": 0.911771,
+   "shotsAgainst": 14587,
    "shutouts": 29,
-   "timeOnIce": "28266:34",
-   "wins": 241
+   "timeOnIce": "28327:44",
+   "wins": 242
   },
   "playoffs": {
    "assists": 1,
@@ -83,6 +83,21 @@
   }
  },
  "last5Games": [
+  {
+   "decision": "W",
+   "gameDate": "2026-12-12",
+   "gameId": 2026020526,
+   "gameTypeId": 2,
+   "gamesStarted": 1,
+   "goalsAgainst": 2,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "SEA",
+   "penaltyMins": 0,
+   "savePctg": 0.923077,
+   "shotsAgainst": 26,
+   "teamAbbrev": "NSH",
+   "toi": "61:10"
+  },
   {
    "decision": "W",
    "gameDate": "2026-12-10",
@@ -142,21 +157,6 @@
    "shotsAgainst": 11,
    "teamAbbrev": "NSH",
    "toi": "59:52"
-  },
-  {
-   "decision": "L",
-   "gameDate": "2026-11-30",
-   "gameId": 2026020430,
-   "gameTypeId": 2,
-   "gamesStarted": 1,
-   "goalsAgainst": 3,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "OTT",
-   "penaltyMins": 0,
-   "savePctg": 0.903226,
-   "shotsAgainst": 31,
-   "teamAbbrev": "NSH",
-   "toi": "58:30"
   }
  ],
  "isActive": true,
@@ -671,19 +671,19 @@
   {
    "assists": 0,
    "gameTypeId": 2,
-   "gamesPlayed": 24,
-   "gamesStarted": 23,
+   "gamesPlayed": 25,
+   "gamesStarted": 24,
    "goals": 0,
-   "goalsAgainst": 60,
-   "goalsAgainstAvg": 2.51672,
+   "goalsAgainst": 62,
+   "goalsAgainstAvg": 2.493966,
    "leagueAbbrev": "NHL",
    "losses": 7,
    "otLosses": 5,
    "pim": 0,
-   "savePctg": 0.912536,
+   "savePctg": 0.912921,
    "season": 20262027,
    "sequence": 1,
-   "shotsAgainst": 686,
+   "shotsAgainst": 712,
    "shutouts": 2,
    "teamCommonName": {
     "default": "Predators"
@@ -696,8 +696,8 @@
     "default": "Nashville",
     "fr": "de Nashville"
    },
-   "timeOnIce": "1430:26",
-   "wins": 11
+   "timeOnIce": "1491:36",
+   "wins": 12
   }
  ],
  "preNhl": [
@@ -812,7 +812,7 @@
    "sv": 0.906
   }
  ],
- "_fetched": "2026-12-13",
+ "_fetched": "2026-12-14",
  "gameLog": [
   [
    "2026-10-01",

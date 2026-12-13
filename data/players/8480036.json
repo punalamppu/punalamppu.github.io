@@ -32,7 +32,7 @@
    "subSeason": {
     "assists": 13,
     "gameWinningGoals": 2,
-    "gamesPlayed": 25,
+    "gamesPlayed": 26,
     "goals": 7,
     "otGoals": 1,
     "pim": 10,
@@ -40,15 +40,15 @@
     "points": 20,
     "powerPlayGoals": 0,
     "powerPlayPoints": 6,
-    "shootingPctg": 0.162791,
+    "shootingPctg": 0.148936,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 43
+    "shots": 47
    },
    "career": {
     "assists": 292,
     "gameWinningGoals": 15,
-    "gamesPlayed": 577,
+    "gamesPlayed": 578,
     "goals": 74,
     "otGoals": 4,
     "pim": 182,
@@ -56,19 +56,19 @@
     "points": 366,
     "powerPlayGoals": 14,
     "powerPlayPoints": 133,
-    "shootingPctg": 0.0574,
+    "shootingPctg": 0.0572,
     "shorthandedGoals": 1,
     "shorthandedPoints": 3,
-    "shots": 1289
+    "shots": 1293
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 292,
-   "avgToi": "24:40",
+   "avgToi": "24:41",
    "gameWinningGoals": 15,
-   "gamesPlayed": 577,
+   "gamesPlayed": 578,
    "goals": 74,
    "otGoals": 4,
    "pim": 182,
@@ -76,10 +76,10 @@
    "points": 366,
    "powerPlayGoals": 14,
    "powerPlayPoints": 133,
-   "shootingPctg": 0.0574,
+   "shootingPctg": 0.0572,
    "shorthandedGoals": 1,
    "shorthandedPoints": 3,
-   "shots": 1289
+   "shots": 1293
   },
   "playoffs": {
    "assists": 52,
@@ -100,6 +100,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-12",
+   "gameId": 2026020523,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "STL",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 28,
+   "shorthandedGoals": 0,
+   "shots": 4,
+   "teamAbbrev": "DAL",
+   "toi": "27:16"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-09",
@@ -171,24 +189,6 @@
    "shots": 3,
    "teamAbbrev": "DAL",
    "toi": "26:08"
-  },
-  {
-   "assists": 4,
-   "gameDate": "2026-11-28",
-   "gameId": 2026020424,
-   "gameTypeId": 2,
-   "goals": 1,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "UTA",
-   "pim": 0,
-   "plusMinus": 3,
-   "points": 5,
-   "powerPlayGoals": 0,
-   "shifts": 26,
-   "shorthandedGoals": 0,
-   "shots": 3,
-   "teamAbbrev": "DAL",
-   "toi": "24:03"
   }
  ],
  "isActive": true,
@@ -690,11 +690,11 @@
   },
   {
    "assists": 13,
-   "avgToi": "25:23",
+   "avgToi": "25:27",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 2,
-   "gamesPlayed": 25,
+   "gamesPlayed": 26,
    "goals": 7,
    "leagueAbbrev": "NHL",
    "otGoals": 1,
@@ -705,10 +705,10 @@
    "powerPlayPoints": 6,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.162791,
+   "shootingPctg": 0.148936,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 43,
+   "shots": 47,
    "teamCommonName": {
     "default": "Stars"
    },
@@ -824,7 +824,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-13",
+ "_fetched": "2026-12-14",
  "gameLog": [
   [
    "2026-10-02",

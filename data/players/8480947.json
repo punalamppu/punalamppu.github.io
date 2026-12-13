@@ -26,44 +26,59 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "gamesPlayed": 13,
-    "goalsAgainstAvg": 4.925538,
+    "gamesPlayed": 14,
+    "goalsAgainstAvg": 4.672403,
     "losses": 10,
     "otLosses": 0,
-    "savePctg": 0.830565,
+    "savePctg": 0.837423,
     "shutouts": 0,
-    "wins": 1
+    "wins": 2
    },
    "career": {
-    "gamesPlayed": 223,
-    "goalsAgainstAvg": 3.188077,
+    "gamesPlayed": 224,
+    "goalsAgainstAvg": 3.1824,
     "losses": 95,
     "otLosses": 27,
-    "savePctg": 0.894779,
+    "savePctg": 0.894878,
     "shutouts": 7,
-    "wins": 82
+    "wins": 83
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 7,
-   "gamesPlayed": 223,
-   "gamesStarted": 203,
+   "gamesPlayed": 224,
+   "gamesStarted": 204,
    "goals": 0,
-   "goalsAgainst": 664,
-   "goalsAgainstAvg": 3.188077,
+   "goalsAgainst": 666,
+   "goalsAgainstAvg": 3.1824,
    "losses": 95,
    "otLosses": 27,
    "pim": 8,
-   "savePctg": 0.894779,
-   "shotsAgainst": 6301,
+   "savePctg": 0.894878,
+   "shotsAgainst": 6326,
    "shutouts": 7,
-   "timeOnIce": "12496:33",
-   "wins": 82
+   "timeOnIce": "12556:33",
+   "wins": 83
   }
  },
  "last5Games": [
+  {
+   "decision": "W",
+   "gameDate": "2026-12-12",
+   "gameId": 2026020525,
+   "gameTypeId": 2,
+   "gamesStarted": 1,
+   "goalsAgainst": 2,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "LAK",
+   "penaltyMins": 0,
+   "savePctg": 0.92,
+   "shotsAgainst": 25,
+   "teamAbbrev": "VAN",
+   "toi": "60:00"
+  },
   {
    "gameDate": "2026-12-10",
    "gameId": 2026020508,
@@ -121,21 +136,6 @@
    "shotsAgainst": 19,
    "teamAbbrev": "VAN",
    "toi": "46:48"
-  },
-  {
-   "decision": "L",
-   "gameDate": "2026-11-03",
-   "gameId": 2026020246,
-   "gameTypeId": 2,
-   "gamesStarted": 1,
-   "goalsAgainst": 5,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "ANA",
-   "penaltyMins": 0,
-   "savePctg": 0.772727,
-   "shotsAgainst": 22,
-   "teamAbbrev": "VAN",
-   "toi": "58:17"
   }
  ],
  "isActive": true,
@@ -328,19 +328,19 @@
   {
    "assists": 0,
    "gameTypeId": 2,
-   "gamesPlayed": 13,
-   "gamesStarted": 10,
+   "gamesPlayed": 14,
+   "gamesStarted": 11,
    "goals": 0,
-   "goalsAgainst": 52,
-   "goalsAgainstAvg": 4.925538,
+   "goalsAgainst": 54,
+   "goalsAgainstAvg": 4.672403,
    "leagueAbbrev": "NHL",
    "losses": 10,
    "otLosses": 0,
    "pim": 0,
-   "savePctg": 0.830565,
+   "savePctg": 0.837423,
    "season": 20262027,
    "sequence": 1,
-   "shotsAgainst": 301,
+   "shotsAgainst": 326,
    "shutouts": 0,
    "teamCommonName": {
     "default": "Canucks"
@@ -353,8 +353,8 @@
     "default": "Vancouver",
     "fr": "de Vancouver"
    },
-   "timeOnIce": "633:26",
-   "wins": 1
+   "timeOnIce": "693:26",
+   "wins": 2
   }
  ],
  "preNhl": [
@@ -519,7 +519,7 @@
    "sv": 0.909
   }
  ],
- "_fetched": "2026-12-13",
+ "_fetched": "2026-12-14",
  "gameLog": [
   [
    "2026-09-29",
