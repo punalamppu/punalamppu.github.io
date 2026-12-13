@@ -35,11 +35,11 @@
    "subSeason": {
     "assists": 5,
     "gameWinningGoals": 0,
-    "gamesPlayed": 18,
+    "gamesPlayed": 19,
     "goals": 1,
     "otGoals": 0,
     "pim": 6,
-    "plusMinus": 11,
+    "plusMinus": 12,
     "points": 6,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
@@ -103,6 +103,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-12",
+   "gameId": 2026020517,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "WPG",
+   "pim": 0,
+   "plusMinus": 1,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 22,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "MIN",
+   "toi": "17:45"
+  },
   {
    "assists": 1,
    "gameDate": "2026-11-14",
@@ -174,24 +192,6 @@
    "shots": 0,
    "teamAbbrev": "MIN",
    "toi": "22:20"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-11-06",
-   "gameId": 2026020263,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "SJS",
-   "pim": 0,
-   "plusMinus": 1,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 22,
-   "shorthandedGoals": 0,
-   "shots": 0,
-   "teamAbbrev": "MIN",
-   "toi": "18:20"
   }
  ],
  "isActive": true,
@@ -925,16 +925,16 @@
   },
   {
    "assists": 5,
-   "avgToi": "19:16",
+   "avgToi": "19:11",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 18,
+   "gamesPlayed": 19,
    "goals": 1,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
    "pim": 6,
-   "plusMinus": 11,
+   "plusMinus": 12,
    "points": 6,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
@@ -1039,7 +1039,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-12",
+ "_fetched": "2026-12-13",
  "gameLog": [
   [
    "2026-10-01",

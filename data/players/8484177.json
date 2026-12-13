@@ -30,14 +30,14 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "assists": 5,
+    "assists": 6,
     "gameWinningGoals": 0,
-    "gamesPlayed": 8,
+    "gamesPlayed": 9,
     "goals": 2,
     "otGoals": 0,
     "pim": 2,
-    "plusMinus": 4,
-    "points": 7,
+    "plusMinus": 5,
+    "points": 8,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
     "shootingPctg": 0.2,
@@ -46,14 +46,14 @@
     "shots": 10
    },
    "career": {
-    "assists": 11,
+    "assists": 12,
     "gameWinningGoals": 0,
-    "gamesPlayed": 41,
+    "gamesPlayed": 42,
     "goals": 4,
     "otGoals": 0,
     "pim": 16,
-    "plusMinus": 1,
-    "points": 15,
+    "plusMinus": 2,
+    "points": 16,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
     "shootingPctg": 0.0701,
@@ -65,16 +65,16 @@
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 11,
-   "avgToi": "11:53",
+   "assists": 12,
+   "avgToi": "11:50",
    "faceoffWinningPctg": 0.0,
    "gameWinningGoals": 0,
-   "gamesPlayed": 41,
+   "gamesPlayed": 42,
    "goals": 4,
    "otGoals": 0,
    "pim": 16,
-   "plusMinus": 1,
-   "points": 15,
+   "plusMinus": 2,
+   "points": 16,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
    "shootingPctg": 0.0701,
@@ -84,6 +84,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 1,
+   "gameDate": "2026-12-12",
+   "gameId": 2026020514,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "BOS",
+   "pim": 0,
+   "plusMinus": 1,
+   "points": 1,
+   "powerPlayGoals": 0,
+   "shifts": 15,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "NJD",
+   "toi": "9:46"
+  },
   {
    "assists": 1,
    "gameDate": "2026-12-09",
@@ -155,24 +173,6 @@
    "shots": 2,
    "teamAbbrev": "NJD",
    "toi": "9:49"
-  },
-  {
-   "assists": 1,
-   "gameDate": "2026-11-21",
-   "gameId": 2026020368,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "STL",
-   "pim": 0,
-   "plusMinus": 1,
-   "points": 1,
-   "powerPlayGoals": 0,
-   "shifts": 15,
-   "shorthandedGoals": 0,
-   "shots": 0,
-   "teamAbbrev": "NJD",
-   "toi": "11:53"
   }
  ],
  "isActive": true,
@@ -211,18 +211,18 @@
    }
   },
   {
-   "assists": 5,
-   "avgToi": "10:39",
+   "assists": 6,
+   "avgToi": "10:33",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 8,
+   "gamesPlayed": 9,
    "goals": 2,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
    "pim": 2,
-   "plusMinus": 4,
-   "points": 7,
+   "plusMinus": 5,
+   "points": 8,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
    "season": 20262027,
@@ -376,7 +376,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-12",
+ "_fetched": "2026-12-13",
  "gameLog": [
   [
    "2026-11-12",

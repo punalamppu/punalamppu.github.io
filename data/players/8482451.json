@@ -34,60 +34,78 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "assists": 1,
+    "assists": 2,
     "gameWinningGoals": 0,
-    "gamesPlayed": 8,
+    "gamesPlayed": 9,
     "goals": 1,
     "otGoals": 0,
     "pim": 0,
-    "plusMinus": 1,
-    "points": 2,
+    "plusMinus": 2,
+    "points": 3,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.142857,
+    "shootingPctg": 0.111111,
     "shorthandedGoals": 1,
     "shorthandedPoints": 1,
-    "shots": 7
+    "shots": 9
    },
    "career": {
-    "assists": 7,
+    "assists": 8,
     "gameWinningGoals": 0,
-    "gamesPlayed": 79,
+    "gamesPlayed": 80,
     "goals": 6,
     "otGoals": 0,
     "pim": 8,
-    "plusMinus": -18,
-    "points": 13,
+    "plusMinus": -17,
+    "points": 14,
     "powerPlayGoals": 0,
     "powerPlayPoints": 1,
-    "shootingPctg": 0.08689999999999999,
+    "shootingPctg": 0.08449999999999999,
     "shorthandedGoals": 2,
     "shorthandedPoints": 2,
-    "shots": 69
+    "shots": 71
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 7,
-   "avgToi": "11:58",
+   "assists": 8,
+   "avgToi": "11:56",
    "faceoffWinningPctg": 0.4285,
    "gameWinningGoals": 0,
-   "gamesPlayed": 79,
+   "gamesPlayed": 80,
    "goals": 6,
    "otGoals": 0,
    "pim": 8,
-   "plusMinus": -18,
-   "points": 13,
+   "plusMinus": -17,
+   "points": 14,
    "powerPlayGoals": 0,
    "powerPlayPoints": 1,
-   "shootingPctg": 0.08689999999999999,
+   "shootingPctg": 0.08449999999999999,
    "shorthandedGoals": 2,
    "shorthandedPoints": 2,
-   "shots": 69
+   "shots": 71
   }
  },
  "last5Games": [
+  {
+   "assists": 1,
+   "gameDate": "2026-12-12",
+   "gameId": 2026020515,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "MTL",
+   "pim": 0,
+   "plusMinus": 1,
+   "points": 1,
+   "powerPlayGoals": 0,
+   "shifts": 13,
+   "shorthandedGoals": 0,
+   "shots": 2,
+   "teamAbbrev": "CBJ",
+   "toi": "10:00"
+  },
   {
    "assists": 1,
    "gameDate": "2026-12-10",
@@ -159,24 +177,6 @@
    "shots": 1,
    "teamAbbrev": "CBJ",
    "toi": "12:33"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-11-30",
-   "gameId": 2026020432,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "PIT",
-   "pim": 0,
-   "plusMinus": 1,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 14,
-   "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "CBJ",
-   "toi": "10:10"
   }
  ],
  "isActive": true,
@@ -314,26 +314,26 @@
    }
   },
   {
-   "assists": 1,
-   "avgToi": "9:18",
+   "assists": 2,
+   "avgToi": "9:23",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 8,
+   "gamesPlayed": 9,
    "goals": 1,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
    "pim": 0,
-   "plusMinus": 1,
-   "points": 2,
+   "plusMinus": 2,
+   "points": 3,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.142857,
+   "shootingPctg": 0.111111,
    "shorthandedGoals": 1,
    "shorthandedPoints": 1,
-   "shots": 7,
+   "shots": 9,
    "teamCommonName": {
     "default": "Blue Jackets"
    },
@@ -529,5 +529,5 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-12"
+ "_fetched": "2026-12-13"
 }

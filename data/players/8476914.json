@@ -30,41 +30,41 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "gamesPlayed": 8,
-    "goalsAgainstAvg": 3.372365,
+    "gamesPlayed": 9,
+    "goalsAgainstAvg": 3.435115,
     "losses": 3,
     "otLosses": 1,
-    "savePctg": 0.894309,
+    "savePctg": 0.891697,
     "shutouts": 1,
-    "wins": 4
+    "wins": 5
    },
    "career": {
-    "gamesPlayed": 342,
-    "goalsAgainstAvg": 3.066041,
+    "gamesPlayed": 343,
+    "goalsAgainstAvg": 3.068759,
     "losses": 129,
     "otLosses": 39,
-    "savePctg": 0.899907,
+    "savePctg": 0.899814,
     "shutouts": 9,
-    "wins": 144
+    "wins": 145
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 3,
-   "gamesPlayed": 342,
-   "gamesStarted": 310,
+   "gamesPlayed": 343,
+   "gamesStarted": 311,
    "goals": 0,
-   "goalsAgainst": 969,
-   "goalsAgainstAvg": 3.066041,
+   "goalsAgainst": 973,
+   "goalsAgainstAvg": 3.068759,
    "losses": 129,
    "otLosses": 39,
    "pim": 8,
-   "savePctg": 0.899907,
-   "shotsAgainst": 9671,
+   "savePctg": 0.899814,
+   "shotsAgainst": 9702,
    "shutouts": 9,
-   "timeOnIce": "18962:33",
-   "wins": 144
+   "timeOnIce": "19023:58",
+   "wins": 145
   },
   "playoffs": {
    "assists": 0,
@@ -84,6 +84,21 @@
   }
  },
  "last5Games": [
+  {
+   "decision": "W",
+   "gameDate": "2026-12-11",
+   "gameId": 2026020510,
+   "gameTypeId": 2,
+   "gamesStarted": 1,
+   "goalsAgainst": 4,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "DET",
+   "penaltyMins": 0,
+   "savePctg": 0.870968,
+   "shotsAgainst": 31,
+   "teamAbbrev": "NYR",
+   "toi": "61:25"
+  },
   {
    "decision": "L",
    "gameDate": "2026-12-07",
@@ -143,21 +158,6 @@
    "shotsAgainst": 30,
    "teamAbbrev": "NYR",
    "toi": "59:43"
-  },
-  {
-   "decision": "L",
-   "gameDate": "2026-11-25",
-   "gameId": 2026020387,
-   "gameTypeId": 2,
-   "gamesStarted": 1,
-   "goalsAgainst": 5,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "BUF",
-   "penaltyMins": 0,
-   "savePctg": 0.833333,
-   "shotsAgainst": 30,
-   "teamAbbrev": "NYR",
-   "toi": "59:55"
   }
  ],
  "isActive": true,
@@ -623,19 +623,19 @@
   {
    "assists": 0,
    "gameTypeId": 2,
-   "gamesPlayed": 8,
-   "gamesStarted": 8,
+   "gamesPlayed": 9,
+   "gamesStarted": 9,
    "goals": 0,
-   "goalsAgainst": 26,
-   "goalsAgainstAvg": 3.372365,
+   "goalsAgainst": 30,
+   "goalsAgainstAvg": 3.435115,
    "leagueAbbrev": "NHL",
    "losses": 3,
    "otLosses": 1,
    "pim": 0,
-   "savePctg": 0.894309,
+   "savePctg": 0.891697,
    "season": 20262027,
    "sequence": 1,
-   "shotsAgainst": 246,
+   "shotsAgainst": 277,
    "shutouts": 1,
    "teamCommonName": {
     "default": "Rangers"
@@ -648,8 +648,8 @@
     "default": "New York",
     "fr": "de New York"
    },
-   "timeOnIce": "462:35",
-   "wins": 4
+   "timeOnIce": "524:00",
+   "wins": 5
   }
  ],
  "preNhl": [
@@ -874,7 +874,7 @@
    "sv": 0.919
   }
  ],
- "_fetched": "2026-12-12",
+ "_fetched": "2026-12-13",
  "gameLog": [
   [
    "2026-11-07",

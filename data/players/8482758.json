@@ -32,7 +32,7 @@
    "subSeason": {
     "assists": 8,
     "gameWinningGoals": 1,
-    "gamesPlayed": 28,
+    "gamesPlayed": 29,
     "goals": 3,
     "otGoals": 1,
     "pim": 8,
@@ -84,6 +84,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-12",
+   "gameId": 2026020516,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "TBL",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 14,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "PIT",
+   "toi": "12:15"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-10",
@@ -155,24 +173,6 @@
    "shots": 0,
    "teamAbbrev": "PIT",
    "toi": "13:14"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-12-02",
-   "gameId": 2026020446,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "STL",
-   "pim": 0,
-   "plusMinus": -1,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 15,
-   "shorthandedGoals": 0,
-   "shots": 2,
-   "teamAbbrev": "PIT",
-   "toi": "14:57"
   }
  ],
  "isActive": true,
@@ -245,11 +245,11 @@
   },
   {
    "assists": 8,
-   "avgToi": "13:45",
+   "avgToi": "13:42",
    "faceoffWinningPctg": 0.545455,
    "gameTypeId": 2,
    "gameWinningGoals": 1,
-   "gamesPlayed": 28,
+   "gamesPlayed": 29,
    "goals": 3,
    "leagueAbbrev": "NHL",
    "otGoals": 1,
@@ -369,7 +369,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-12",
+ "_fetched": "2026-12-13",
  "gameLog": [
   [
    "2026-09-30",
