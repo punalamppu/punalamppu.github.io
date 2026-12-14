@@ -176,6 +176,619 @@
      }
     ]
    }
+  },
+  "2026020528": {
+   "id": 2026020528,
+   "away": "CBJ",
+   "home": "NYR",
+   "awayScore": 1,
+   "homeScore": 2,
+   "start": "2026-12-13T23:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "04:36",
+     "team": "CBJ",
+     "who": "Luca Del Bel Belluz",
+     "tag": "YV",
+     "ast": [
+      "M. Knies",
+      "C. Coyle"
+     ],
+     "fin": false,
+     "clip": "6409664485112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "17:13",
+     "team": "NYR",
+     "who": "Will Cuylle",
+     "tag": "",
+     "ast": [
+      "J. Miller",
+      "V. Gavrikov"
+     ],
+     "fin": false,
+     "clip": "6409665410112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "13:18",
+     "team": "NYR",
+     "who": "Vladimir Tarasenko",
+     "tag": "",
+     "ast": [
+      "M. Zibanejad",
+      "A. Lafrenière"
+     ],
+     "fin": false,
+     "clip": "6409667909112",
+     "gtd": 1
+    }
+   ],
+   "goalies": "Jet Greaves (CBJ) 30 torjuntaa · Dylan Garand (NYR) 21 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "V. Tarasenko",
+     "team": "NYR",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "W. Cuylle",
+     "team": "NYR",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "M. Zibanejad",
+     "team": "NYR",
+     "pos": "C",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Madison Square Garden",
+   "finStats": [
+    {
+     "name": "M. Pyyhtiä",
+     "team": "CBJ",
+     "opp": "NYR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "07:27"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/cbj-at-nyr-recap-6409668028112",
+   "videoId": "",
+   "details": {
+    "goalies": "Jet Greaves (CBJ) 30 torjuntaa · Dylan Garand (NYR) 21 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "V. Tarasenko",
+      "team": "NYR",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "W. Cuylle",
+      "team": "NYR",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "M. Zibanejad",
+      "team": "NYR",
+      "pos": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Madison Square Garden",
+    "finStats": [
+     {
+      "name": "M. Pyyhtiä",
+      "team": "CBJ",
+      "opp": "NYR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "07:27"
+     }
+    ]
+   }
+  },
+  "2026020529": {
+   "id": 2026020529,
+   "away": "ANA",
+   "home": "TOR",
+   "awayScore": 4,
+   "homeScore": 3,
+   "start": "2026-12-14T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "19:11",
+     "team": "TOR",
+     "who": "Auston Matthews",
+     "tag": "",
+     "ast": [
+      "E. Cowan",
+      "Morgan Rielly"
+     ],
+     "fin": false,
+     "clip": "6409666694112",
+     "gtd": 16
+    },
+    {
+     "p": "1",
+     "t": "19:34",
+     "team": "ANA",
+     "who": "Leo Carlsson",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409666813112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "00:35",
+     "team": "ANA",
+     "who": "Judd Caulfield",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409667783112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "18:26",
+     "team": "ANA",
+     "who": "Cutter Gauthier",
+     "tag": "YV",
+     "ast": [
+      "L. Carlsson",
+      "J. LaCombe"
+     ],
+     "fin": false,
+     "clip": "6409667529112",
+     "gtd": 28
+    },
+    {
+     "p": "3",
+     "t": "07:43",
+     "team": "TOR",
+     "who": "Gavin McKenna",
+     "tag": "",
+     "ast": [
+      "J. Tavares",
+      "Ben Danford"
+     ],
+     "fin": false,
+     "clip": "6409669130112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "09:35",
+     "team": "TOR",
+     "who": "Jack Roslovic",
+     "tag": "",
+     "ast": [
+      "T. Stecher",
+      "J. Tavares"
+     ],
+     "fin": false,
+     "clip": "6409669521112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "13:51",
+     "team": "ANA",
+     "who": "Leo Carlsson",
+     "tag": "",
+     "ast": [
+      "J. LaCombe",
+      "C. Gauthier"
+     ],
+     "fin": false,
+     "clip": "6409669153112",
+     "gtd": 9
+    }
+   ],
+   "goalies": "Ville Husso (ANA) 20 torjuntaa · Sergei Bobrovski (TOR) 30 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "L. Carlsson",
+     "team": "ANA",
+     "pos": "C",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "C. Gauthier",
+     "team": "ANA",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Tavares",
+     "team": "TOR",
+     "pos": "C",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Scotiabank Arena",
+   "finStats": [
+    {
+     "name": "M. Granlund",
+     "team": "ANA",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 1,
+     "toi": "20:38"
+    },
+    {
+     "name": "Ville Husso",
+     "team": "ANA",
+     "opp": "TOR",
+     "pos": "MV",
+     "saves": 20,
+     "shots": 23,
+     "dec": "W",
+     "toi": "60:00"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/ana-at-tor-recap-6409669631112",
+   "videoId": "",
+   "details": {
+    "goalies": "Ville Husso (ANA) 20 torjuntaa · Sergei Bobrovski (TOR) 30 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "L. Carlsson",
+      "team": "ANA",
+      "pos": "C",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "C. Gauthier",
+      "team": "ANA",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Tavares",
+      "team": "TOR",
+      "pos": "C",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Scotiabank Arena",
+    "finStats": [
+     {
+      "name": "M. Granlund",
+      "team": "ANA",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 1,
+      "toi": "20:38"
+     },
+     {
+      "name": "Ville Husso",
+      "team": "ANA",
+      "opp": "TOR",
+      "pos": "MV",
+      "saves": 20,
+      "shots": 23,
+      "dec": "W",
+      "toi": "60:00"
+     }
+    ]
+   }
+  },
+  "2026020530": {
+   "id": 2026020530,
+   "away": "TBL",
+   "home": "STL",
+   "awayScore": 7,
+   "homeScore": 2,
+   "start": "2026-12-14T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "00:58",
+     "team": "TBL",
+     "who": "Jake Guentzel",
+     "tag": "",
+     "ast": [
+      "Erik Cernak",
+      "G. Goncalves"
+     ],
+     "fin": false,
+     "clip": "6409667586112",
+     "gtd": 16
+    },
+    {
+     "p": "1",
+     "t": "02:25",
+     "team": "STL",
+     "who": "Jimmy Snuggerud",
+     "tag": "",
+     "ast": [
+      "J. Barron",
+      "R. Thomas"
+     ],
+     "fin": false,
+     "clip": "6409668168112",
+     "gtd": 20
+    },
+    {
+     "p": "1",
+     "t": "08:17",
+     "team": "STL",
+     "who": "Dylan Holloway",
+     "tag": "",
+     "ast": [
+      "P. Broberg",
+      "C. McMichael"
+     ],
+     "fin": false,
+     "clip": "6409668689112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "01:03",
+     "team": "TBL",
+     "who": "Brayden Point",
+     "tag": "",
+     "ast": [
+      "I. Mikheyev",
+      "J. Carlson"
+     ],
+     "fin": false,
+     "clip": "6409669504112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "01:53",
+     "team": "TBL",
+     "who": "John Carlson",
+     "tag": "",
+     "ast": [
+      "J. Guentzel",
+      "Brayden Point"
+     ],
+     "fin": false,
+     "clip": "6409668222112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "07:24",
+     "team": "TBL",
+     "who": "Jakob Pelletier",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409669913112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "19:59",
+     "team": "TBL",
+     "who": "Gage Goncalves",
+     "tag": "YV",
+     "ast": [
+      "Brayden Point",
+      "J. Carlson"
+     ],
+     "fin": false,
+     "clip": "6409670903112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "04:07",
+     "team": "TBL",
+     "who": "Brayden Point",
+     "tag": "YV",
+     "ast": [
+      "C. D'Astous",
+      "G. Goncalves"
+     ],
+     "fin": false,
+     "clip": "6409669363112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "09:57",
+     "team": "TBL",
+     "who": "Ryan McDonagh",
+     "tag": "AV",
+     "ast": [
+      "I. Mikheyev",
+      "Erik Cernak"
+     ],
+     "fin": false,
+     "clip": "6409669671112",
+     "gtd": 3
+    }
+   ],
+   "goalies": "Dennis Hildeby (TBL) 16 torjuntaa · Jordan Binnington (STL) 25 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Brayden Point",
+     "team": "TBL",
+     "pos": "C",
+     "goals": 2,
+     "assists": 2,
+     "points": 4,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Carlson",
+     "team": "TBL",
+     "pos": "D",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "G. Goncalves",
+     "team": "TBL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    }
+   ],
+   "venue": "Enterprise Center",
+   "finStats": [
+    {
+     "name": "A. Kaskimäki",
+     "team": "STL",
+     "opp": "TBL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 4,
+     "toi": "12:36"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/tbl-at-stl-recap-6409671543112",
+   "videoId": "",
+   "details": {
+    "goalies": "Dennis Hildeby (TBL) 16 torjuntaa · Jordan Binnington (STL) 25 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Brayden Point",
+      "team": "TBL",
+      "pos": "C",
+      "goals": 2,
+      "assists": 2,
+      "points": 4,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Carlson",
+      "team": "TBL",
+      "pos": "D",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "G. Goncalves",
+      "team": "TBL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     }
+    ],
+    "venue": "Enterprise Center",
+    "finStats": [
+     {
+      "name": "A. Kaskimäki",
+      "team": "STL",
+      "opp": "TBL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 4,
+      "toi": "12:36"
+     }
+    ]
+   }
   }
  }
 }
