@@ -134,7 +134,7 @@
    "shorthandedGoals": 0,
    "shots": 0,
    "teamAbbrev": "FLA",
-   "toi": "21:29"
+   "toi": "22:03"
   },
   {
    "assists": 0,
@@ -624,7 +624,7 @@
   },
   {
    "assists": 6,
-   "avgToi": "19:58",
+   "avgToi": "19:59",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 1,
@@ -808,7 +808,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-15",
+ "_fetched": "2026-12-16",
  "gameLog": [
   [
    "2026-09-29",

@@ -39,10 +39,10 @@
     "points": 8,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.2,
+    "shootingPctg": 0.190476,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 20
+    "shots": 21
    },
    "career": {
     "assists": 7,
@@ -55,10 +55,10 @@
     "points": 12,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.14279999999999998,
+    "shootingPctg": 0.1388,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 35
+    "shots": 36
    }
   }
  },
@@ -76,10 +76,10 @@
    "points": 12,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
-   "shootingPctg": 0.14279999999999998,
+   "shootingPctg": 0.1388,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 35
+   "shots": 36
   },
   "playoffs": {
    "assists": 0,
@@ -115,7 +115,7 @@
    "powerPlayGoals": 0,
    "shifts": 19,
    "shorthandedGoals": 0,
-   "shots": 3,
+   "shots": 4,
    "teamAbbrev": "BUF",
    "toi": "14:43"
   },
@@ -277,10 +277,10 @@
    "powerPlayPoints": 0,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.2,
+   "shootingPctg": 0.190476,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 20,
+   "shots": 21,
    "teamCommonName": {
     "default": "Sabres"
    },
@@ -376,7 +376,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-15",
+ "_fetched": "2026-12-16",
  "gameLog": [
   [
    "2026-10-01",
