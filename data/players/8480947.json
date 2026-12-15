@@ -30,7 +30,7 @@
     "goalsAgainstAvg": 4.672403,
     "losses": 10,
     "otLosses": 0,
-    "savePctg": 0.837423,
+    "savePctg": 0.83792,
     "shutouts": 0,
     "wins": 2
    },
@@ -39,7 +39,7 @@
     "goalsAgainstAvg": 3.1824,
     "losses": 95,
     "otLosses": 27,
-    "savePctg": 0.894878,
+    "savePctg": 0.894895,
     "shutouts": 7,
     "wins": 83
    }
@@ -56,8 +56,8 @@
    "losses": 95,
    "otLosses": 27,
    "pim": 8,
-   "savePctg": 0.894878,
-   "shotsAgainst": 6326,
+   "savePctg": 0.894895,
+   "shotsAgainst": 6327,
    "shutouts": 7,
    "timeOnIce": "12556:33",
    "wins": 83
@@ -74,8 +74,8 @@
    "homeRoadFlag": "R",
    "opponentAbbrev": "LAK",
    "penaltyMins": 0,
-   "savePctg": 0.92,
-   "shotsAgainst": 25,
+   "savePctg": 0.923077,
+   "shotsAgainst": 26,
    "teamAbbrev": "VAN",
    "toi": "60:00"
   },
@@ -337,10 +337,10 @@
    "losses": 10,
    "otLosses": 0,
    "pim": 0,
-   "savePctg": 0.837423,
+   "savePctg": 0.83792,
    "season": 20262027,
    "sequence": 1,
-   "shotsAgainst": 326,
+   "shotsAgainst": 327,
    "shutouts": 0,
    "teamCommonName": {
     "default": "Canucks"
@@ -519,7 +519,7 @@
    "sv": 0.909
   }
  ],
- "_fetched": "2026-12-14",
+ "_fetched": "2026-12-15",
  "gameLog": [
   [
    "2026-09-29",

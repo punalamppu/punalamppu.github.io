@@ -1,0 +1,880 @@
+{
+ "gameDate": "2026-12-14",
+ "games": {
+  "2026020531": {
+   "id": 2026020531,
+   "away": "BUF",
+   "home": "OTT",
+   "awayScore": 4,
+   "homeScore": 3,
+   "start": "2026-12-14T19:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "06:31",
+     "team": "OTT",
+     "who": "Claude Giroux",
+     "tag": "",
+     "ast": [
+      "T. Chabot",
+      "Ridly Greig"
+     ],
+     "fin": false,
+     "clip": "6409699100112",
+     "gtd": 7
+    },
+    {
+     "p": "1",
+     "t": "06:46",
+     "team": "OTT",
+     "who": "Tim Stützle",
+     "tag": "",
+     "ast": [
+      "T. Kleven"
+     ],
+     "fin": false,
+     "clip": "6409698223112",
+     "gtd": 18
+    },
+    {
+     "p": "2",
+     "t": "03:22",
+     "team": "BUF",
+     "who": "Rasmus Dahlin",
+     "tag": "",
+     "ast": [
+      "J.Kulich",
+      "Jason Zucker"
+     ],
+     "fin": false,
+     "clip": "6409700943112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "15:46",
+     "team": "OTT",
+     "who": "Tim Stützle",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409699563112",
+     "gtd": 19
+    },
+    {
+     "p": "2",
+     "t": "18:34",
+     "team": "BUF",
+     "who": "Zach Benson",
+     "tag": "AV",
+     "ast": [],
+     "fin": false,
+     "clip": "6409703009112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "13:02",
+     "team": "BUF",
+     "who": "Jack Quinn",
+     "tag": "",
+     "ast": [
+      "Zach Benson",
+      "J. Norris"
+     ],
+     "fin": false,
+     "clip": "6409703752112",
+     "gtd": 17
+    },
+    {
+     "p": "JA",
+     "t": "02:02",
+     "team": "BUF",
+     "who": "Konsta Helenius",
+     "tag": "",
+     "ast": [
+      "Zach Benson",
+      "R. Dahlin"
+     ],
+     "fin": true,
+     "clip": "6409703064112",
+     "gtd": 4
+    }
+   ],
+   "goalies": "Colten Ellis (BUF) 18 torjuntaa · Samuel Ersson (OTT) 15 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "R. Dahlin",
+     "team": "BUF",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "T. Stützle",
+     "team": "OTT",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Zach Benson",
+     "team": "BUF",
+     "pos": "L",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    }
+   ],
+   "venue": "Canadian Tire Centre",
+   "finStats": [
+    {
+     "name": "K. Helenius",
+     "team": "BUF",
+     "opp": "OTT",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 1,
+     "sog": 3,
+     "toi": "14:43"
+    },
+    {
+     "name": "N. Matinpalo",
+     "team": "OTT",
+     "opp": "BUF",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "12:46"
+    }
+   ],
+   "note": "Suomalaiset: Helenius 1+0",
+   "recapUrl": "https://www.nhl.com/video/buf-at-ott-recap-6409703475112",
+   "videoId": "",
+   "details": {
+    "goalies": "Colten Ellis (BUF) 18 torjuntaa · Samuel Ersson (OTT) 15 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "R. Dahlin",
+      "team": "BUF",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "T. Stützle",
+      "team": "OTT",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "pos": "L",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     }
+    ],
+    "venue": "Canadian Tire Centre",
+    "finStats": [
+     {
+      "name": "K. Helenius",
+      "team": "BUF",
+      "opp": "OTT",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 1,
+      "sog": 3,
+      "toi": "14:43"
+     },
+     {
+      "name": "N. Matinpalo",
+      "team": "OTT",
+      "opp": "BUF",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "12:46"
+     }
+    ]
+   }
+  },
+  "2026020532": {
+   "id": 2026020532,
+   "away": "FLA",
+   "home": "PHI",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-15T00:00:00Z",
+   "final": "VL",
+   "goals": [
+    {
+     "p": "1",
+     "t": "15:24",
+     "team": "PHI",
+     "who": "Matvei Mitškov",
+     "tag": "",
+     "ast": [
+      "S. Benoit",
+      "N. Cates"
+     ],
+     "fin": false,
+     "clip": "6409710536112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "03:19",
+     "team": "PHI",
+     "who": "Trevor Zegras",
+     "tag": "YV",
+     "ast": [
+      "M. Michkov",
+      "J. Drysdale"
+     ],
+     "fin": false,
+     "clip": "6409713819112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "09:28",
+     "team": "PHI",
+     "who": "Owen Tippett",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409712450112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "10:21",
+     "team": "FLA",
+     "who": "Lars Eller",
+     "tag": "",
+     "ast": [
+      "U. Balinskis"
+     ],
+     "fin": false,
+     "clip": "6409712469112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "07:51",
+     "team": "FLA",
+     "who": "Sam Bennett",
+     "tag": "",
+     "ast": [
+      "U. Balinskis",
+      "B. Tkachuk"
+     ],
+     "fin": false,
+     "clip": "6409713191112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "10:04",
+     "team": "FLA",
+     "who": "Seth Jones",
+     "tag": "YV",
+     "ast": [
+      "A. Barkov",
+      "C. Verhaeghe"
+     ],
+     "fin": false,
+     "clip": "6409713994112",
+     "gtd": 6
+    }
+   ],
+   "goalies": "Akira Schmid (FLA) 16 torjuntaa · Joseph Woll (PHI) 29 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "S. Couturier",
+     "team": "PHI",
+     "pos": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "M. Michkov",
+     "team": "PHI",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Seth Jones",
+     "team": "FLA",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Xfinity Mobile Arena",
+   "finStats": [
+    {
+     "name": "A. Lundell",
+     "team": "FLA",
+     "opp": "PHI",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 5,
+     "toi": "18:05"
+    },
+    {
+     "name": "A. Barkov",
+     "team": "FLA",
+     "opp": "PHI",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": -1,
+     "sog": 0,
+     "toi": "18:12"
+    },
+    {
+     "name": "E. Luostarinen",
+     "team": "FLA",
+     "opp": "PHI",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "16:18"
+    },
+    {
+     "name": "Niko Mikkola",
+     "team": "FLA",
+     "opp": "PHI",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "21:30"
+    },
+    {
+     "name": "R. Ristolainen",
+     "team": "PHI",
+     "opp": "FLA",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "21:36"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/fla-at-phi-recap-6409717651112",
+   "videoId": "",
+   "details": {
+    "goalies": "Akira Schmid (FLA) 16 torjuntaa · Joseph Woll (PHI) 29 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "S. Couturier",
+      "team": "PHI",
+      "pos": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "M. Michkov",
+      "team": "PHI",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Seth Jones",
+      "team": "FLA",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Xfinity Mobile Arena",
+    "finStats": [
+     {
+      "name": "A. Lundell",
+      "team": "FLA",
+      "opp": "PHI",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 5,
+      "toi": "18:05"
+     },
+     {
+      "name": "A. Barkov",
+      "team": "FLA",
+      "opp": "PHI",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": -1,
+      "sog": 0,
+      "toi": "18:12"
+     },
+     {
+      "name": "E. Luostarinen",
+      "team": "FLA",
+      "opp": "PHI",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "16:18"
+     },
+     {
+      "name": "Niko Mikkola",
+      "team": "FLA",
+      "opp": "PHI",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "21:30"
+     },
+     {
+      "name": "R. Ristolainen",
+      "team": "PHI",
+      "opp": "FLA",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "21:36"
+     }
+    ]
+   }
+  },
+  "2026020533": {
+   "id": 2026020533,
+   "away": "EDM",
+   "home": "MTL",
+   "awayScore": 1,
+   "homeScore": 4,
+   "start": "2026-12-15T00:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "10:42",
+     "team": "MTL",
+     "who": "Noah Dobson",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409711966112",
+     "gtd": 2
+    },
+    {
+     "p": "1",
+     "t": "12:43",
+     "team": "EDM",
+     "who": "Connor McDavid",
+     "tag": "",
+     "ast": [
+      "L. Draisaitl",
+      "E. Bouchard"
+     ],
+     "fin": false,
+     "clip": "6409713107112",
+     "gtd": 22
+    },
+    {
+     "p": "1",
+     "t": "14:26",
+     "team": "MTL",
+     "who": "Dylan Larkin",
+     "tag": "YV",
+     "ast": [
+      "J. Slafkovský",
+      "N. Suzuki"
+     ],
+     "fin": false,
+     "clip": "6409712327112",
+     "gtd": 6
+    },
+    {
+     "p": "1",
+     "t": "16:43",
+     "team": "MTL",
+     "who": "Juraj Slafkovský",
+     "tag": "YV",
+     "ast": [
+      "D. Larkin",
+      "C. Caufield"
+     ],
+     "fin": false,
+     "clip": "6409712353112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "08:18",
+     "team": "MTL",
+     "who": "Oliver Kapanen",
+     "tag": "",
+     "ast": [
+      "A. Newhook",
+      "D. Larkin"
+     ],
+     "fin": false,
+     "clip": "6409713967112",
+     "gtd": 6
+    }
+   ],
+   "goalies": "Devon Levi (EDM) 16 torjuntaa · Jakub Dobes (MTL) 19 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "D. Larkin",
+     "team": "MTL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Jakub Dobes",
+     "team": "MTL",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.95
+    },
+    {
+     "star": 3,
+     "name": "A. Carrier",
+     "team": "MTL",
+     "pos": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "svp": null
+    }
+   ],
+   "venue": "Centre Bell",
+   "finStats": [
+    {
+     "name": "K. Kapanen",
+     "team": "EDM",
+     "opp": "MTL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 2,
+     "toi": "17:55"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/edm-at-mtl-recap-6409715394112",
+   "videoId": "",
+   "details": {
+    "goalies": "Devon Levi (EDM) 16 torjuntaa · Jakub Dobes (MTL) 19 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "D. Larkin",
+      "team": "MTL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Jakub Dobes",
+      "team": "MTL",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.95
+     },
+     {
+      "star": 3,
+      "name": "A. Carrier",
+      "team": "MTL",
+      "pos": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "svp": null
+     }
+    ],
+    "venue": "Centre Bell",
+    "finStats": [
+     {
+      "name": "K. Kapanen",
+      "team": "EDM",
+      "opp": "MTL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 2,
+      "toi": "17:55"
+     }
+    ]
+   }
+  },
+  "2026020534": {
+   "id": 2026020534,
+   "away": "UTA",
+   "home": "COL",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-12-15T02:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "06:27",
+     "team": "UTA",
+     "who": "Dmitri Simashev",
+     "tag": "",
+     "ast": [
+      "J. McBain",
+      "M. Weegar"
+     ],
+     "fin": false,
+     "clip": "6409712984112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "13:21",
+     "team": "UTA",
+     "who": "Dmitri Simashev",
+     "tag": "YV",
+     "ast": [
+      "D. Guenther",
+      "C. Keller"
+     ],
+     "fin": false,
+     "clip": "6409717582112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "15:54",
+     "team": "COL",
+     "who": "Devon Toews",
+     "tag": "",
+     "ast": [
+      "C. Makar",
+      "N. Kadri"
+     ],
+     "fin": false,
+     "clip": "6409718577112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "14:10",
+     "team": "COL",
+     "who": "Brock Nelson",
+     "tag": "",
+     "ast": [
+      "A. Lehkonen",
+      "S. Malinski"
+     ],
+     "fin": false,
+     "clip": "6409718155112",
+     "gtd": 13
+    },
+    {
+     "p": "JA",
+     "t": "01:39",
+     "team": "UTA",
+     "who": "Dylan Guenther",
+     "tag": "",
+     "ast": [
+      "L. Cooley"
+     ],
+     "fin": false,
+     "clip": "6409720326112",
+     "gtd": 10
+    }
+   ],
+   "goalies": "Karel Vejmelka (UTA) 20 torjuntaa · Scott Wedgewood (COL) 14 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Dmitri Simashev",
+     "team": "UTA",
+     "pos": "D",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "D. Guenther",
+     "team": "UTA",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "B. Nelson",
+     "team": "COL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Ball Arena",
+   "finStats": [
+    {
+     "name": "A. Lehkonen",
+     "team": "COL",
+     "opp": "UTA",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 0,
+     "sog": 1,
+     "toi": "20:49"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Karel Vejmelka (UTA) 20 torjuntaa · Scott Wedgewood (COL) 14 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Dmitri Simashev",
+      "team": "UTA",
+      "pos": "D",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "D. Guenther",
+      "team": "UTA",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "B. Nelson",
+      "team": "COL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Ball Arena",
+    "finStats": [
+     {
+      "name": "A. Lehkonen",
+      "team": "COL",
+      "opp": "UTA",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 0,
+      "sog": 1,
+      "toi": "20:49"
+     }
+    ]
+   }
+  }
+ }
+}

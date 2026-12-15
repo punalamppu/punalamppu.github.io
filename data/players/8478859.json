@@ -32,7 +32,7 @@
    "subSeason": {
     "assists": 6,
     "gameWinningGoals": 1,
-    "gamesPlayed": 33,
+    "gamesPlayed": 34,
     "goals": 3,
     "otGoals": 0,
     "pim": 18,
@@ -40,15 +40,15 @@
     "points": 9,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.083333,
+    "shootingPctg": 0.078947,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 36
+    "shots": 38
    },
    "career": {
     "assists": 62,
     "gameWinningGoals": 1,
-    "gamesPlayed": 429,
+    "gamesPlayed": 430,
     "goals": 20,
     "otGoals": 0,
     "pim": 328,
@@ -56,10 +56,10 @@
     "points": 82,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.043,
+    "shootingPctg": 0.042800000000000005,
     "shorthandedGoals": 1,
     "shorthandedPoints": 2,
-    "shots": 465
+    "shots": 467
    }
   }
  },
@@ -68,7 +68,7 @@
    "assists": 62,
    "avgToi": "18:47",
    "gameWinningGoals": 1,
-   "gamesPlayed": 429,
+   "gamesPlayed": 430,
    "goals": 20,
    "otGoals": 0,
    "pim": 328,
@@ -76,10 +76,10 @@
    "points": 82,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
-   "shootingPctg": 0.043,
+   "shootingPctg": 0.042800000000000005,
    "shorthandedGoals": 1,
    "shorthandedPoints": 2,
-   "shots": 465
+   "shots": 467
   },
   "playoffs": {
    "assists": 9,
@@ -100,6 +100,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-14",
+   "gameId": 2026020532,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "PHI",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 29,
+   "shorthandedGoals": 0,
+   "shots": 2,
+   "teamAbbrev": "FLA",
+   "toi": "21:30"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-12",
@@ -171,24 +189,6 @@
    "shots": 0,
    "teamAbbrev": "FLA",
    "toi": "22:53"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-12-03",
-   "gameId": 2026020448,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "TOR",
-   "pim": 0,
-   "plusMinus": 0,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 28,
-   "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "FLA",
-   "toi": "20:56"
   }
  ],
  "isActive": true,
@@ -624,11 +624,11 @@
   },
   {
    "assists": 6,
-   "avgToi": "19:55",
+   "avgToi": "19:58",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 1,
-   "gamesPlayed": 33,
+   "gamesPlayed": 34,
    "goals": 3,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
@@ -639,10 +639,10 @@
    "powerPlayPoints": 0,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.083333,
+   "shootingPctg": 0.078947,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 36,
+   "shots": 38,
    "teamCommonName": {
     "default": "Panthers"
    },
@@ -808,7 +808,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-14",
+ "_fetched": "2026-12-15",
  "gameLog": [
   [
    "2026-09-29",

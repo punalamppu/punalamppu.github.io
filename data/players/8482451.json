@@ -36,7 +36,7 @@
    "subSeason": {
     "assists": 2,
     "gameWinningGoals": 0,
-    "gamesPlayed": 9,
+    "gamesPlayed": 10,
     "goals": 1,
     "otGoals": 0,
     "pim": 0,
@@ -52,7 +52,7 @@
    "career": {
     "assists": 8,
     "gameWinningGoals": 0,
-    "gamesPlayed": 80,
+    "gamesPlayed": 81,
     "goals": 6,
     "otGoals": 0,
     "pim": 8,
@@ -70,10 +70,10 @@
  "careerTotals": {
   "regularSeason": {
    "assists": 8,
-   "avgToi": "11:56",
+   "avgToi": "11:53",
    "faceoffWinningPctg": 0.4285,
    "gameWinningGoals": 0,
-   "gamesPlayed": 80,
+   "gamesPlayed": 81,
    "goals": 6,
    "otGoals": 0,
    "pim": 8,
@@ -88,6 +88,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-13",
+   "gameId": 2026020528,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "NYR",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 11,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "CBJ",
+   "toi": "7:27"
+  },
   {
    "assists": 1,
    "gameDate": "2026-12-12",
@@ -159,24 +177,6 @@
    "shots": 2,
    "teamAbbrev": "CBJ",
    "toi": "8:16"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-12-03",
-   "gameId": 2026020453,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "CAR",
-   "pim": 0,
-   "plusMinus": -1,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 19,
-   "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "CBJ",
-   "toi": "12:33"
   }
  ],
  "isActive": true,
@@ -315,11 +315,11 @@
   },
   {
    "assists": 2,
-   "avgToi": "9:23",
+   "avgToi": "9:11",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 9,
+   "gamesPlayed": 10,
    "goals": 1,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
@@ -529,5 +529,5 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-14"
+ "_fetched": "2026-12-15"
 }
