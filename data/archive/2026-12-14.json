@@ -823,7 +823,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/uta-at-col-recap-6409721606112",
    "videoId": "",
    "details": {
     "goalies": "Karel Vejmelka (UTA) 20 torjuntaa · Scott Wedgewood (COL) 14 torjuntaa",
@@ -872,6 +872,206 @@
       "pm": 0,
       "sog": 1,
       "toi": "20:49"
+     }
+    ]
+   }
+  },
+  "2026020535": {
+   "id": 2026020535,
+   "away": "VAN",
+   "home": "SJS",
+   "awayScore": 2,
+   "homeScore": 5,
+   "start": "2026-12-15T03:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:50",
+     "team": "SJS",
+     "who": "Luca Cagnoni",
+     "tag": "",
+     "ast": [
+      "D. Orlov",
+      "C. Lund"
+     ],
+     "fin": false,
+     "clip": "6409715207112",
+     "gtd": 2
+    },
+    {
+     "p": "1",
+     "t": "15:20",
+     "team": "VAN",
+     "who": "Luke Schenn",
+     "tag": "",
+     "ast": [
+      "L. Karlsson",
+      "D. O'Connor"
+     ],
+     "fin": false,
+     "clip": "6409718870112",
+     "gtd": 1
+    },
+    {
+     "p": "1",
+     "t": "19:13",
+     "team": "SJS",
+     "who": "Will Smith",
+     "tag": "",
+     "ast": [
+      "I. Stenberg",
+      "M. Kesselring"
+     ],
+     "fin": false,
+     "clip": "6409719369112",
+     "gtd": 13
+    },
+    {
+     "p": "2",
+     "t": "03:57",
+     "team": "SJS",
+     "who": "Ivar Stenberg",
+     "tag": "",
+     "ast": [
+      "Macklin Celebrini"
+     ],
+     "fin": false,
+     "clip": "6409719591112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "04:23",
+     "team": "SJS",
+     "who": "Will Smith",
+     "tag": "YV",
+     "ast": [
+      "Macklin Celebrini"
+     ],
+     "fin": false,
+     "clip": "6409720450112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "17:09",
+     "team": "VAN",
+     "who": "Elias Pettersson",
+     "tag": "YV",
+     "ast": [
+      "M. Rossi"
+     ],
+     "fin": false,
+     "clip": "6409720839112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "19:20",
+     "team": "SJS",
+     "who": "Kiefer Sherwood",
+     "tag": "TM",
+     "ast": [],
+     "fin": false,
+     "clip": "6409719951112",
+     "gtd": 4
+    }
+   ],
+   "goalies": "Kevin Lankinen (VAN) 19 torjuntaa · Yaroslav Askarov (SJS) 29 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "I. Stenberg",
+     "team": "SJS",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "W. Smith",
+     "team": "SJS",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "L. Cagnoni",
+     "team": "SJS",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "SAP Center at San Jose",
+   "finStats": [
+    {
+     "name": "Kevin Lankinen",
+     "team": "VAN",
+     "opp": "SJS",
+     "pos": "MV",
+     "saves": 19,
+     "shots": 23,
+     "dec": "L",
+     "toi": "57:53"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/van-at-sjs-recap-6409722131112",
+   "videoId": "",
+   "details": {
+    "goalies": "Kevin Lankinen (VAN) 19 torjuntaa · Yaroslav Askarov (SJS) 29 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "I. Stenberg",
+      "team": "SJS",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "W. Smith",
+      "team": "SJS",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "L. Cagnoni",
+      "team": "SJS",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "SAP Center at San Jose",
+    "finStats": [
+     {
+      "name": "Kevin Lankinen",
+      "team": "VAN",
+      "opp": "SJS",
+      "pos": "MV",
+      "saves": 19,
+      "shots": 23,
+      "dec": "L",
+      "toi": "57:53"
      }
     ]
    }
