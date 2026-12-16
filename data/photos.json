@@ -462,7 +462,7 @@
   "checked": "2026-12-16",
   "v": 3,
   "team": "SEA",
-  "file": "Jesper Wallstedt Kaapo Kakko 2nd 1 8 (55032528483).jpg",
+  "file": "2025-12-06 Kaapo Kakko and Albert Johansson.jpg",
   "sizes": {
    "169": [
     1200,
@@ -479,9 +479,9 @@
   },
   "license": "CC BY-SA 4.0",
   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Jenn G from Seattle, WA",
-  "page": "https://commons.wikimedia.org/wiki/File:Jesper_Wallstedt_Kaapo_Kakko_2nd_1_8_(55032528483).jpg",
-  "date": "2026-01-08"
+  "artist": "Jenn G",
+  "page": "https://commons.wikimedia.org/wiki/File:2025-12-06_Kaapo_Kakko_and_Albert_Johansson.jpg",
+  "date": "2025-12-06"
  },
  "8483463": {
   "checked": "2026-12-16",
@@ -598,7 +598,7 @@
   "checked": "2026-12-16",
   "v": 3,
   "team": "BUF",
-  "file": "Ukko-Pekka Luukkonen March 14 2024 Warmup.jpg",
+  "file": "UPL-jan-13-2024.jpg",
   "sizes": {
    "169": [
     1200,
@@ -613,10 +613,10 @@
     1200
    ]
   },
-  "license": "CC0",
-  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Awhalen0601",
-  "page": "https://commons.wikimedia.org/wiki/File:Ukko-Pekka_Luukkonen_March_14_2024_Warmup.jpg",
-  "date": "2024-03-14"
+  "license": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "@clutchtheknight (Domenic)",
+  "page": "https://commons.wikimedia.org/wiki/File:UPL-jan-13-2024.jpg",
+  "date": "2024-01-13"
  }
 }
