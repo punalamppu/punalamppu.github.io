@@ -46,25 +46,5 @@
  },
  "unsplash:Y7-kgHMRnfI": {
   "error": "HTTP Error 401: Unauthorized"
- },
- "pexels:26840203": {
-  "w": 2400,
-  "h": 1800,
-  "page": "https://www.pexels.com/photo/26840203/"
- },
- "pexels:13978862": {
-  "w": 2400,
-  "h": 1597,
-  "page": "https://www.pexels.com/photo/13978862/"
- },
- "pexels:41399246": {
-  "w": 2400,
-  "h": 1600,
-  "page": "https://www.pexels.com/photo/41399246/"
- },
- "pexels:41399248": {
-  "w": 2400,
-  "h": 1600,
-  "page": "https://www.pexels.com/photo/41399248/"
  }
 }
