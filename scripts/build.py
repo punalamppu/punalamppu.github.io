@@ -1008,6 +1008,7 @@ def collect():
         log("profiilit epäonnistuivat", e)
     try:
         fetch_photos([(f[0], FINN_PID.get(f[0])) for f in finns + fgk], hel_today)
+        fetch_illustrations(hel_today)
     except Exception as e:
         log("pelaajakuvat epäonnistuivat", e)
     try:
@@ -1165,7 +1166,7 @@ def fetch_photos(names_pids, today):
     meta = load_json(meta_path, {})
     os.makedirs(PHOTO_DIR, exist_ok=True)
     changed = False
-    budget = 25  # uusia hakuja yhdessä ajossa
+    budget = 70  # uusia hakuja yhdessä ajossa
     for name, pid in names_pids:
         if not pid:
             continue
@@ -1220,6 +1221,84 @@ def fetch_photos(names_pids, today):
             PHOTOS[name] = dict(m, pid=pid)
 
 
+ILLU_THEMES = [("areena", "NHL-areena", "NHL arena hockey game"), ("areena", "Jäähalli", "ice hockey arena interior"),
+               ("kiekko", "Jääkiekko", "ice hockey puck"), ("maila", "Jääkiekkomaila", "ice hockey stick"),
+               ("luistimet", "Luistimet", "ice hockey skates"), ("jaa", "Jää", "ice rink ice surface"),
+               ("pelipaita", "Pelipaidat", "ice hockey jerseys"), ("maali", "Jääkiekkomaali", "ice hockey goal net")]
+ILLUS = []  # [{"key", "alt", "base", "sizes", "artist", "license", "licurl", "page"}]
+
+
+def fetch_illustrations(today):
+    """Kuvituskuvat Wikimedia Commonsin laatukuvista (Quality images), vain vapaat lisenssit ja vähintään 1200 px leveät."""
+    meta_path = os.path.join(DATA, "illustrations.json")
+    meta = load_json(meta_path, {})
+    if (not meta.get("checked") or (today - dt.date.fromisoformat(meta["checked"])).days >= 90) and not FIXTURES and Image:
+        from urllib.parse import quote
+        items, seen = [], set()
+        os.makedirs(PHOTO_DIR, exist_ok=True)
+        for key, alt, q in ILLU_THEMES:
+            got = 0
+            res = get("https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=15&format=json&srsearch="
+                      + quote(f'{q} incategory:"Quality_images"')) or {}
+            for hit in ((res.get("query") or {}).get("search") or []):
+                if got >= 3:
+                    break
+                title = hit["title"]
+                if title in seen or not re.search(r"\.(jpe?g|png)$", title, re.I):
+                    continue
+                seen.add(title)
+                try:
+                    ii = get("https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata"
+                             f"&iiurlwidth=2000&format=json&titles={quote(title)}") or {}
+                    info = ((list(((ii.get("query") or {}).get("pages") or {}).values()) or [{}])[0].get("imageinfo") or [{}])[0]
+                    em = info.get("extmetadata") or {}
+                    lic = _plain((em.get("LicenseShortName") or {}).get("value"))
+                    if info.get("width", 0) < 1200 or info.get("width", 0) < info.get("height", 1) or not FREE_LIC.match(lic or ""):
+                        continue
+                    im = Image.open(io.BytesIO(_get_bytes(info.get("thumburl") or info["url"]))).convert("RGB")
+                    n = len(items)
+                    sizes = {}
+                    for k2, (w, h) in PHOTO_CROPS.items():
+                        c = _crop(im, w, h)
+                        if c is not None:
+                            c.save(os.path.join(PHOTO_DIR, f"illu-{n}-{k2}.jpg"), "JPEG", quality=82, optimize=True, progressive=True)
+                            sizes[k2] = [w, h]
+                    if "169" not in sizes:
+                        continue
+                    items.append({"key": key, "alt": alt, "n": n, "file": title[5:], "sizes": sizes, "license": lic,
+                                  "licurl": _plain((em.get("LicenseUrl") or {}).get("value")),
+                                  "artist": _plain((em.get("Artist") or {}).get("value"))[:120] or "tuntematon",
+                                  "page": info.get("descriptionurl") or ""})
+                    got += 1
+                except Exception as e:
+                    log("kuvituskuva epäonnistui", title, e)
+        if items:
+            meta = {"checked": today.isoformat(), "items": items}
+            save_json(meta_path, meta)
+    ILLUS[:] = [x for x in meta.get("items") or [] if os.path.exists(os.path.join(PHOTO_DIR, f"illu-{x['n']}-169.jpg"))]
+
+
+def illu_for(seed, key=None):
+    pool = [x for x in ILLUS if not key or x["key"] == key] or ILLUS
+    if not pool:
+        return None
+    import hashlib
+    return pool[int(hashlib.md5(str(seed).encode()).hexdigest(), 16) % len(pool)]
+
+
+def illu_figure(x):
+    if not x or not x.get("base"):
+        return ""
+    lic = f"<a href='{esc(x['licurl'])}' rel='noopener license'>{esc(x['license'])}</a>" if x.get("licurl") else esc(x["license"])
+    return (f"<figure class='artimg'><img src='{x['base']}-169.jpg' width='1200' height='675' alt='{esc(x['alt'])}' decoding='async' fetchpriority='high'>"
+            f"<figcaption>Kuvituskuva. Kuva: {esc(x['artist'])} / <a href='{esc(x['page'])}' rel='noopener'>Wikimedia Commons</a>, {lic}.</figcaption></figure>")
+
+
+def illu_ld(x):
+    base = CFG["baseUrl"].rstrip("/")
+    return [base + f"{x['base']}-{k}.jpg" for k in ("169", "43", "11") if k in x["sizes"]] if x and x.get("base") else None
+
+
 def publish_photos(slugs):
     """Kopioi kuvat sivustolle /kuvat/<pelaaja>-<suhde>.jpg."""
     os.makedirs(os.path.join(OUT, "kuvat"), exist_ok=True)
@@ -1231,6 +1310,11 @@ def publish_photos(slugs):
             shutil.copyfile(os.path.join(PHOTO_DIR, f"{m['pid']}-{key}.jpg"), os.path.join(OUT, "kuvat", f"{sl}-{key}.jpg"))
         m["base"] = f"/kuvat/{sl}"
         OG_SIZES[f"/kuvat/{sl}-169.jpg"] = tuple(m["sizes"]["169"])
+    for x in ILLUS:
+        for key in x["sizes"]:
+            shutil.copyfile(os.path.join(PHOTO_DIR, f"illu-{x['n']}-{key}.jpg"), os.path.join(OUT, "kuvat", f"kuvitus-{x['n']}-{key}.jpg"))
+        x["base"] = f"/kuvat/kuvitus-{x['n']}"
+        OG_SIZES[f"{x['base']}-169.jpg"] = (1200, 675)
 
 
 def photo_og(name):
@@ -2133,7 +2217,8 @@ def build_site(data):
                      f"<span class='tm'>{tbadge(e['home'], 'mini')}{esc(tname(e['home']))}</span>{res}</div>"
                      + ("<div class='fins2'>Tulos, maalit ja maalikooste ottelusivulla →</div>" if e.get("slug") else ""))
             rows.append(f"<li class='frow'><a href='/ottelut/{e['slug']}.html'>{inner}</a></li>" if e.get("slug") else f"<li class='frow'>{inner}</li>")
-        body_e = f"<h1>{esc(ev['h1'])}</h1><p class='lead'>{esc(ev['lead'])}</p>"
+        eill = illu_for(ev["slug"], "areena")
+        body_e = f"<h1>{esc(ev['h1'])}</h1>{illu_figure(eill)}<p class='lead'>{esc(ev['lead'])}</p>"
         if rows:
             body_e += (f"<h2>Ottelu{'t' if len(rows) > 1 else ''}</h2><ul class='rows'>{''.join(rows)}</ul>"
                        f"<p class='mute small'>Kellonajat Suomen aikaa, kun NHL on vahvistanut aloitusajan. Paikka: {esc(ev['venue'])}, {esc(ev['city'])}.</p>")
@@ -2182,7 +2267,8 @@ def build_site(data):
         graph.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in ev.get("faq") or []]})
         os.makedirs(os.path.join(OUT, ev["slug"]), exist_ok=True)
         open(os.path.join(OUT, ev["slug"], "index.html"), "w", encoding="utf-8").write(page(
-            f"{ev['title']} | {CFG['siteName']}", ev["desc"], path_e, body_e, {"@context": "https://schema.org", "@graph": graph}))
+            f"{ev['title']} | {CFG['siteName']}", ev["desc"], path_e, body_e, {"@context": "https://schema.org", "@graph": graph},
+            f"{eill['base']}-169.jpg" if eill and eill.get("base") else None))
         urls.append(path_e)
         ev_list.append((ev["start"], ev["end"], ev["short"], path_e, ev["venue"] + ", " + ev["city"]))
     # tapahtumakalenteri
@@ -2407,8 +2493,13 @@ def build_day_pages(data, arch_days, urls):
                 kjl["@graph"][0]["image"] = photo_ld(kstar)
             elif kog:
                 kjl["@graph"][0]["image"] = CFG["baseUrl"].rstrip("/") + kog
-            if kstar and kstar in PHOTOS:
-                kbody = kbody.replace("</p><nav class='daynav'>", "</p>" + photo_figure(kstar) + "<nav class='daynav'>", 1)
+            kill = None if (kstar and kstar in PHOTOS) else illu_for("kooste-" + d)
+            if kill and kill.get("base"):
+                kog = f"{kill['base']}-169.jpg"
+                kjl["@graph"][0]["image"] = illu_ld(kill)
+            kfig = photo_figure(kstar) if (kstar and kstar in PHOTOS) else illu_figure(kill)
+            if kfig:
+                kbody = kbody.replace("</p><nav class='daynav'>", "</p>" + kfig + "<nav class='daynav'>", 1)
             write_page(f"/koosteet/{d}/", f"{htitle} – suomalaiset NHL:ssä {nice} | {CFG['siteName']}" if htitle != f"Suomalaiset yön NHL-kierroksella {nice}" else f"{htitle} | {CFG['siteName']}", kdesc, kbody, kjl, og=kog, urls=urls)
             KOOSTEET.append((d, nice, htitle, alead))
             FEED[-1]["title"] = htitle
@@ -3772,8 +3863,9 @@ def build_news(data, arch_days, urls):
         star = next((n for n in sorted(data.get("finnSlugs") or {}, key=len, reverse=True) if n in a["title"] and (n in PHOTOS or star_og(data, n))), None)
         if a["type"] == "ennakko" and not star:
             star = next((n for n in sorted(PHOTOS, key=len, reverse=True) if n in a.get("html", "")), None)
-        aog = (photo_og(star) or star_og(data, star)) if star else None
-        fig = photo_figure(star) if star else ""
+        ill = None if (star and star in PHOTOS) else illu_for(a["id"])
+        aog = (photo_og(star) if star else None) or (f"{ill['base']}-169.jpg" if ill and ill.get("base") else None) or (star_og(data, star) if star else None)
+        fig = photo_figure(star) if (star and star in PHOTOS) else illu_figure(ill)
         body = (f"<p class='kdate'>{esc(TYPE_FI.get(a['type'], 'Uutinen'))} · Julkaistu {esc(fi_date(pub.date().isoformat()))} klo {pub:%H.%M}</p>"
                 f"<h1>{esc(a['title'])}</h1><p class='byline'>Punalamppu · Automaattinen uutinen NHL:n tilastoista · tekoälyn avulla tehty, ihmisen tarkastamat tekstipohjat</p>"
                 f"{fig}<div class='art'>{a['html']}</div>"
@@ -3787,7 +3879,7 @@ def build_news(data, arch_days, urls):
             {"@type": "NewsArticle", "headline": a["title"][:110], "datePublished": a["published"], "dateModified": a["published"] if a.get("frozen") else now.isoformat(timespec="minutes"),
              "inLanguage": "fi", "description": a["lead"][:300], "author": {"@type": "Organization", "name": CFG["siteName"], "url": CFG["baseUrl"]},
              "publisher": {"@type": "Organization", "name": CFG["siteName"], "logo": {"@type": "ImageObject", "url": base + "/icon-512.png"}},
-             "mainEntityOfPage": base + url, "image": (photo_ld(star) if star else None) or [base + (aog or "/og.png")]},
+             "mainEntityOfPage": base + url, "image": (photo_ld(star) if star else None) or illu_ld(ill) or [base + (aog or "/og.png")]},
             crumbs([("Punalamppu", "/"), ("Uutiset", "/uutiset/"), (a["title"][:60], url)])]}
         write_page(url, f"{a['title']} | {CFG['siteName']}", a["lead"][:300], body, jl, og=aog, urls=urls)
     # hakemisto: uutiset ja koosteet yhdessä
