@@ -1381,16 +1381,17 @@ def fetch_illustrations(today):
             extra.append({"n": n, "file": x["key"], "alt": x["alt"], "teams": x.get("teams") or [], "sizes": sizes,
                           "artist": x.get("artist", ""), "page": x.get("page", ""), "license": x.get("license") or f"{x.get('source', 'Unsplash')}-lisenssi",
                           "licurl": x.get("licurl") or ("https://unsplash.com/license" if x.get("source", "Unsplash") == "Unsplash" else ""),
-                          "source": x.get("source", "Unsplash")})
+                          "source": x.get("source", "Unsplash"), "scene": bool(x.get("scene"))})
     appr = CFG.get("illuApproved") or {}  # ylläpitäjän hyväksymät kuvat: {tiedostonimi: {"alt", "teams"}}
-    ILLUS[:] = [dict(x, alt=appr[x["file"]]["alt"], teams=appr[x["file"]].get("teams") or []) for x in meta.get("items") or []
+    ILLUS[:] = [dict(x, alt=appr[x["file"]]["alt"], teams=appr[x["file"]].get("teams") or [], scene=bool(appr[x["file"]].get("scene"))) for x in meta.get("items") or []
                 if os.path.exists(os.path.join(PHOTO_DIR, f"illu-{x['n']}-169.jpg")) and x["file"] in appr] + extra
 
 
-def illu_for(seed, teams):
-    """Kuvituskuva vain, jos kuvassa näkyy jutun joukkue (esim. Oilers-kuva vain Oilers-juttuihin)."""
+def illu_for(seed, teams, scene_only=False):
+    """Kuvituskuva vain, jos kuvassa näkyy jutun joukkue (esim. Oilers-kuva vain Oilers-juttuihin).
+    scene_only: uutisissa ja koosteissa vain areena-/yleisökuvat, joissa ei erotu yksittäisiä (muita) pelaajia."""
     want = {t for t in (teams or []) if t}
-    pool = [x for x in ILLUS if want & set(x.get("teams") or [])]
+    pool = [x for x in ILLUS if want & set(x.get("teams") or []) and (x.get("scene") or not scene_only)]
     if not pool:
         return None
     import hashlib
@@ -1410,6 +1411,12 @@ def illu_ld(x):
     return [base + f"{x['base']}-{k}.jpg" for k in ("169", "43", "11") if k in x["sizes"]] if x and x.get("base") else None
 
 
+def _fhash(path):
+    import hashlib
+    with open(path, "rb") as fh:
+        return hashlib.md5(fh.read()).hexdigest()[:7]
+
+
 def publish_photos(slugs):
     """Kopioi kuvat sivustolle /kuvat/<pelaaja>-<suhde>.jpg."""
     os.makedirs(os.path.join(OUT, "kuvat"), exist_ok=True)
@@ -1417,14 +1424,16 @@ def publish_photos(slugs):
         sl = slugs.get(name)
         if not sl:
             continue
+        h = _fhash(os.path.join(PHOTO_DIR, f"{m['pid']}-169.jpg"))
         for key in m["sizes"]:
-            shutil.copyfile(os.path.join(PHOTO_DIR, f"{m['pid']}-{key}.jpg"), os.path.join(OUT, "kuvat", f"{sl}-{key}.jpg"))
-        m["base"] = f"/kuvat/{sl}"
-        OG_SIZES[f"/kuvat/{sl}-169.jpg"] = tuple(m["sizes"]["169"])
+            shutil.copyfile(os.path.join(PHOTO_DIR, f"{m['pid']}-{key}.jpg"), os.path.join(OUT, "kuvat", f"{sl}-{h}-{key}.jpg"))
+        m["base"] = f"/kuvat/{sl}-{h}"
+        OG_SIZES[f"{m['base']}-169.jpg"] = tuple(m["sizes"]["169"])
     for x in ILLUS:
+        h = _fhash(os.path.join(PHOTO_DIR, f"illu-{x['n']}-169.jpg"))
         for key in x["sizes"]:
-            shutil.copyfile(os.path.join(PHOTO_DIR, f"illu-{x['n']}-{key}.jpg"), os.path.join(OUT, "kuvat", f"kuvitus-{x['n']}-{key}.jpg"))
-        x["base"] = f"/kuvat/kuvitus-{x['n']}"
+            shutil.copyfile(os.path.join(PHOTO_DIR, f"illu-{x['n']}-{key}.jpg"), os.path.join(OUT, "kuvat", f"kuvitus-{x['n']}-{h}-{key}.jpg"))
+        x["base"] = f"/kuvat/kuvitus-{x['n']}-{h}"
         OG_SIZES[f"{x['base']}-169.jpg"] = (1200, 675)
 
 
@@ -2606,7 +2615,7 @@ def build_day_pages(data, arch_days, urls):
                 kjl["@graph"][0]["image"] = photo_ld(kstar)
             elif kog:
                 kjl["@graph"][0]["image"] = CFG["baseUrl"].rstrip("/") + kog
-            kill = None if (kstar and kstar in PHOTOS) else illu_for("kooste-" + d, [hp[2]["team"]] if hp else [])
+            kill = None if (kstar and kstar in PHOTOS) else illu_for("kooste-" + d, [hp[2]["team"]] if hp else [], True)
             if kill and kill.get("base"):
                 kog = f"{kill['base']}-169.jpg"
                 kjl["@graph"][0]["image"] = illu_ld(kill)
@@ -4007,7 +4016,7 @@ def build_news(data, arch_days, urls):
             ateams = [t for t, v in TEAMS.items() if v[0] in a["title"]]
         if not ateams:
             ateams = [TEAM_OF[n] for n in sorted(TEAM_OF, key=lambda n: a.get("html", "").find(n)) if n in a.get("html", "")][:1]
-        ill = None if (star and star in PHOTOS) else illu_for(a["id"], ateams)
+        ill = None if (star and star in PHOTOS) else illu_for(a["id"], ateams, True)
         aog = (photo_og(star) if star else None) or (f"{ill['base']}-169.jpg" if ill and ill.get("base") else None) or (star_og(data, star) if star else None)
         fig = photo_figure(star) if (star and star in PHOTOS) else illu_figure(ill)
         body = (f"<p class='kdate'>{esc(TYPE_FI.get(a['type'], 'Uutinen'))} · Julkaistu {esc(fi_date(pub.date().isoformat()))} klo {pub:%H.%M}</p>"

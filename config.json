@@ -499,7 +499,8 @@
    "alt": "NHL-areena ilmasta kuvattuna",
    "teams": [
     "SEA"
-   ]
+   ],
+   "scene": true
   },
   "2017 SCF Game 6 Hornqvist celebrates game winning goal.jpg": {
    "alt": "Stanley Cupin finaaliottelu",
@@ -513,21 +514,24 @@
    "teams": [
     "COL",
     "DET"
-   ]
+   ],
+   "scene": true
   },
   "Stadium Series 2023-02-18.jpg": {
    "alt": "NHL Stadium Series -ottelu stadionilla",
    "teams": [
     "CAR",
     "WSH"
-   ]
+   ],
+   "scene": true
   },
   "2014 NHL Stadium Series, Soldier Field.JPG": {
    "alt": "NHL Stadium Series -ottelu Soldier Fieldillä",
    "teams": [
     "CHI",
     "PIT"
-   ]
+   ],
+   "scene": true
   },
   "NY Rangers Salute.jpg": {
    "alt": "NHL-joukkue kiittää yleisöä",
@@ -574,20 +578,23 @@
    "teams": [
     "PHI",
     "EDM"
-   ]
+   ],
+   "scene": true
   },
   "Dallas Stars vs. Edmonton Oilers March 14, 2017 Rogers Place.jpg": {
    "alt": "NHL-areena ottelun aikana",
    "teams": [
     "DAL",
     "EDM"
-   ]
+   ],
+   "scene": true
   },
   "Edmonton Oilers 2017 Playoff Scene (34311884396).jpg": {
    "alt": "NHL-areena täynnä yleisöä",
    "teams": [
     "EDM"
-   ]
+   ],
+   "scene": true
   },
   "Oilers vs. Flames Pre-Season (30228545585).jpg": {
    "alt": "NHL-ottelu ylhäältä kuvattuna",
@@ -601,7 +608,8 @@
    "teams": [
     "EDM",
     "CGY"
-   ]
+   ],
+   "scene": true
   }
  },
  "photoApproved": {
@@ -633,7 +641,8 @@
    ],
    "artist": "Alejandro Iparrea",
    "page": "https://unsplash.com/photos/FK_gBfzOoo0",
-   "source": "Unsplash"
+   "source": "Unsplash",
+   "scene": true
   },
   {
    "key": "u-wsh-areena1",
@@ -644,7 +653,8 @@
    ],
    "artist": "Alex Korolkoff",
    "page": "https://unsplash.com/photos/u5lPj3-f0XI",
-   "source": "Unsplash"
+   "source": "Unsplash",
+   "scene": true
   },
   {
    "key": "u-nyr-nsh-msg",
@@ -656,7 +666,8 @@
    ],
    "artist": "Seth Hoffman",
    "page": "https://unsplash.com/photos/HwZTYUkIP6c",
-   "source": "Unsplash"
+   "source": "Unsplash",
+   "scene": true
   },
   {
    "key": "u-wsh-areena2",
@@ -667,7 +678,8 @@
    ],
    "artist": "Anders Krøgh Jørgensen",
    "page": "https://unsplash.com/photos/zKYNCguNBfE",
-   "source": "Unsplash"
+   "source": "Unsplash",
+   "scene": true
   },
   {
    "key": "u-car-stadium",
@@ -679,7 +691,8 @@
    ],
    "artist": "Gene Gallin",
    "page": "https://unsplash.com/photos/Y7-kgHMRnfI",
-   "source": "Unsplash"
+   "source": "Unsplash",
+   "scene": true
   },
   {
    "key": "c-Beniers-3rd-12-10-2-54197298608-jpg",
@@ -762,7 +775,8 @@
    "page": "https://commons.wikimedia.org/wiki/File:AirCanadaCentre.jpg",
    "source": "Wikimedia Commons",
    "license": "CC BY 2.0",
-   "licurl": "https://creativecommons.org/licenses/by/2.0"
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "scene": true
   },
   {
    "key": "c-Ben-Chiarot-Red-Wings-Warmup-jpg",
@@ -788,7 +802,8 @@
    "page": "https://commons.wikimedia.org/wiki/File:EM_LA_KINGS_vs._CHICAGO_BLACKHAWKS_(2294927875).jpg",
    "source": "Wikimedia Commons",
    "license": "CC BY-SA 2.0",
-   "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "scene": true
   },
   {
    "key": "c-Erik-Karlsson-Warmup-jpg",
