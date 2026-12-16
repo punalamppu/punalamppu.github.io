@@ -15,6 +15,11 @@ on:
     - cron: "40 23 * * *"   # varalla
     - cron: "30 2 * * *"    # varalla
   workflow_dispatch:
+    inputs:
+      testi:
+        description: "Testi: ohita kellonaika, aja 3 min ja käynnistä jatkaja 2 min kohdalla"
+        type: boolean
+        default: false
 
 permissions:
   actions: write
@@ -32,8 +37,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          TESTI: ${{ inputs.testi }}
         run: |
           alku=$(date +%s)
+          raja=18900
+          [ "$TESTI" = "true" ] && raja=120
           viimeksi=0
           valmiit_ennen=-1
           paivita() {
@@ -48,9 +56,9 @@ jobs:
           }
           while :; do
             H=$(TZ=Europe/Helsinki date +%-H)
-            if [ "$H" -ge 10 ] && [ "$H" -lt 23 ]; then echo "Klo $H, lopetetaan"; break; fi
+            if [ "$TESTI" != "true" ] && [ "$H" -ge 10 ] && [ "$H" -lt 23 ]; then echo "Klo $H, lopetetaan"; break; fi
             # jatkaja ennen aikarajaa (5 h 15 min)
-            if [ $(( $(date +%s) - alku )) -ge 18900 ]; then
+            if [ $(( $(date +%s) - alku )) -ge $raja ]; then
               gh api -X POST "repos/$GH_REPO/actions/workflows/herattaja.yml/dispatches" -f ref=main \
                 && echo "$(TZ=Europe/Helsinki date +%H.%M) jatkaja käynnistetty"
               break
