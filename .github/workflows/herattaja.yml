@@ -1,15 +1,19 @@
 name: Yöherättäjä
 
-# GitHubin ajastus (cron) myöhästyy ruuhkassa usein 30–60 minuuttia, joten
-# "Päivitä ja julkaise" ei yöllä oikeasti käynnisty 10 minuutin välein.
-# Tämä työnkulku käynnistyy kerran yöllä ja pysyy hereillä: se käynnistää
-# päivityksen itse 10 minuutin välein klo 10 asti (Suomen aikaa).
-# Aamuyön toinen käynnistys korvaa ensimmäisen, jos se on vielä käynnissä.
+# GitHubin ajastus (cron) myöhästyy usein tunteja, joten yöpäivityksiä ei voi jättää sen varaan.
+# Tämä työnkulku pysyy hereillä koko yön (klo 23–10 Suomen aikaa):
+#  - tarkistaa NHL:n tilanteen minuutin välein ja käynnistää päivityksen heti,
+#    kun yksikin ottelu päättyy (aamukatsaus lähtee, kun viimeinen on valmis)
+#  - käynnistää päivityksen joka tapauksessa 10 minuutin välein
+#  - ennen GitHubin kuuden tunnin aikarajaa se käynnistää itselleen jatkajan,
+#    joten ketju ei katkea, vaikka ajastettu käynnistys myöhästyisi.
+# Ajastukset ovat varalla: uusi käynnistys korvaa käynnissä olevan.
 
 on:
   schedule:
     - cron: "40 21 * * *"   # n. 23.40 talviaikaan
-    - cron: "30 2 * * *"    # n. 4.30 talviaikaan (varmistus)
+    - cron: "40 23 * * *"   # varalla
+    - cron: "30 2 * * *"    # varalla
   workflow_dispatch:
 
 permissions:
@@ -22,21 +26,43 @@ concurrency:
 jobs:
   herata:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 340
     steps:
-      - name: Käynnistä päivitys 10 minuutin välein
+      - name: Seuraa otteluita ja käynnistä päivitykset
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
+          alku=$(date +%s)
+          viimeksi=0
+          valmiit_ennen=-1
+          paivita() {
+            jonossa=$(gh api "repos/$GH_REPO/actions/workflows/update.yml/runs?per_page=10" --jq '[.workflow_runs[] | select(.status=="queued" or .status=="waiting" or .status=="pending")] | length' || echo 0)
+            if [ "$jonossa" = "0" ]; then
+              gh api -X POST "repos/$GH_REPO/actions/workflows/update.yml/dispatches" -f ref=main -f "inputs[herattaja]=true" \
+                && echo "$(TZ=Europe/Helsinki date +%H.%M) päivitys käynnistetty ($1)"
+            else
+              echo "$(TZ=Europe/Helsinki date +%H.%M) päivitys jo jonossa ($1)"
+            fi
+            viimeksi=$(date +%s)
+          }
           while :; do
             H=$(TZ=Europe/Helsinki date +%-H)
             if [ "$H" -ge 10 ] && [ "$H" -lt 23 ]; then echo "Klo $H, lopetetaan"; break; fi
-            jonossa=$(gh api "repos/$GH_REPO/actions/workflows/update.yml/runs?per_page=10" --jq '[.workflow_runs[] | select(.status=="queued" or .status=="waiting" or .status=="pending")] | length' || echo 0)
-            if [ "$jonossa" = "0" ]; then
-              gh api -X POST "repos/$GH_REPO/actions/workflows/update.yml/dispatches" -f ref=main -f "inputs[herattaja]=true" && echo "$(TZ=Europe/Helsinki date +%H.%M) päivitys käynnistetty"
-            else
-              echo "$(TZ=Europe/Helsinki date +%H.%M) päivitys jo jonossa"
+            # jatkaja ennen aikarajaa (5 h 15 min)
+            if [ $(( $(date +%s) - alku )) -ge 18900 ]; then
+              gh api -X POST "repos/$GH_REPO/actions/workflows/herattaja.yml/dispatches" -f ref=main \
+                && echo "$(TZ=Europe/Helsinki date +%H.%M) jatkaja käynnistetty"
+              break
             fi
-            sleep 600
+            # päättyneiden otteluiden määrä NHL:n tulospalvelusta
+            valmiit=$(curl -fsS -m 20 -A "Punalamppu/1.0 (harrastussivusto; https://punalamppu.com)" https://api-web.nhle.com/v1/score/now \
+              | jq '[.games[]? | select(.gameState=="FINAL" or .gameState=="OFF")] | length' 2>/dev/null || echo "")
+            if [ -n "$valmiit" ] && [ "$valmiit_ennen" -ge 0 ] && [ "$valmiit" != "$valmiit_ennen" ]; then
+              paivita "ottelu päättyi, valmiina $valmiit"
+            elif [ $(( $(date +%s) - viimeksi )) -ge 600 ]; then
+              paivita "10 min"
+            fi
+            [ -n "$valmiit" ] && valmiit_ennen=$valmiit
+            sleep 60
           done
