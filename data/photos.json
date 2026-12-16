@@ -24,21 +24,21 @@
  },
  "8475798": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "ANA",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (14 ehdokasta)"
  },
  "8484797": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "BUF",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (1 ehdokasta)"
  },
  "8478427": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "CAR",
-  "file": "Sebastian Aho signature.png",
+  "file": "Carolina Hurricanes at Seattle Kraken - October 17, 2022 - André Burakovsky, Jaden Schwartz, Teuvo Teräväinen, Brett Pesce, Sebastian Aho and Jared McCann (52438502003).jpg",
   "sizes": {
    "169": [
     1200,
@@ -47,17 +47,21 @@
    "43": [
     1200,
     900
+   ],
+   "11": [
+    1200,
+    1200
    ]
   },
-  "license": "Public domain",
-  "licurl": "",
-  "artist": "Unknown authorUnknown author",
-  "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Aho_signature.png",
-  "date": "2026-08-02"
+  "license": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Jenn G from Seattle, WA",
+  "page": "https://commons.wikimedia.org/wiki/File:Carolina_Hurricanes_at_Seattle_Kraken_-_October_17,_2022_-_Andr%C3%A9_Burakovsky,_Jaden_Schwartz,_Teuvo_Ter%C3%A4v%C3%A4inen,_Brett_Pesce,_Sebastian_Aho_and_Jared_McCann_(52438502003).jpg",
+  "date": "2022-10-18"
  },
  "8480829": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "CAR",
   "file": "Carolina Hurricanes at Seattle Kraken - October 17, 2022 - Jesperi Kotkaniemi, Brandon Tanev and Philipp Grubauer save (52438256139).jpg",
   "sizes": {
@@ -82,21 +86,21 @@
  },
  "8479976": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "CAR",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (1 ehdokasta)"
  },
  "8482451": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "CBJ",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (0 ehdokasta)"
  },
  "8476882": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "CHI",
-  "file": "Beniers 2nd 11 14 (54140126202).jpg",
+  "file": "Teuvo Teräväinen November 2024 (541401262021).jpg",
   "sizes": {
    "169": [
     1200,
@@ -114,12 +118,12 @@
   "license": "CC BY-SA 2.0",
   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
   "artist": "Jenn G from Seattle, WA",
-  "page": "https://commons.wikimedia.org/wiki/File:Beniers_2nd_11_14_(54140126202).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Teuvo_Ter%C3%A4v%C3%A4inen_November_2024_(541401262021).jpg",
   "date": "2024-11-14"
  },
  "8477476": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "COL",
   "file": "Colorado Avalanche at Seattle Kraken - 2023-04-24 - Round 1 Game 4 - Artturi Lehkonen falling down (52852632428).jpg",
   "sizes": {
@@ -144,7 +148,7 @@
  },
  "8478449": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "DAL",
   "file": "Dallas Stars at Seattle Kraken - May 13, 2023 - Round 2 Game 6 - Alexander Wennberg and Roope Hintz (52899239058).jpg",
   "sizes": {
@@ -169,19 +173,19 @@
  },
  "8484938": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "DAL",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (0 ehdokasta)"
  },
  "8481641": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "DAL",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (7 ehdokasta)"
  },
  "8478420": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "DAL",
   "file": "Mikko Rantanen 3-27-2025 (cropped).jpg",
   "sizes": {
@@ -206,7 +210,7 @@
  },
  "8480036": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "DAL",
   "file": "Dallas Stars at Seattle Kraken - May 13, 2023 - Round 2 Game 6 - Jake Oettinger, Jared McCann,.and Miro Heiskanen (52898955919).jpg",
   "sizes": {
@@ -231,7 +235,7 @@
  },
  "8476902": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "DAL",
   "file": "Dallas Stars at Seattle Kraken - May 13, 2023 - Round 2 Game 6 - Jake Oettinger, Esa Lindell, Oliver Bjorkstrand, Eeli Tolvanen goal (52899795962).jpg",
   "sizes": {
@@ -256,13 +260,13 @@
  },
  "8477953": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "EDM",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (14 ehdokasta)"
  },
  "8477493": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "FLA",
   "file": "BarkovApril25.jpg",
   "sizes": {
@@ -287,9 +291,9 @@
  },
  "8482113": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "FLA",
-  "file": "Paul Maurice coaching the Florida Panthers during a game against the Vancouver Canucks in November 2025.jpg",
+  "file": "LundellApril25.jpg",
   "sizes": {
    "169": [
     1200,
@@ -306,13 +310,13 @@
   },
   "license": "CC BY-SA 4.0",
   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Gatorfan252525",
-  "page": "https://commons.wikimedia.org/wiki/File:Paul_Maurice_coaching_the_Florida_Panthers_during_a_game_against_the_Vancouver_Canucks_in_November_2025.jpg",
-  "date": "2025-11-18"
+  "artist": "The Kip",
+  "page": "https://commons.wikimedia.org/wiki/File:LundellApril25.jpg",
+  "date": "2025-04-10"
  },
  "8480185": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "FLA",
   "file": "EetuApril25.jpg",
   "sizes": {
@@ -337,7 +341,7 @@
  },
  "8478859": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "FLA",
   "file": "MikkolaApril25.jpg",
   "sizes": {
@@ -362,49 +366,49 @@
  },
  "8476469": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "LAK",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (11 ehdokasta)"
  },
  "8475287": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "LAK",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (10 ehdokasta)"
  },
  "8476874": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "MIN",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (28 ehdokasta)"
  },
  "8484177": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "NJD",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (8 ehdokasta)"
  },
  "8481711": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "NYI",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (7 ehdokasta)"
  },
  "8480009": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "NYR",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (15 ehdokasta)"
  },
  "8484321": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "OTT",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (0 ehdokasta)"
  },
  "8477499": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "PHI",
   "file": "Philadelphia Flyers at Seattle Kraken - December 29, 2023 - Eeli Tolvanen and Rasmus Ristolainen (53430912577).jpg",
   "sizes": {
@@ -429,13 +433,13 @@
  },
  "8482758": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "PIT",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (1 ehdokasta)"
  },
  "8481554": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "SEA",
   "file": "Jesper Wallstedt Kaapo Kakko 2nd 1 8 (55032528483).jpg",
   "sizes": {
@@ -460,31 +464,31 @@
  },
  "8483463": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "STL",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (36 ehdokasta)"
  },
  "8479339": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "",
   "skip": "ei nykyistä seuraa tai kausitietoja"
  },
  "8476914": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "NYR",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (32 ehdokasta)"
  },
  "8478024": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "ANA",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (6 ehdokasta)"
  },
  "8480947": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "VAN",
   "file": "Kevin Lankinen 2026.jpg",
   "sizes": {
@@ -509,13 +513,13 @@
  },
  "8482447": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "VAN",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (1 ehdokasta)"
  },
  "8477424": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "NSH",
   "file": "Saros2026.jpg",
   "sizes": {
@@ -540,13 +544,13 @@
  },
  "8481020": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "NSH",
   "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (1 ehdokasta)"
  },
  "8483668": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "SEA",
   "file": "Niklas Kokko 4-26-2025.jpg",
   "sizes": {
@@ -571,7 +575,7 @@
  },
  "8480045": {
   "checked": "2026-12-16",
-  "v": 2,
+  "v": 3,
   "team": "BUF",
   "file": "Ukko-Pekka Luukkonen March 14 2024 Warmup.jpg",
   "sizes": {
