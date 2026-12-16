@@ -474,25 +474,135 @@
     "Ermine Skate A110 Nordic skates on the Susitna Flats.jpg"
   ],
   "illuApproved": {
-    "Chicago Blackhawks at Seattle Kraken - April 8, 2023 - geekie 4 8 (52805186799).jpg": "NHL-ottelu: aloitustilanne",
-    "Winter Classic - Vegas Golden Knights at Seattle Kraken - January 1, 2024 - Brayden Pachal, Oliver Bjorkstrand, Yanni Gourde, William Karlsson, Alec Martinez and Logan Thompson (53440834756).jpg": "NHL Winter Classic -ulkoilmaottelu",
-    "Winter Classic - Vegas Golden Knights at Seattle Kraken - January 1, 2024 - Eeli Tolvanen goal on Logan Thompson (53438848434).jpg": "NHL Winter Classic -ulkoilmaottelu",
-    "Climate Pledge Arena N.jpg": "NHL-areena ilmasta kuvattuna",
-    "2017 SCF Game 6 Hornqvist celebrates game winning goal.jpg": "Stanley Cupin finaaliottelu",
-    "Face off in the Rockies (25364144841).jpg": "NHL:n ulkoilmaottelu",
-    "Stadium Series 2023-02-18.jpg": "NHL Stadium Series -ottelu stadionilla",
-    "2014 NHL Stadium Series, Soldier Field.JPG": "NHL Stadium Series -ottelu Soldier Fieldillä",
-    "NY Rangers Salute.jpg": "NHL-joukkue kiittää yleisöä",
-    "Rangers vs. Caps (38689570584).jpg": "Aloitus NHL-ottelussa",
-    "NY Rangers bench.jpg": "NHL-joukkueen vaihtopenkki",
-    "Edmonton Oilers at Washington Capitals - February 2, 2022 - Evgeny Kuznetsov (51860181076).jpg": "NHL-ottelu",
-    "Edmonton Oilers at Washington Capitals - February 2, 2022 - Lars Eller (51860182686).jpg": "Maalitilanne NHL-ottelussa",
-    "Pittsburgh Penguins, Washington Capitals (33743915834).jpg": "NHL:n pudotuspeliottelu",
-    "Philadelphia Flyers vs. Edmonton Oilers December 6, 2017.jpg": "NHL-areena ottelun aikana",
-    "Dallas Stars vs. Edmonton Oilers March 14, 2017 Rogers Place.jpg": "NHL-areena ottelun aikana",
-    "Edmonton Oilers 2017 Playoff Scene (34311884396).jpg": "NHL-areena täynnä yleisöä",
-    "Oilers vs. Flames Pre-Season (30228545585).jpg": "NHL-ottelu ylhäältä kuvattuna",
-    "Oilers vs. Flames Pre-Season (29599306143).jpg": "NHL-ottelu ylhäältä kuvattuna"
+    "Chicago Blackhawks at Seattle Kraken - April 8, 2023 - geekie 4 8 (52805186799).jpg": {
+      "alt": "NHL-ottelu: aloitustilanne",
+      "teams": [
+        "CHI",
+        "SEA"
+      ]
+    },
+    "Winter Classic - Vegas Golden Knights at Seattle Kraken - January 1, 2024 - Brayden Pachal, Oliver Bjorkstrand, Yanni Gourde, William Karlsson, Alec Martinez and Logan Thompson (53440834756).jpg": {
+      "alt": "NHL Winter Classic -ulkoilmaottelu",
+      "teams": [
+        "VGK",
+        "SEA"
+      ]
+    },
+    "Winter Classic - Vegas Golden Knights at Seattle Kraken - January 1, 2024 - Eeli Tolvanen goal on Logan Thompson (53438848434).jpg": {
+      "alt": "NHL Winter Classic -ulkoilmaottelu",
+      "teams": [
+        "VGK",
+        "SEA"
+      ]
+    },
+    "Climate Pledge Arena N.jpg": {
+      "alt": "NHL-areena ilmasta kuvattuna",
+      "teams": [
+        "SEA"
+      ]
+    },
+    "2017 SCF Game 6 Hornqvist celebrates game winning goal.jpg": {
+      "alt": "Stanley Cupin finaaliottelu",
+      "teams": [
+        "PIT",
+        "NSH"
+      ]
+    },
+    "Face off in the Rockies (25364144841).jpg": {
+      "alt": "NHL:n ulkoilmaottelu",
+      "teams": [
+        "COL",
+        "DET"
+      ]
+    },
+    "Stadium Series 2023-02-18.jpg": {
+      "alt": "NHL Stadium Series -ottelu stadionilla",
+      "teams": [
+        "CAR",
+        "WSH"
+      ]
+    },
+    "2014 NHL Stadium Series, Soldier Field.JPG": {
+      "alt": "NHL Stadium Series -ottelu Soldier Fieldillä",
+      "teams": [
+        "CHI",
+        "PIT"
+      ]
+    },
+    "NY Rangers Salute.jpg": {
+      "alt": "NHL-joukkue kiittää yleisöä",
+      "teams": [
+        "NYR"
+      ]
+    },
+    "Rangers vs. Caps (38689570584).jpg": {
+      "alt": "Aloitus NHL-ottelussa",
+      "teams": [
+        "NYR",
+        "WSH"
+      ]
+    },
+    "NY Rangers bench.jpg": {
+      "alt": "NHL-joukkueen vaihtopenkki",
+      "teams": [
+        "NYR"
+      ]
+    },
+    "Edmonton Oilers at Washington Capitals - February 2, 2022 - Evgeny Kuznetsov (51860181076).jpg": {
+      "alt": "NHL-ottelu",
+      "teams": [
+        "EDM",
+        "WSH"
+      ]
+    },
+    "Edmonton Oilers at Washington Capitals - February 2, 2022 - Lars Eller (51860182686).jpg": {
+      "alt": "Maalitilanne NHL-ottelussa",
+      "teams": [
+        "EDM",
+        "WSH"
+      ]
+    },
+    "Pittsburgh Penguins, Washington Capitals (33743915834).jpg": {
+      "alt": "NHL:n pudotuspeliottelu",
+      "teams": [
+        "PIT",
+        "WSH"
+      ]
+    },
+    "Philadelphia Flyers vs. Edmonton Oilers December 6, 2017.jpg": {
+      "alt": "NHL-areena ottelun aikana",
+      "teams": [
+        "PHI",
+        "EDM"
+      ]
+    },
+    "Dallas Stars vs. Edmonton Oilers March 14, 2017 Rogers Place.jpg": {
+      "alt": "NHL-areena ottelun aikana",
+      "teams": [
+        "DAL",
+        "EDM"
+      ]
+    },
+    "Edmonton Oilers 2017 Playoff Scene (34311884396).jpg": {
+      "alt": "NHL-areena täynnä yleisöä",
+      "teams": [
+        "EDM"
+      ]
+    },
+    "Oilers vs. Flames Pre-Season (30228545585).jpg": {
+      "alt": "NHL-ottelu ylhäältä kuvattuna",
+      "teams": [
+        "EDM",
+        "CGY"
+      ]
+    },
+    "Oilers vs. Flames Pre-Season (29599306143).jpg": {
+      "alt": "NHL-ottelu ylhäältä kuvattuna",
+      "teams": [
+        "EDM",
+        "CGY"
+      ]
+    }
   },
   "photoApproved": {
     "8476882": "Teuvo Teräväinen November 2024 (541401262021).jpg",

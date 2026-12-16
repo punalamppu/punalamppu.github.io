@@ -1311,6 +1311,8 @@ ILLU_THEMES = [("areena", "NHL-ottelu", '"at Seattle Kraken"'), ("areena", "NHL-
                ("areena", "NHL-areena", '"TD Garden" Bruins'), ("areena", "NHL-areena", '"Capital One Arena" Capitals'),
                ("areena", "NHL-areena", '"Scotiabank Arena" Maple Leafs'), ("areena", "NHL-areena", '"Bell Centre" Canadiens'),
                ("areena", "NHL-areena", '"Rogers Place" Oilers'), ("areena", "NHL-areena", '"Ball Arena" Avalanche')]
+TEAM_OF = {}  # pelaajan nimi -> joukkue
+SLUG_TEAM = {}  # joukkueen sivun slug -> lyhenne
 ILLUS = []  # [{"key", "alt", "base", "sizes", "artist", "license", "licurl", "page"}]
 
 
@@ -1361,13 +1363,15 @@ def fetch_illustrations(today):
         if items:
             meta = {"checked": today.isoformat(), "items": items}
             save_json(meta_path, meta)
-    appr = CFG.get("illuApproved")  # ylläpitäjän hyväksymät kuvat: {tiedostonimi: alt-teksti}
-    ILLUS[:] = [dict(x, alt=appr.get(x["file"], x["alt"])) for x in meta.get("items") or []
-                if os.path.exists(os.path.join(PHOTO_DIR, f"illu-{x['n']}-169.jpg")) and (appr is None or x["file"] in appr)]
+    appr = CFG.get("illuApproved") or {}  # ylläpitäjän hyväksymät kuvat: {tiedostonimi: {"alt", "teams"}}
+    ILLUS[:] = [dict(x, alt=appr[x["file"]]["alt"], teams=appr[x["file"]].get("teams") or []) for x in meta.get("items") or []
+                if os.path.exists(os.path.join(PHOTO_DIR, f"illu-{x['n']}-169.jpg")) and x["file"] in appr]
 
 
-def illu_for(seed, key=None):
-    pool = [x for x in ILLUS if not key or x["key"] == key] or ILLUS
+def illu_for(seed, teams):
+    """Kuvituskuva vain, jos kuvassa näkyy jutun joukkue (esim. Oilers-kuva vain Oilers-juttuihin)."""
+    want = {t for t in (teams or []) if t}
+    pool = [x for x in ILLUS if want & set(x.get("teams") or [])]
     if not pool:
         return None
     import hashlib
@@ -1986,6 +1990,8 @@ def build_site(data):
         shutil.rmtree(OUT)
     shutil.copytree(WEB, OUT)
     try:
+        TEAM_OF.update({f[0]: f[1] for f in data["finns"] + data["finnGoalies"]})
+        SLUG_TEAM.update({tslug(t): t for t in TEAMS})
         publish_photos(data.get("finnSlugs") or {})
     except Exception as e:
         log("kuvien julkaisu epäonnistui", e)
@@ -2305,7 +2311,7 @@ def build_site(data):
                      f"<span class='tm'>{tbadge(e['home'], 'mini')}{esc(tname(e['home']))}</span>{res}</div>"
                      + ("<div class='fins2'>Tulos, maalit ja maalikooste ottelusivulla →</div>" if e.get("slug") else ""))
             rows.append(f"<li class='frow'><a href='/ottelut/{e['slug']}.html'>{inner}</a></li>" if e.get("slug") else f"<li class='frow'>{inner}</li>")
-        eill = illu_for(ev["slug"], "areena")
+        eill = illu_for(ev["slug"], ev.get("teams") or [])
         body_e = f"<h1>{esc(ev['h1'])}</h1>{illu_figure(eill)}<p class='lead'>{esc(ev['lead'])}</p>"
         if rows:
             body_e += (f"<h2>Ottelu{'t' if len(rows) > 1 else ''}</h2><ul class='rows'>{''.join(rows)}</ul>"
@@ -2581,7 +2587,7 @@ def build_day_pages(data, arch_days, urls):
                 kjl["@graph"][0]["image"] = photo_ld(kstar)
             elif kog:
                 kjl["@graph"][0]["image"] = CFG["baseUrl"].rstrip("/") + kog
-            kill = None if (kstar and kstar in PHOTOS) else illu_for("kooste-" + d)
+            kill = None if (kstar and kstar in PHOTOS) else illu_for("kooste-" + d, [hp[2]["team"]] if hp else [])
             if kill and kill.get("base"):
                 kog = f"{kill['base']}-169.jpg"
                 kjl["@graph"][0]["image"] = illu_ld(kill)
@@ -3951,7 +3957,12 @@ def build_news(data, arch_days, urls):
         star = next((n for n in sorted(data.get("finnSlugs") or {}, key=len, reverse=True) if n in a["title"] and (n in PHOTOS or star_og(data, n))), None)
         if a["type"] == "ennakko" and not star:
             star = next((n for n in sorted(PHOTOS, key=len, reverse=True) if n in a.get("html", "")), None)
-        ill = None if (star and star in PHOTOS) else illu_for(a["id"])
+        ateams = [SLUG_TEAM.get(t, t) for t in re.findall(r"/joukkueet/([a-z-]+)/", a.get("html", ""))]
+        if star and TEAM_OF.get(star):
+            ateams = [TEAM_OF[star]]
+        elif not ateams:
+            ateams = [TEAM_OF[n] for n in sorted(TEAM_OF, key=lambda n: a.get("html", "").find(n)) if n in a.get("html", "")][:1]
+        ill = None if (star and star in PHOTOS) else illu_for(a["id"], ateams)
         aog = (photo_og(star) if star else None) or (f"{ill['base']}-169.jpg" if ill and ill.get("base") else None) or (star_og(data, star) if star else None)
         fig = photo_figure(star) if (star and star in PHOTOS) else illu_figure(ill)
         body = (f"<p class='kdate'>{esc(TYPE_FI.get(a['type'], 'Uutinen'))} · Julkaistu {esc(fi_date(pub.date().isoformat()))} klo {pub:%H.%M}</p>"
