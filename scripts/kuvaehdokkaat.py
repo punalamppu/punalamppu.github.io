@@ -61,7 +61,7 @@ def commons(query, limit, team_tags):
 def openverse(query, limit, tags):
     """Openverse (WordPress): vapaasti lisensoidut kuvat mm. Flickristä. Vain kaupallisen käytön sallivat lisenssit."""
     from urllib.parse import quote
-    res = jget("https://api.openverse.org/v1/images/?page_size=40&license=by,by-sa,cc0,pdm&q=" + quote(query))
+    res = jget("https://api.openverse.org/v1/images/?page_size=20&license=by,by-sa,cc0,pdm&q=" + quote(query))
     out = []
     for r in res.get("results") or []:
         w, h = r.get("width") or 0, r.get("height") or 0
@@ -83,6 +83,8 @@ def main():
     for it in lst:
         if "openverse" in it:
             try:
+                import time
+                time.sleep(4)
                 exp += openverse(it["openverse"], it.get("limit", 8), it.get("tags", []))
             except Exception as e:
                 print("openverse epäonnistui", it["openverse"], e)
