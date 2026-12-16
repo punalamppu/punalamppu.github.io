@@ -1007,6 +1007,10 @@ def collect():
     except Exception as e:
         log("profiilit epäonnistuivat", e)
     try:
+        fetch_photos([(f[0], FINN_PID.get(f[0])) for f in finns + fgk], hel_today)
+    except Exception as e:
+        log("pelaajakuvat epäonnistuivat", e)
+    try:
         MP.update(fetch_moneypuck(sid, [FINN_PID.get(f[0]) for f in finns + fgk], now))
     except Exception as e:
         log("MoneyPuck epäonnistui", e)
@@ -1117,6 +1121,142 @@ def collect():
         "sources": [{"name": "NHL.com (julkiset tulos- ja tilastotiedot)", "url": "https://www.nhl.com/"}]
                    + ([{"name": "MoneyPuck.com (edistyneet tilastot pelaajasivuilla)", "url": "https://moneypuck.com/"}] if MP.get("skaters") or MP.get("goalies") else []),
     }
+
+
+# ---------------------------------------------------------------- pelaajakuvat (Wikimedia Commons, vapaat lisenssit)
+PHOTOS = {}  # nimi -> {"base": "/kuvat/<slug>", "sizes": {"169": (w, h), ...}, "credit": ..., "license": ..., "licurl": ..., "page": ...}
+OG_SIZES = {}  # og-polku -> (leveys, korkeus)
+PHOTO_DIR = os.path.join(DATA, "photos")
+FREE_LIC = re.compile(r"^(CC0|CC[ -]?BY(-SA)?( \d\.\d)?|Public domain|PD\b)", re.I)
+PHOTO_CROPS = {"169": (1200, 675), "43": (1200, 900), "11": (1200, 1200)}
+
+
+def _plain(html_):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", html_ or ""))).strip()
+
+
+def _get_bytes(url):
+    req = urllib.request.Request(url, headers={"User-Agent": CFG["userAgent"]})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return r.read()
+
+
+def _crop(im, w, h):
+    """Rajaa kuvan kuvasuhteeseen w:h. Vaakasuunnassa keskeltä, pystysuunnassa yläosaa painottaen (kasvot)."""
+    sw, sh = im.size
+    if sw / sh > w / h:
+        nw = int(sh * w / h)
+        x = (sw - nw) // 2
+        box = (x, 0, x + nw, sh)
+    else:
+        nh = int(sw * h / w)
+        y = int((sh - nh) * 0.22)
+        box = (0, y, sw, y + nh)
+    c = im.crop(box)
+    if c.size[0] < w:
+        return None  # ei suurenneta: Discover vaatii aidosti vähintään 1200 px leveän kuvan
+    return c.resize((w, h), Image.LANCZOS)
+
+
+def fetch_photos(names_pids, today):
+    """Hakee pelaajan kuvan Wikidatasta (NHL-pelaajatunnus P3522 -> kuva P18) ja Commonsista.
+    Vain vapaat lisenssit (CC0, CC BY, CC BY-SA, public domain). Kuvat ja tekijätiedot talletetaan data/photos-kansioon."""
+    meta_path = os.path.join(DATA, "photos.json")
+    meta = load_json(meta_path, {})
+    os.makedirs(PHOTO_DIR, exist_ok=True)
+    changed = False
+    budget = 25  # uusia hakuja yhdessä ajossa
+    for name, pid in names_pids:
+        if not pid:
+            continue
+        k = str(pid)
+        m = meta.get(k) or {}
+        age = (today - dt.date.fromisoformat(m["checked"])).days if m.get("checked") else 999
+        if (m.get("file") and age < 30) or (not m.get("file") and age < 7) or FIXTURES or not Image or budget <= 0:
+            continue
+        budget -= 1
+        m = {"checked": today.isoformat()}
+        try:
+            q = get(f"https://www.wikidata.org/w/api.php?action=query&list=search&srsearch=haswbstatement:P3522={pid}&format=json")
+            hits = ((q or {}).get("query") or {}).get("search") or []
+            if hits:
+                qid = hits[0]["title"]
+                cl = get(f"https://www.wikidata.org/w/api.php?action=wbgetclaims&entity={qid}&property=P18&format=json") or {}
+                p18 = (cl.get("claims") or {}).get("P18") or []
+                fn = ((p18[0].get("mainsnak") or {}).get("datavalue") or {}).get("value") if p18 else None
+                if fn:
+                    from urllib.parse import quote
+                    ii = get("https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata"
+                             f"&iiurlwidth=2000&format=json&titles=File:{quote(fn)}") or {}
+                    info = (list(((ii.get("query") or {}).get("pages") or {}).values()) or [{}])[0].get("imageinfo") or [{}]
+                    info = info[0]
+                    em = info.get("extmetadata") or {}
+                    lic = _plain((em.get("LicenseShortName") or {}).get("value"))
+                    if info.get("width", 0) >= 1200 and FREE_LIC.match(lic or ""):
+                        raw = _get_bytes(info.get("thumburl") or info["url"])
+                        im = Image.open(io.BytesIO(raw)).convert("RGB")
+                        sizes = {}
+                        for key, (w, h) in PHOTO_CROPS.items():
+                            c = _crop(im, w, h)
+                            if c is not None:
+                                c.save(os.path.join(PHOTO_DIR, f"{pid}-{key}.jpg"), "JPEG", quality=82, optimize=True, progressive=True)
+                                sizes[key] = [w, h]
+                        if "169" in sizes:
+                            m.update(file=fn, sizes=sizes, license=lic, licurl=_plain((em.get("LicenseUrl") or {}).get("value")),
+                                     artist=_plain((em.get("Artist") or {}).get("value"))[:120] or "tuntematon",
+                                     page=info.get("descriptionurl") or f"https://commons.wikimedia.org/wiki/File:{quote(fn)}",
+                                     date=_plain((em.get("DateTimeOriginal") or {}).get("value"))[:10])
+                    else:
+                        m["skip"] = f"lisenssi {lic or '?'} / leveys {info.get('width')}"
+        except Exception as e:
+            log("pelaajakuva epäonnistui", name, e)
+        meta[k] = m
+        changed = True
+    if changed:
+        save_json(meta_path, meta)
+    for name, pid in names_pids:
+        m = meta.get(str(pid)) or {}
+        if m.get("file") and os.path.exists(os.path.join(PHOTO_DIR, f"{pid}-169.jpg")):
+            PHOTOS[name] = dict(m, pid=pid)
+
+
+def publish_photos(slugs):
+    """Kopioi kuvat sivustolle /kuvat/<pelaaja>-<suhde>.jpg."""
+    os.makedirs(os.path.join(OUT, "kuvat"), exist_ok=True)
+    for name, m in PHOTOS.items():
+        sl = slugs.get(name)
+        if not sl:
+            continue
+        for key in m["sizes"]:
+            shutil.copyfile(os.path.join(PHOTO_DIR, f"{m['pid']}-{key}.jpg"), os.path.join(OUT, "kuvat", f"{sl}-{key}.jpg"))
+        m["base"] = f"/kuvat/{sl}"
+        OG_SIZES[f"/kuvat/{sl}-169.jpg"] = tuple(m["sizes"]["169"])
+
+
+def photo_og(name):
+    m = PHOTOS.get(name)
+    return f"{m['base']}-169.jpg" if m and m.get("base") else None
+
+
+def photo_ld(name):
+    """NewsArticle.image: kaikki saatavilla olevat kuvasuhteet (Discover suosittelee 16:9, 4:3 ja 1:1)."""
+    m = PHOTOS.get(name)
+    if not m or not m.get("base"):
+        return None
+    base = CFG["baseUrl"].rstrip("/")
+    return [base + f"{m['base']}-{k}.jpg" for k in ("169", "43", "11") if k in m["sizes"]]
+
+
+def photo_figure(name, alt=None, eager=True):
+    """Jutun pääkuva kuvateksteineen. Ilman vapaata kuvaa käytetään pelaajan tilastokorttia."""
+    m = PHOTOS.get(name)
+    if m and m.get("base"):
+        lic = f"<a href='{esc(m['licurl'])}' rel='noopener license'>{esc(m['license'])}</a>" if m.get("licurl") else esc(m["license"])
+        yr = f" ({m['date'][:4]})" if m.get("date", "")[:4].isdigit() else ""
+        return (f"<figure class='artimg'><img src='{m['base']}-169.jpg' width='1200' height='675' alt='{esc(alt or name)}'"
+                f"{'' if eager else ' loading=lazy'} decoding='async' fetchpriority='high'>"
+                f"<figcaption>{esc(name)}{esc(yr)}. Kuva: {esc(m['artist'])} / <a href='{esc(m['page'])}' rel='noopener'>Wikimedia Commons</a>, {lic}.</figcaption></figure>")
+    return ""
 
 
 # ---------------------------------------------------------------- sivut
@@ -1358,8 +1498,8 @@ def page(title, desc, path, body, jsonld=None, og=None):
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{base}{path}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="{ogtype}">{artmeta}<meta property="og:url" content="{base}{path}"><meta property="og:locale" content="fi_FI">
-<meta property="og:image" content="{base}{og or '/og.png'}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico?v=2" sizes="any"><link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="/favicon-48.png?v=2" sizes="48x48" type="image/png"><link rel="icon" href="/favicon-96.png?v=2" sizes="96x96" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2"><link rel="manifest" href="/manifest.webmanifest"><link rel="alternate" type="application/rss+xml" title="Punalamppu – suomalaiset yön NHL-kierroksella" href="/rss.xml"><meta name="theme-color" content="#07090C"><meta name="robots" content="max-image-preview:large"><link rel="stylesheet" href="/static.css?v=4"><script>try{{var t=localStorage.getItem("pl-theme");if(t)document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script><link rel="stylesheet" href="/theme.css?v=6">{ld}</head>
+<meta property="og:image" content="{base}{og or '/og.png'}"><meta property="og:image:width" content="{OG_SIZES.get(og, (1200, 630))[0]}"><meta property="og:image:height" content="{OG_SIZES.get(og, (1200, 630))[1]}"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any"><link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="/favicon-48.png?v=2" sizes="48x48" type="image/png"><link rel="icon" href="/favicon-96.png?v=2" sizes="96x96" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2"><link rel="manifest" href="/manifest.webmanifest"><link rel="alternate" type="application/rss+xml" title="Punalamppu – suomalaiset yön NHL-kierroksella" href="/rss.xml"><meta name="theme-color" content="#07090C"><meta name="robots" content="max-image-preview:large"><link rel="stylesheet" href="/static.css?v=4"><script>try{{var t=localStorage.getItem("pl-theme");if(t)document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script><link rel="stylesheet" href="/theme.css?v=7">{ld}</head>
 <body><div class="wrap">{site_header(path)}
 <main>{boxify(body)}{share_bottom}</main>{footer()}</div><script data-goatcounter="https://punalamppu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{{}}))</script></body></html>"""
 
@@ -1673,6 +1813,10 @@ def build_site(data):
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(WEB, OUT)
+    try:
+        publish_photos(data.get("finnSlugs") or {})
+    except Exception as e:
+        log("kuvien julkaisu epäonnistui", e)
     base = CFG["baseUrl"].rstrip("/")
     slugs = data["finnSlugs"]
     urls = ["/", "/ottelut/", "/suomalaiset/", "/tietoa.html", "/tietosuoja.html", "/yhteys.html"]
@@ -1759,7 +1903,10 @@ def build_site(data):
         name, t, pos, gp, g_, a_, p_ = f
         path = f"/suomalaiset/{slugs[name]}.html"
         title, desc_p, body, jl = render_player(name, t, pos, f, False, data, gd, slugs)
-        ogp = player_og(slugs[name], name, t, {"P": "puolustaja", "H": "hyökkääjä"}.get(pos, pos), [("Ottelut", gp), ("Maalit", g_), ("Syötöt", a_), ("Pisteet", p_)], gd)
+        body = body.replace("<p class='lead'>", photo_figure(name) + "<p class='lead'>", 1)
+        if photo_ld(name):
+            jl["@graph"][0]["image"] = photo_ld(name)
+        ogp = photo_og(name) or player_og(slugs[name], name, t, {"P": "puolustaja", "H": "hyökkääjä"}.get(pos, pos), [("Ottelut", gp), ("Maalit", g_), ("Syötöt", a_), ("Pisteet", p_)], gd)
         open(os.path.join(OUT, path.lstrip("/")), "w", encoding="utf-8").write(page(title, desc_p, path, body, jl, ogp))
         urls.append(path)
         rows.append(f"<tr><td><a href='{path}'>{esc(name)}</a></td><td>{esc(t)}</td><td>{gp}</td><td>{g_}</td><td>{a_}</td><td><b>{p_}</b></td></tr>")
@@ -1767,7 +1914,10 @@ def build_site(data):
         name, t = f[0], f[1]
         path = f"/suomalaiset/{slugs[name]}.html"
         title, desc_p, body, jl = render_player(name, t, "MV", f, True, data, gd, slugs)
-        ogp = player_og(slugs[name], name, t, "maalivahti", [("Ottelut", f[2]), ("V–H–JA", f"{f[3]}–{f[4]}–{f[5]}"), ("TO%", f[6]), ("PMK", f[7])], gd)
+        body = body.replace("<p class='lead'>", photo_figure(name) + "<p class='lead'>", 1)
+        if photo_ld(name):
+            jl["@graph"][0]["image"] = photo_ld(name)
+        ogp = photo_og(name) or player_og(slugs[name], name, t, "maalivahti", [("Ottelut", f[2]), ("V–H–JA", f"{f[3]}–{f[4]}–{f[5]}"), ("TO%", f[6]), ("PMK", f[7])], gd)
         open(os.path.join(OUT, path.lstrip("/")), "w", encoding="utf-8").write(page(title, desc_p, path, body, jl, ogp))
         urls.append(path)
     open(os.path.join(OUT, "suomalaiset", "index.html"), "w", encoding="utf-8").write(page(
@@ -2251,9 +2401,14 @@ def build_day_pages(data, arch_days, urls):
                  "mainEntityOfPage": CFG["baseUrl"].rstrip("/") + f"/koosteet/{d}/", "image": CFG["baseUrl"].rstrip("/") + "/og.png"},
                 crumbs([("Punalamppu", "/"), ("Koosteet", "/koosteet/"), (nice, f"/koosteet/{d}/")])]}
             hp = headline_pick(gl)
-            kog = star_og(data, hp[2]["name"]) if hp else None
-            if kog:
+            kstar = hp[2]["name"] if hp else None
+            kog = (photo_og(kstar) or star_og(data, kstar)) if kstar else None
+            if kstar and photo_ld(kstar):
+                kjl["@graph"][0]["image"] = photo_ld(kstar)
+            elif kog:
                 kjl["@graph"][0]["image"] = CFG["baseUrl"].rstrip("/") + kog
+            if kstar and kstar in PHOTOS:
+                kbody = kbody.replace("</p><nav class='daynav'>", "</p>" + photo_figure(kstar) + "<nav class='daynav'>", 1)
             write_page(f"/koosteet/{d}/", f"{htitle} – suomalaiset NHL:ssä {nice} | {CFG['siteName']}" if htitle != f"Suomalaiset yön NHL-kierroksella {nice}" else f"{htitle} | {CFG['siteName']}", kdesc, kbody, kjl, og=kog, urls=urls)
             KOOSTEET.append((d, nice, htitle, alead))
             FEED[-1]["title"] = htitle
@@ -3614,10 +3769,14 @@ def build_news(data, arch_days, urls):
     for a in arts:
         url = _art_slug(a)
         pub = dt.datetime.fromisoformat(a["published"])
-        aog = next((star_og(data, n) for n in sorted(data.get("finnSlugs") or {}, key=len, reverse=True) if n in a["title"] and star_og(data, n)), None)
+        star = next((n for n in sorted(data.get("finnSlugs") or {}, key=len, reverse=True) if n in a["title"] and (n in PHOTOS or star_og(data, n))), None)
+        if a["type"] == "ennakko" and not star:
+            star = next((n for n in sorted(PHOTOS, key=len, reverse=True) if n in a.get("html", "")), None)
+        aog = (photo_og(star) or star_og(data, star)) if star else None
+        fig = photo_figure(star) if star else ""
         body = (f"<p class='kdate'>{esc(TYPE_FI.get(a['type'], 'Uutinen'))} · Julkaistu {esc(fi_date(pub.date().isoformat()))} klo {pub:%H.%M}</p>"
                 f"<h1>{esc(a['title'])}</h1><p class='byline'>Punalamppu · Automaattinen uutinen NHL:n tilastoista · tekoälyn avulla tehty, ihmisen tarkastamat tekstipohjat</p>"
-                f"<div class='art'>{a['html']}</div>"
+                f"{fig}<div class='art'>{a['html']}</div>"
                 "<h2>Lähteet ja tekotapa</h2><p class='small'>Uutinen perustuu NHL:n virallisiin tilastoihin ja kokoonpanotietoihin (NHL.com). "
                 "Se on tuotettu automaattisesti tekoälyn avulla laaditulla ohjelmalla, joka kirjoittaa tekstin suoraan tilastoista. "
                 "Ylläpitäjä tarkastaa tekstipohjat ja säännöt aina, kun niitä muutetaan. Yksittäisiä uutisia ei tarkasteta ennen julkaisua. "
@@ -3628,7 +3787,7 @@ def build_news(data, arch_days, urls):
             {"@type": "NewsArticle", "headline": a["title"][:110], "datePublished": a["published"], "dateModified": a["published"] if a.get("frozen") else now.isoformat(timespec="minutes"),
              "inLanguage": "fi", "description": a["lead"][:300], "author": {"@type": "Organization", "name": CFG["siteName"], "url": CFG["baseUrl"]},
              "publisher": {"@type": "Organization", "name": CFG["siteName"], "logo": {"@type": "ImageObject", "url": base + "/icon-512.png"}},
-             "mainEntityOfPage": base + url, "image": base + (aog or "/og.png")},
+             "mainEntityOfPage": base + url, "image": (photo_ld(star) if star else None) or [base + (aog or "/og.png")]},
             crumbs([("Punalamppu", "/"), ("Uutiset", "/uutiset/"), (a["title"][:60], url)])]}
         write_page(url, f"{a['title']} | {CFG['siteName']}", a["lead"][:300], body, jl, og=aog, urls=urls)
     # hakemisto: uutiset ja koosteet yhdessä

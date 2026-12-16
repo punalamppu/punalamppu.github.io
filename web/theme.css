@@ -255,3 +255,9 @@ html.mm-open{overflow:hidden}
 header.top>.hdr-btns{order:2;margin-left:auto}
 @media(min-width:760px){header.top>.hdr-btns{order:3;margin-left:0}}
 .hdr-btns .themebtn{width:42px;height:42px;border-radius:10px}
+
+/* ---- jutun pääkuva (v7) ---- */
+.artimg{margin:14px 0 18px;padding:0}
+.artimg img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:var(--panel2)}
+.artimg figcaption{margin-top:7px;font-size:12.5px;line-height:1.4;color:var(--mute)}
+.artimg figcaption a{color:var(--mute);text-decoration:underline;text-underline-offset:2px}
