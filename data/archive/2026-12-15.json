@@ -1,0 +1,427 @@
+{
+ "gameDate": "2026-12-15",
+ "games": {
+  "2026020539": {
+   "id": 2026020539,
+   "away": "NYR",
+   "home": "NJD",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-12-16T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "05:11",
+     "team": "NJD",
+     "who": "Declan Chisholm",
+     "tag": "",
+     "ast": [
+      "B. Dillon",
+      "E. Rodrigues"
+     ],
+     "fin": false,
+     "clip": "6409765966112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "06:12",
+     "team": "NJD",
+     "who": "Arseny Gritsyuk",
+     "tag": "",
+     "ast": [
+      "L. Evangelista"
+     ],
+     "fin": false,
+     "clip": "6409765403112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "04:26",
+     "team": "NYR",
+     "who": "Alexis Lafrenière",
+     "tag": "",
+     "ast": [
+      "M. Zibanejad",
+      "V. Tarasenko"
+     ],
+     "fin": false,
+     "clip": "6409772301112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "12:14",
+     "team": "NYR",
+     "who": "Tye Kartye",
+     "tag": "",
+     "ast": [
+      "W. Cuylle",
+      "V. Gavrikov"
+     ],
+     "fin": false,
+     "clip": "6409773106112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "19:47",
+     "team": "NYR",
+     "who": "Mika Zibanejad",
+     "tag": "",
+     "ast": [
+      "A. Lafrenière",
+      "A. Fox"
+     ],
+     "fin": false,
+     "clip": "6409773074112",
+     "gtd": 11
+    }
+   ],
+   "goalies": "Joonas Korpisalo (NYR) 19 torjuntaa · Connor Hellebuyck (NJD) 28 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "M. Zibanejad",
+     "team": "NYR",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Connor Hellebuyck",
+     "team": "NJD",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.903
+    },
+    {
+     "star": 3,
+     "name": "T. Kartye",
+     "team": "NYR",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Prudential Center",
+   "finStats": [
+    {
+     "name": "Joonas Korpisalo",
+     "team": "NYR",
+     "opp": "NJD",
+     "pos": "MV",
+     "saves": 19,
+     "shots": 21,
+     "dec": "W",
+     "toi": "59:46"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Joonas Korpisalo (NYR) 19 torjuntaa · Connor Hellebuyck (NJD) 28 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "M. Zibanejad",
+      "team": "NYR",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Connor Hellebuyck",
+      "team": "NJD",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.903
+     },
+     {
+      "star": 3,
+      "name": "T. Kartye",
+      "team": "NYR",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Prudential Center",
+    "finStats": [
+     {
+      "name": "Joonas Korpisalo",
+      "team": "NYR",
+      "opp": "NJD",
+      "pos": "MV",
+      "saves": 19,
+      "shots": 21,
+      "dec": "W",
+      "toi": "59:46"
+     }
+    ]
+   }
+  },
+  "2026020541": {
+   "id": 2026020541,
+   "away": "CAR",
+   "home": "CBJ",
+   "awayScore": 8,
+   "homeScore": 2,
+   "start": "2026-12-16T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:11",
+     "team": "CAR",
+     "who": "Jackson Blake",
+     "tag": "",
+     "ast": [
+      "L. Stankoven",
+      "J. Chatfield"
+     ],
+     "fin": false,
+     "clip": "6409765682112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "07:02",
+     "team": "CAR",
+     "who": "Nikolaj Ehlers",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409767143112",
+     "gtd": 7
+    },
+    {
+     "p": "1",
+     "t": "08:31",
+     "team": "CBJ",
+     "who": "Damon Severson",
+     "tag": "",
+     "ast": [
+      "V. Nichushkin",
+      "D. Voronkov"
+     ],
+     "fin": false,
+     "clip": "6409766197112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "08:53",
+     "team": "CAR",
+     "who": "Jaccob Slavin",
+     "tag": "",
+     "ast": [
+      "E. Robinson",
+      "J. Martinook"
+     ],
+     "fin": false,
+     "clip": "6409765523112",
+     "gtd": 3
+    },
+    {
+     "p": "1",
+     "t": "16:04",
+     "team": "CAR",
+     "who": "Logan Stankoven",
+     "tag": "",
+     "ast": [
+      "J. Blake"
+     ],
+     "fin": false,
+     "clip": "6409766420112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "17:57",
+     "team": "CBJ",
+     "who": "Luca Del Bel Belluz",
+     "tag": "",
+     "ast": [
+      "I. Lundestrom",
+      "D. Mateychuk"
+     ],
+     "fin": false,
+     "clip": "6409768082112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "02:53",
+     "team": "CAR",
+     "who": "K'Andre Miller",
+     "tag": "",
+     "ast": [
+      "L. Stankoven",
+      "J. Blake"
+     ],
+     "fin": false,
+     "clip": "6409768996112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "11:53",
+     "team": "CAR",
+     "who": "Seth Jarvis",
+     "tag": "",
+     "ast": [
+      "Taylor Hall",
+      "A. Nikishin"
+     ],
+     "fin": false,
+     "clip": "6409769324112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "00:58",
+     "team": "CAR",
+     "who": "Sebastian Aho",
+     "tag": "",
+     "ast": [],
+     "fin": true,
+     "clip": "6409771323112",
+     "gtd": 18
+    },
+    {
+     "p": "3",
+     "t": "19:03",
+     "team": "CAR",
+     "who": "Jackson Blake",
+     "tag": "",
+     "ast": [
+      "Taylor Hall",
+      "L. Stankoven"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 14
+    }
+   ],
+   "goalies": "Pjotr Kotšetkov (CAR) 14 torjuntaa · Jet Greaves (CBJ) 9 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Blake",
+     "team": "CAR",
+     "pos": "R",
+     "goals": 2,
+     "assists": 2,
+     "points": 4,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Slavin",
+     "team": "CAR",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "L. Stankoven",
+     "team": "CAR",
+     "pos": "C",
+     "goals": 1,
+     "assists": 3,
+     "points": 4,
+     "svp": null
+    }
+   ],
+   "venue": "Nationwide Arena",
+   "finStats": [
+    {
+     "name": "Sebastian Aho",
+     "team": "CAR",
+     "opp": "CBJ",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": -1,
+     "sog": 4,
+     "toi": "17:41"
+    }
+   ],
+   "note": "Suomalaiset: Aho 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Pjotr Kotšetkov (CAR) 14 torjuntaa · Jet Greaves (CBJ) 9 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Blake",
+      "team": "CAR",
+      "pos": "R",
+      "goals": 2,
+      "assists": 2,
+      "points": 4,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Slavin",
+      "team": "CAR",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "L. Stankoven",
+      "team": "CAR",
+      "pos": "C",
+      "goals": 1,
+      "assists": 3,
+      "points": 4,
+      "svp": null
+     }
+    ],
+    "venue": "Nationwide Arena",
+    "finStats": [
+     {
+      "name": "Sebastian Aho",
+      "team": "CAR",
+      "opp": "CBJ",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": -1,
+      "sog": 4,
+      "toi": "17:41"
+     }
+    ]
+   }
+  }
+ }
+}
