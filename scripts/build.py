@@ -1159,7 +1159,7 @@ def _crop(im, w, h):
     return c.resize((w, h), Image.LANCZOS)
 
 
-PHOTO_VER = 2  # versio 2: vain kuvat, joissa pelaaja on nykyisen seuransa asussa
+PHOTO_VER = 3  # versio 2: vain kuvat, joissa pelaaja on nykyisen seuransa asussa
 
 
 def _season_of(datestr):
@@ -1175,6 +1175,20 @@ def _season_of(datestr):
 def _current_team_seasons(pr, team_full):
     return {x.get("season") for x in pr.get("seasonTotals") or []
             if (L(x.get("teamName")) or "").lower() == team_full.lower() and (x.get("gamesPlayed") or 0) > 0}
+
+
+def _fold(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", t or "") if not unicodedata.combining(c)).lower()
+
+
+def _subject_ok(cand, name):
+    """Pelaajan sukunimen pitää olla kuvan nimessä tai kuvauksessa (ei valmentaja- tai vastustajakuvia), eikä tiedosto saa olla nimikirjoitus tai logo."""
+    title = _fold(cand.get("title", ""))
+    if re.search(r"signature|autograph|nimikirjoitus|logo|\.svg$|\.png$", title):
+        return False
+    sur = _fold(name.split()[-1])
+    return sur in title or sur in _fold(cand.get("desc", ""))
 
 
 def _team_ok(cand, team_abbr, team_full, seasons):
@@ -1249,7 +1263,8 @@ def fetch_photos(players, today):
                     cand = {"title": pg.get("title", ""), "desc": _plain((em.get("ImageDescription") or {}).get("value")),
                             "cats": " ".join(c.get("title", "") for c in pg.get("categories") or []),
                             "date": _plain((em.get("DateTimeOriginal") or {}).get("value"))[:10], "lic": lic, "info": info, "em": em}
-                    if info.get("width", 0) >= 1200 and FREE_LIC.match(lic or "") and _team_ok(cand, team_abbr, team_full, seasons):
+                    if (info.get("width", 0) >= 1200 and FREE_LIC.match(lic or "") and _subject_ok(cand, name)
+                            and _team_ok(cand, team_abbr, team_full, seasons)):
                         cands.append(cand)
             cands.sort(key=lambda c: c["date"] or "", reverse=True)
             for cand in cands[:3]:
