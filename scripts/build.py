@@ -1007,7 +1007,7 @@ def collect():
     except Exception as e:
         log("profiilit epäonnistuivat", e)
     try:
-        fetch_photos([(f[0], FINN_PID.get(f[0])) for f in finns + fgk], hel_today)
+        fetch_photos([(f[0], FINN_PID.get(f[0]), f[1]) for f in finns + fgk], hel_today)
         fetch_illustrations(hel_today)
     except Exception as e:
         log("pelaajakuvat epäonnistuivat", e)
@@ -1159,65 +1159,128 @@ def _crop(im, w, h):
     return c.resize((w, h), Image.LANCZOS)
 
 
-def fetch_photos(names_pids, today):
-    """Hakee pelaajan kuvan Wikidatasta (NHL-pelaajatunnus P3522 -> kuva P18) ja Commonsista.
-    Vain vapaat lisenssit (CC0, CC BY, CC BY-SA, public domain). Kuvat ja tekijätiedot talletetaan data/photos-kansioon."""
+PHOTO_VER = 2  # versio 2: vain kuvat, joissa pelaaja on nykyisen seuransa asussa
+
+
+def _season_of(datestr):
+    """Kuvan päivämäärästä NHL-kausi (syyskuusta alkaen), esim. 2025-11-03 -> 20252026."""
+    m = re.match(r"(\d{4})-(\d\d)", datestr or "")
+    if not m:
+        return None
+    y, mo = int(m.group(1)), int(m.group(2))
+    y0 = y if mo >= 9 else y - 1
+    return y0 * 10000 + y0 + 1
+
+
+def _current_team_seasons(pr, team_full):
+    return {x.get("season") for x in pr.get("seasonTotals") or []
+            if (L(x.get("teamName")) or "").lower() == team_full.lower() and (x.get("gamesPlayed") or 0) > 0}
+
+
+def _team_ok(cand, team_abbr, team_full, seasons):
+    """Hyväksytään kuva vain, jos pelaaja on siinä nykyisen seuransa asussa.
+    1) Kuvan päivämäärä osuu kauteen, jonka hän pelasi nykyisessä seurassaan, eikä kuvaus kerro maajoukkueesta tai juniorista, tai
+    2) päivämäärää ei ole, mutta kuvaus mainitsee nykyisen seuran eikä yhtään muuta NHL-joukkuetta."""
+    txt = " ".join([cand.get("title", ""), cand.get("desc", ""), cand.get("cats", "")]).lower()
+    if re.search(r"national team|maajoukkue|world championship|olympi|world junior|u20|u18|youth|junior|prospect|dev(elopment)? camp|draft|ahl|american hockey league", txt):
+        return False
+    nick = TEAMS.get(team_abbr, ("", ""))[1].lower()
+    others = [v[0].lower() for k, v in TEAMS.items() if k != team_abbr]
+    mentions_own = team_full.lower() in txt or (nick and re.search(rf"\b{re.escape(nick)}\b", txt))
+    mentions_other = any(o in txt for o in others)
+    se = _season_of(cand.get("date"))
+    if se:
+        return se in seasons and (mentions_own or not mentions_other)
+    return bool(mentions_own) and not mentions_other
+
+
+def fetch_photos(players, today):
+    """Hakee pelaajan kuvan Wikimedia Commonsista (Wikidata: NHL-tunnus P3522 -> pääkuva P18 ja Commons-luokka P373).
+    Vain vapaat lisenssit, vähintään 1200 px leveät, ja pelaaja nykyisen seuransa asussa (ks. _team_ok).
+    Kuvat ja tekijätiedot talletetaan data/photos-kansioon."""
+    from urllib.parse import quote
     meta_path = os.path.join(DATA, "photos.json")
     meta = load_json(meta_path, {})
     os.makedirs(PHOTO_DIR, exist_ok=True)
     changed = False
-    budget = 70  # uusia hakuja yhdessä ajossa
-    for name, pid in names_pids:
+    budget = 70
+    for name, pid, team_abbr in players:
         if not pid:
             continue
         k = str(pid)
         m = meta.get(k) or {}
         age = (today - dt.date.fromisoformat(m["checked"])).days if m.get("checked") else 999
-        if (m.get("file") and age < 30) or (not m.get("file") and age < 7) or FIXTURES or not Image or budget <= 0:
+        fresh = m.get("v") == PHOTO_VER and m.get("team") == team_abbr
+        if (fresh and m.get("file") and age < 30) or (fresh and not m.get("file") and age < 7) or FIXTURES or not Image or budget <= 0:
             continue
         budget -= 1
-        m = {"checked": today.isoformat()}
+        team_full = tname(team_abbr) if team_abbr else ""
+        seasons = _current_team_seasons(PROFILES.get(pid) or {}, team_full)
+        m = {"checked": today.isoformat(), "v": PHOTO_VER, "team": team_abbr}
         try:
+            if not team_full or not seasons:
+                raise ValueError("ei nykyistä seuraa tai kausitietoja")
             q = get(f"https://www.wikidata.org/w/api.php?action=query&list=search&srsearch=haswbstatement:P3522={pid}&format=json")
             hits = ((q or {}).get("query") or {}).get("search") or []
+            titles = []
             if hits:
                 qid = hits[0]["title"]
-                cl = get(f"https://www.wikidata.org/w/api.php?action=wbgetclaims&entity={qid}&property=P18&format=json") or {}
-                p18 = (cl.get("claims") or {}).get("P18") or []
-                fn = ((p18[0].get("mainsnak") or {}).get("datavalue") or {}).get("value") if p18 else None
-                if fn:
-                    from urllib.parse import quote
-                    ii = get("https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata"
-                             f"&iiurlwidth=2000&format=json&titles=File:{quote(fn)}") or {}
-                    info = (list(((ii.get("query") or {}).get("pages") or {}).values()) or [{}])[0].get("imageinfo") or [{}]
-                    info = info[0]
+                for prop in ("P18", "P373"):
+                    cl = get(f"https://www.wikidata.org/w/api.php?action=wbgetclaims&entity={qid}&property={prop}&format=json") or {}
+                    for c in (cl.get("claims") or {}).get(prop) or []:
+                        v = ((c.get("mainsnak") or {}).get("datavalue") or {}).get("value")
+                        if not v:
+                            continue
+                        if prop == "P18":
+                            titles.append("File:" + v)
+                        else:
+                            cm = get("https://commons.wikimedia.org/w/api.php?action=query&list=categorymembers&cmtype=file&cmlimit=50&format=json&cmtitle="
+                                     + quote("Category:" + v)) or {}
+                            titles += [x["title"] for x in ((cm.get("query") or {}).get("categorymembers") or [])]
+            titles = [t for t in dict.fromkeys(titles) if re.search(r"\.(jpe?g|png)$", t, re.I)][:50]
+            cands = []
+            if titles:
+                ii = get("https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo|categories&cllimit=max&iiprop=url|size|extmetadata"
+                         "&iiurlwidth=2000&format=json&titles=" + quote("|".join(titles))) or {}
+                for pg in ((ii.get("query") or {}).get("pages") or {}).values():
+                    info = (pg.get("imageinfo") or [{}])[0]
                     em = info.get("extmetadata") or {}
                     lic = _plain((em.get("LicenseShortName") or {}).get("value"))
-                    if info.get("width", 0) >= 1200 and FREE_LIC.match(lic or ""):
-                        raw = _get_bytes(info.get("thumburl") or info["url"])
-                        im = Image.open(io.BytesIO(raw)).convert("RGB")
-                        sizes = {}
-                        for key, (w, h) in PHOTO_CROPS.items():
-                            c = _crop(im, w, h)
-                            if c is not None:
-                                c.save(os.path.join(PHOTO_DIR, f"{pid}-{key}.jpg"), "JPEG", quality=82, optimize=True, progressive=True)
-                                sizes[key] = [w, h]
-                        if "169" in sizes:
-                            m.update(file=fn, sizes=sizes, license=lic, licurl=_plain((em.get("LicenseUrl") or {}).get("value")),
-                                     artist=_plain((em.get("Artist") or {}).get("value"))[:120] or "tuntematon",
-                                     page=info.get("descriptionurl") or f"https://commons.wikimedia.org/wiki/File:{quote(fn)}",
-                                     date=_plain((em.get("DateTimeOriginal") or {}).get("value"))[:10])
-                    else:
-                        m["skip"] = f"lisenssi {lic or '?'} / leveys {info.get('width')}"
+                    cand = {"title": pg.get("title", ""), "desc": _plain((em.get("ImageDescription") or {}).get("value")),
+                            "cats": " ".join(c.get("title", "") for c in pg.get("categories") or []),
+                            "date": _plain((em.get("DateTimeOriginal") or {}).get("value"))[:10], "lic": lic, "info": info, "em": em}
+                    if info.get("width", 0) >= 1200 and FREE_LIC.match(lic or "") and _team_ok(cand, team_abbr, team_full, seasons):
+                        cands.append(cand)
+            cands.sort(key=lambda c: c["date"] or "", reverse=True)
+            for cand in cands[:3]:
+                info, em = cand["info"], cand["em"]
+                im = Image.open(io.BytesIO(_get_bytes(info.get("thumburl") or info["url"]))).convert("RGB")
+                sizes = {}
+                for key, (w, h) in PHOTO_CROPS.items():
+                    c = _crop(im, w, h)
+                    if c is not None:
+                        c.save(os.path.join(PHOTO_DIR, f"{pid}-{key}.jpg"), "JPEG", quality=82, optimize=True, progressive=True)
+                        sizes[key] = [w, h]
+                if "169" in sizes:
+                    fn = cand["title"][5:]
+                    m.update(file=fn, sizes=sizes, license=cand["lic"], licurl=_plain((em.get("LicenseUrl") or {}).get("value")),
+                             artist=_plain((em.get("Artist") or {}).get("value"))[:120] or "tuntematon",
+                             page=info.get("descriptionurl") or f"https://commons.wikimedia.org/wiki/File:{quote(fn)}",
+                             date=cand["date"])
+                    break
+            if not m.get("file"):
+                m["skip"] = f"ei kelpaavaa kuvaa nykyisen seuran asussa ({len(titles)} ehdokasta)"
         except Exception as e:
-            log("pelaajakuva epäonnistui", name, e)
+            m["skip"] = str(e)[:80]
+            log("pelaajakuva:", name, e)
         meta[k] = m
         changed = True
     if changed:
         save_json(meta_path, meta)
-    for name, pid in names_pids:
+    for name, pid, team_abbr in players:
         m = meta.get(str(pid)) or {}
-        if m.get("file") and os.path.exists(os.path.join(PHOTO_DIR, f"{pid}-169.jpg")):
+        if (m.get("file") and m.get("v") == PHOTO_VER and m.get("team") == team_abbr
+                and os.path.exists(os.path.join(PHOTO_DIR, f"{pid}-169.jpg"))):
             PHOTOS[name] = dict(m, pid=pid)
 
 
