@@ -1,0 +1,149 @@
+{
+ "checked": "2026-12-16",
+ "items": [
+  {
+   "key": "areena",
+   "alt": "Jäähalli",
+   "n": 0,
+   "file": "Globen September 2014 01.jpg",
+   "sizes": {
+    "169": [
+     1200,
+     675
+    ],
+    "43": [
+     1200,
+     900
+    ],
+    "11": [
+     1200,
+     1200
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Arild Vågen",
+   "page": "https://commons.wikimedia.org/wiki/File:Globen_September_2014_01.jpg"
+  },
+  {
+   "key": "areena",
+   "alt": "Jäähalli",
+   "n": 1,
+   "file": "Iflishalle Ice Resurfacer.jpg",
+   "sizes": {
+    "169": [
+     1200,
+     675
+    ],
+    "43": [
+     1200,
+     900
+    ],
+    "11": [
+     1200,
+     1200
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Chme82",
+   "page": "https://commons.wikimedia.org/wiki/File:Iflishalle_Ice_Resurfacer.jpg"
+  },
+  {
+   "key": "areena",
+   "alt": "Jäähalli",
+   "n": 2,
+   "file": "Ilfishalle Interior View.jpg",
+   "sizes": {
+    "169": [
+     1200,
+     675
+    ],
+    "43": [
+     1200,
+     900
+    ],
+    "11": [
+     1200,
+     1200
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Chme82",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilfishalle_Interior_View.jpg"
+  },
+  {
+   "key": "luistimet",
+   "alt": "Luistimet",
+   "n": 3,
+   "file": "Ermine Skate A110 Nordic skates on the Susitna Flats.jpg",
+   "sizes": {
+    "169": [
+     1200,
+     675
+    ],
+    "43": [
+     1200,
+     900
+    ],
+    "11": [
+     1200,
+     1200
+    ]
+   },
+   "license": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "artist": "Mudflattop",
+   "page": "https://commons.wikimedia.org/wiki/File:Ermine_Skate_A110_Nordic_skates_on_the_Susitna_Flats.jpg"
+  },
+  {
+   "key": "luistimet",
+   "alt": "Luistimet",
+   "n": 4,
+   "file": "HC Orlová-HC Valašské Meziříčí 19-12-2018 03.jpg",
+   "sizes": {
+    "169": [
+     1200,
+     675
+    ],
+    "43": [
+     1200,
+     900
+    ],
+    "11": [
+     1200,
+     1200
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Tadeáš Bednarz",
+   "page": "https://commons.wikimedia.org/wiki/File:HC_Orlov%C3%A1-HC_Vala%C5%A1sk%C3%A9_Mezi%C5%99%C3%AD%C4%8D%C3%AD_19-12-2018_03.jpg"
+  },
+  {
+   "key": "luistimet",
+   "alt": "Luistimet",
+   "n": 5,
+   "file": "Shot on goal during youth hockey tournament at West Edmonton Mall Ice Palace.jpg",
+   "sizes": {
+    "169": [
+     1200,
+     675
+    ],
+    "43": [
+     1200,
+     900
+    ],
+    "11": [
+     1200,
+     1200
+    ]
+   },
+   "license": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "artist": "Daniel Case",
+   "page": "https://commons.wikimedia.org/wiki/File:Shot_on_goal_during_youth_hockey_tournament_at_West_Edmonton_Mall_Ice_Palace.jpg"
+  }
+ ]
+}
