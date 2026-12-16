@@ -1,146 +1,42 @@
 [
  {
-  "openverse": "Sebastian Aho Hurricanes",
-  "limit": 8,
-  "tags": [
-   "8478427",
-   "CAR"
-  ]
- },
- {
-  "openverse": "Kotkaniemi Hurricanes",
-  "limit": 8,
-  "tags": [
-   "8480829",
-   "CAR"
-  ]
- },
- {
-  "openverse": "Miro Heiskanen",
-  "limit": 8,
-  "tags": [
-   "8480036",
-   "DAL"
-  ]
- },
- {
-  "openverse": "Esa Lindell",
-  "limit": 8,
-  "tags": [
-   "8476902",
-   "DAL"
-  ]
- },
- {
-  "openverse": "Kasperi Kapanen Oilers",
-  "limit": 8,
-  "tags": [
-   "8477953",
-   "EDM"
-  ]
- },
- {
-  "openverse": "Mikael Granlund Ducks",
-  "limit": 8,
-  "tags": [
-   "8475798",
-   "ANA"
-  ]
- },
- {
-  "openverse": "Ville Husso",
-  "limit": 8,
-  "tags": [
-   "8478024",
-   "ANA"
-  ]
- },
- {
-  "openverse": "Joel Armia",
-  "limit": 8,
-  "tags": [
-   "8476469",
-   "LAK"
-  ]
- },
- {
-  "openverse": "Erik Haula",
-  "limit": 8,
-  "tags": [
-   "8475287",
-   "LAK"
-  ]
- },
- {
-  "openverse": "Olli Maatta",
-  "limit": 8,
-  "tags": [
-   "8476874",
-   "MIN"
-  ]
- },
- {
-  "openverse": "Eeli Tolvanen",
-  "limit": 8,
-  "tags": [
-   "8480009",
-   "NYR"
-  ]
- },
- {
-  "openverse": "Joonas Korpisalo",
-  "limit": 8,
+  "openverse": "Korpisalo Rangers",
+  "limit": 10,
   "tags": [
    "8476914",
    "NYR"
   ]
  },
  {
-  "openverse": "Kevin Lankinen",
-  "limit": 8,
+  "commons": "Korpisalo Rangers",
+  "limit": 10,
   "tags": [
-   "8480947",
-   "VAN"
+   "8476914",
+   "NYR"
   ]
  },
  {
-  "openverse": "Matias Maccelli",
-  "limit": 8,
+  "openverse": "Kapanen Oilers",
+  "limit": 10,
   "tags": [
-   "8481711",
-   "NYI"
+   "8477953",
+   "EDM"
   ]
  },
  {
-  "openverse": "Justus Annunen",
-  "limit": 8,
+  "commons": "Kapanen Oilers",
+  "limit": 10,
   "tags": [
-   "8481020",
-   "NSH"
+   "8477953",
+   "EDM"
   ]
  },
  {
-  "openverse": "Jani Nyman",
-  "limit": 8,
+  "commons": "Korpisalo",
+  "limit": 30,
   "tags": [
-   "8483497",
-   "SEA"
-  ]
- },
- {
-  "openverse": "Juuso Valimaki",
-  "limit": 8,
-  "tags": [
-   "8479976",
-   "CAR"
-  ]
- },
- {
-  "openverse": "Leevi Merilainen",
-  "limit": 8,
-  "tags": [
-   "8482447",
-   "VAN"
+   "8476914",
+   "NYR"
   ]
  }
 ]
