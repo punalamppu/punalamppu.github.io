@@ -1150,6 +1150,122 @@
      }
     ]
    }
+  },
+  "2026020538": {
+   "id": 2026020538,
+   "away": "LAK",
+   "home": "DET",
+   "awayScore": 0,
+   "homeScore": 3,
+   "start": "2026-12-16T00:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "06:41",
+     "team": "DET",
+     "who": "Viktor Arvidsson",
+     "tag": "YV",
+     "ast": [
+      "A. DeBrincat",
+      "L. Raymond"
+     ],
+     "fin": false,
+     "clip": "6409769856112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "10:19",
+     "team": "DET",
+     "who": "Emmitt Finnie",
+     "tag": "",
+     "ast": [
+      "S. Edvinsson",
+      "A. DeBrincat"
+     ],
+     "fin": false,
+     "clip": "6409771713112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "13:06",
+     "team": "DET",
+     "who": "Justin Faulk",
+     "tag": "",
+     "ast": [
+      "L. Raymond",
+      "V. Arvidsson"
+     ],
+     "fin": false,
+     "clip": "6409770566112",
+     "gtd": 5
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Little Caesars Arena",
+   "finStats": [
+    {
+     "name": "J. Armia",
+     "team": "LAK",
+     "opp": "DET",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 4,
+     "toi": "13:37"
+    },
+    {
+     "name": "Erik Haula",
+     "team": "LAK",
+     "opp": "DET",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "14:59"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Little Caesars Arena",
+    "finStats": [
+     {
+      "name": "J. Armia",
+      "team": "LAK",
+      "opp": "DET",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 4,
+      "toi": "13:37"
+     },
+     {
+      "name": "Erik Haula",
+      "team": "LAK",
+      "opp": "DET",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "14:59"
+     }
+    ]
+   }
   }
  }
 }
