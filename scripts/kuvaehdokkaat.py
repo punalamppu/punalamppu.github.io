@@ -58,11 +58,35 @@ def commons(query, limit, team_tags):
     return out
 
 
+def openverse(query, limit, tags):
+    """Openverse (WordPress): vapaasti lisensoidut kuvat mm. Flickristä. Vain kaupallisen käytön sallivat lisenssit."""
+    from urllib.parse import quote
+    res = jget("https://api.openverse.org/v1/images/?page_size=40&license=by,by-sa,cc0,pdm&q=" + quote(query))
+    out = []
+    for r in res.get("results") or []:
+        w, h = r.get("width") or 0, r.get("height") or 0
+        if w and (w < 1600 or w <= h):
+            continue
+        lic = (r.get("license") or "").upper()
+        lic = {"CC0": "CC0", "PDM": "Public domain"}.get(lic, f"CC {lic} {r.get('license_version') or ''}".strip())
+        out.append({"id": "url:" + r["url"], "key": "o-" + re.sub(r"[^A-Za-z0-9]+", "-", (r.get("title") or r["id"])[:50]).strip("-") + "-" + r["id"][:6],
+                    "page": r.get("foreign_landing_url") or "", "artist": (r.get("creator") or "")[:100], "license": lic,
+                    "licurl": r.get("license_url") or "", "title": r.get("title") or "", "tags": tags, "provider": r.get("provider")})
+        if len(out) >= limit:
+            break
+    return out
+
+
 def main():
     lst = json.load(open(os.path.join(D, "lista.json"), encoding="utf-8"))
     exp = []
     for it in lst:
-        if "commons" in it:
+        if "openverse" in it:
+            try:
+                exp += openverse(it["openverse"], it.get("limit", 8), it.get("tags", []))
+            except Exception as e:
+                print("openverse epäonnistui", it["openverse"], e)
+        elif "commons" in it:
             try:
                 exp += commons(it["commons"], it.get("limit", 6), it.get("tags", []))
             except Exception as e:

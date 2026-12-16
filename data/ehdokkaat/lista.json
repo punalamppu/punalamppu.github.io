@@ -1,266 +1,146 @@
 [
  {
-  "commons": "Aho Hurricanes",
-  "limit": 5,
+  "openverse": "Sebastian Aho Hurricanes",
+  "limit": 8,
   "tags": [
    "8478427",
    "CAR"
   ]
  },
  {
-  "commons": "Sebastian Aho Carolina",
-  "limit": 5,
-  "tags": [
-   "8478427",
-   "CAR"
-  ]
- },
- {
-  "commons": "Kotkaniemi Hurricanes",
-  "limit": 5,
+  "openverse": "Kotkaniemi Hurricanes",
+  "limit": 8,
   "tags": [
    "8480829",
    "CAR"
   ]
  },
  {
-  "commons": "Valimaki Hurricanes",
-  "limit": 5,
-  "tags": [
-   "8479976",
-   "CAR"
-  ]
- },
- {
-  "commons": "Välimäki Hurricanes",
-  "limit": 5,
-  "tags": [
-   "8479976",
-   "CAR"
-  ]
- },
- {
-  "commons": "Heiskanen Stars",
-  "limit": 5,
+  "openverse": "Miro Heiskanen",
+  "limit": 8,
   "tags": [
    "8480036",
    "DAL"
   ]
  },
  {
-  "commons": "Miro Heiskanen Dallas",
-  "limit": 5,
-  "tags": [
-   "8480036",
-   "DAL"
-  ]
- },
- {
-  "commons": "Lindell Stars",
-  "limit": 5,
+  "openverse": "Esa Lindell",
+  "limit": 8,
   "tags": [
    "8476902",
    "DAL"
   ]
  },
  {
-  "commons": "Esa Lindell Dallas",
-  "limit": 5,
-  "tags": [
-   "8476902",
-   "DAL"
-  ]
- },
- {
-  "commons": "Kiviranta Stars",
-  "limit": 5,
-  "tags": [
-   "8481641",
-   "DAL"
-  ]
- },
- {
-  "commons": "Hyry Stars",
-  "limit": 5,
-  "tags": [
-   "8484938",
-   "DAL"
-  ]
- },
- {
-  "commons": "Kapanen Oilers",
-  "limit": 5,
+  "openverse": "Kasperi Kapanen Oilers",
+  "limit": 8,
   "tags": [
    "8477953",
    "EDM"
   ]
  },
  {
-  "commons": "Granlund Ducks",
-  "limit": 5,
+  "openverse": "Mikael Granlund Ducks",
+  "limit": 8,
   "tags": [
    "8475798",
    "ANA"
   ]
  },
  {
-  "commons": "Mikael Granlund Anaheim",
-  "limit": 5,
-  "tags": [
-   "8475798",
-   "ANA"
-  ]
- },
- {
-  "commons": "Husso Ducks",
-  "limit": 5,
+  "openverse": "Ville Husso",
+  "limit": 8,
   "tags": [
    "8478024",
    "ANA"
   ]
  },
  {
-  "commons": "Armia Kings",
-  "limit": 5,
+  "openverse": "Joel Armia",
+  "limit": 8,
   "tags": [
    "8476469",
    "LAK"
   ]
  },
  {
-  "commons": "Haula Kings",
-  "limit": 5,
+  "openverse": "Erik Haula",
+  "limit": 8,
   "tags": [
    "8475287",
    "LAK"
   ]
  },
  {
-  "commons": "Maatta Wild",
-  "limit": 5,
+  "openverse": "Olli Maatta",
+  "limit": 8,
   "tags": [
    "8476874",
    "MIN"
   ]
  },
  {
-  "commons": "Määttä Wild",
-  "limit": 5,
-  "tags": [
-   "8476874",
-   "MIN"
-  ]
- },
- {
-  "commons": "Tolvanen Rangers",
-  "limit": 5,
+  "openverse": "Eeli Tolvanen",
+  "limit": 8,
   "tags": [
    "8480009",
    "NYR"
   ]
  },
  {
-  "commons": "Korpisalo Rangers",
-  "limit": 5,
+  "openverse": "Joonas Korpisalo",
+  "limit": 8,
   "tags": [
    "8476914",
    "NYR"
   ]
  },
  {
-  "commons": "Lankinen Canucks",
-  "limit": 5,
+  "openverse": "Kevin Lankinen",
+  "limit": 8,
   "tags": [
    "8480947",
    "VAN"
   ]
  },
  {
-  "commons": "Merilainen Canucks",
-  "limit": 5,
-  "tags": [
-   "8482447",
-   "VAN"
-  ]
- },
- {
-  "commons": "Meriläinen Canucks",
-  "limit": 5,
-  "tags": [
-   "8482447",
-   "VAN"
-  ]
- },
- {
-  "commons": "Annunen Predators",
-  "limit": 5,
-  "tags": [
-   "8481020",
-   "NSH"
-  ]
- },
- {
-  "commons": "Maccelli Islanders",
-  "limit": 5,
+  "openverse": "Matias Maccelli",
+  "limit": 8,
   "tags": [
    "8481711",
    "NYI"
   ]
  },
  {
-  "commons": "Matinpalo Senators",
-  "limit": 5,
+  "openverse": "Justus Annunen",
+  "limit": 8,
   "tags": [
-   "8484321",
-   "OTT"
+   "8481020",
+   "NSH"
   ]
  },
  {
-  "commons": "Nyman Kraken",
-  "limit": 5,
+  "openverse": "Jani Nyman",
+  "limit": 8,
   "tags": [
    "8483497",
    "SEA"
   ]
  },
  {
-  "commons": "Koivunen Penguins",
-  "limit": 5,
+  "openverse": "Juuso Valimaki",
+  "limit": 8,
   "tags": [
-   "8482758",
-   "PIT"
+   "8479976",
+   "CAR"
   ]
  },
  {
-  "commons": "Hameenaho Devils",
-  "limit": 5,
+  "openverse": "Leevi Merilainen",
+  "limit": 8,
   "tags": [
-   "8484177",
-   "NJD"
-  ]
- },
- {
-  "commons": "Hämeenaho Devils",
-  "limit": 5,
-  "tags": [
-   "8484177",
-   "NJD"
-  ]
- },
- {
-  "commons": "Pyyhtia Blue Jackets",
-  "limit": 5,
-  "tags": [
-   "8482451",
-   "CBJ"
-  ]
- },
- {
-  "commons": "Kaskimaki Blues",
-  "limit": 5,
-  "tags": [
-   "8483463",
-   "STL"
+   "8482447",
+   "VAN"
   ]
  }
 ]
