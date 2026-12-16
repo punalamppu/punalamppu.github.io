@@ -3961,6 +3961,8 @@ def build_news(data, arch_days, urls):
         if star and TEAM_OF.get(star):
             ateams = [TEAM_OF[star]]
         elif not ateams:
+            ateams = [t for t, v in TEAMS.items() if v[0] in a["title"]]
+        if not ateams:
             ateams = [TEAM_OF[n] for n in sorted(TEAM_OF, key=lambda n: a.get("html", "").find(n)) if n in a.get("html", "")][:1]
         ill = None if (star and star in PHOTOS) else illu_for(a["id"], ateams)
         aog = (photo_og(star) if star else None) or (f"{ill['base']}-169.jpg" if ill and ill.get("base") else None) or (star_og(data, star) if star else None)
