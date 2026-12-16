@@ -1276,7 +1276,9 @@ def fetch_illustrations(today):
         if items:
             meta = {"checked": today.isoformat(), "items": items}
             save_json(meta_path, meta)
-    ILLUS[:] = [x for x in meta.get("items") or [] if os.path.exists(os.path.join(PHOTO_DIR, f"illu-{x['n']}-169.jpg"))]
+    appr = CFG.get("illuApproved")  # ylläpitäjän hyväksymät kuvat: {tiedostonimi: alt-teksti}
+    ILLUS[:] = [dict(x, alt=appr.get(x["file"], x["alt"])) for x in meta.get("items") or []
+                if os.path.exists(os.path.join(PHOTO_DIR, f"illu-{x['n']}-169.jpg")) and (appr is None or x["file"] in appr)]
 
 
 def illu_for(seed, key=None):
