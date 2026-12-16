@@ -1363,9 +1363,27 @@ def fetch_illustrations(today):
         if items:
             meta = {"checked": today.isoformat(), "items": items}
             save_json(meta_path, meta)
+    # kuvapankkien (Unsplash ym.) hyväksytyt kuvat: config illuExtra
+    extra = []
+    for x in CFG.get("illuExtra") or []:
+        n = "x-" + x["key"]
+        if not os.path.exists(os.path.join(PHOTO_DIR, f"illu-{n}-169.jpg")) and not FIXTURES and Image:
+            try:
+                im = Image.open(io.BytesIO(_get_bytes(x["url"]))).convert("RGB")
+                for k2, (w, h) in PHOTO_CROPS.items():
+                    c = _crop(im, w, h)
+                    if c is not None:
+                        c.save(os.path.join(PHOTO_DIR, f"illu-{n}-{k2}.jpg"), "JPEG", quality=82, optimize=True, progressive=True)
+            except Exception as e:
+                log("kuvapankkikuva epäonnistui", x["key"], e)
+        sizes = {k2: list(PHOTO_CROPS[k2]) for k2 in PHOTO_CROPS if os.path.exists(os.path.join(PHOTO_DIR, f"illu-{n}-{k2}.jpg"))}
+        if "169" in sizes:
+            extra.append({"n": n, "file": x["key"], "alt": x["alt"], "teams": x.get("teams") or [], "sizes": sizes,
+                          "artist": x.get("artist", ""), "page": x.get("page", ""), "license": f"{x.get('source', 'Unsplash')}-lisenssi",
+                          "licurl": "https://unsplash.com/license" if x.get("source", "Unsplash") == "Unsplash" else "", "source": x.get("source", "Unsplash")})
     appr = CFG.get("illuApproved") or {}  # ylläpitäjän hyväksymät kuvat: {tiedostonimi: {"alt", "teams"}}
     ILLUS[:] = [dict(x, alt=appr[x["file"]]["alt"], teams=appr[x["file"]].get("teams") or []) for x in meta.get("items") or []
-                if os.path.exists(os.path.join(PHOTO_DIR, f"illu-{x['n']}-169.jpg")) and x["file"] in appr]
+                if os.path.exists(os.path.join(PHOTO_DIR, f"illu-{x['n']}-169.jpg")) and x["file"] in appr] + extra
 
 
 def illu_for(seed, teams):
@@ -1383,7 +1401,7 @@ def illu_figure(x):
         return ""
     lic = f"<a href='{esc(x['licurl'])}' rel='noopener license'>{esc(x['license'])}</a>" if x.get("licurl") else esc(x["license"])
     return (f"<figure class='artimg'><img src='{x['base']}-169.jpg' width='1200' height='675' alt='{esc(x['alt'])}' decoding='async' fetchpriority='high'>"
-            f"<figcaption>Kuvituskuva. Kuva: {esc(x['artist'])} / <a href='{esc(x['page'])}' rel='noopener'>Wikimedia Commons</a>, {lic}.</figcaption></figure>")
+            f"<figcaption>Kuvituskuva. Kuva: {esc(x['artist'])} / <a href='{esc(x['page'])}' rel='noopener'>{esc(x.get('source') or 'Wikimedia Commons')}</a>, {lic}.</figcaption></figure>")
 
 
 def illu_ld(x):

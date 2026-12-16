@@ -617,5 +617,64 @@
     "8477424": "Saros2026.jpg",
     "8483668": "Niklas Kokko 4-26-2025.jpg",
     "8484797": "Konsta Helenius Dev Camp 2024 1.jpg"
-  }
+  },
+  "illuExtra": [
+    {
+      "key": "u-mtl-fanit",
+      "url": "https://images.unsplash.com/photo-1778937181049-7591354d4666?w=2400&q=85&fm=jpg",
+      "alt": "Montreal Canadiensin faneja Bell Centren edustalla",
+      "teams": [
+        "MTL"
+      ],
+      "artist": "Alejandro Iparrea",
+      "page": "https://unsplash.com/photos/FK_gBfzOoo0",
+      "source": "Unsplash"
+    },
+    {
+      "key": "u-wsh-areena1",
+      "url": "https://images.unsplash.com/photo-1514511719-9f5849dc16d0?w=2400&q=85&fm=jpg",
+      "alt": "NHL-ottelu Washingtonin Capital One Arenalla",
+      "teams": [
+        "WSH"
+      ],
+      "artist": "Alex Korolkoff",
+      "page": "https://unsplash.com/photos/u5lPj3-f0XI",
+      "source": "Unsplash"
+    },
+    {
+      "key": "u-nyr-nsh-msg",
+      "url": "https://images.unsplash.com/photo-1576584520374-c55375496eac?w=2400&q=85&fm=jpg",
+      "alt": "Rangers ja Predators Madison Square Gardenissa",
+      "teams": [
+        "NYR",
+        "NSH"
+      ],
+      "artist": "Seth Hoffman",
+      "page": "https://unsplash.com/photos/HwZTYUkIP6c",
+      "source": "Unsplash"
+    },
+    {
+      "key": "u-wsh-areena2",
+      "url": "https://images.unsplash.com/photo-1561917488-91aa9bc0a3a7?w=2400&q=85&fm=jpg",
+      "alt": "Washingtonin Capital One Arena ottelun aikana",
+      "teams": [
+        "WSH"
+      ],
+      "artist": "Anders Krøgh Jørgensen",
+      "page": "https://unsplash.com/photos/zKYNCguNBfE",
+      "source": "Unsplash"
+    },
+    {
+      "key": "u-car-stadium",
+      "url": "https://images.unsplash.com/photo-1681771701629-328d03c4ddf1?w=2400&q=85&fm=jpg",
+      "alt": "NHL Stadium Series Raleighissa ilmasta kuvattuna",
+      "teams": [
+        "CAR",
+        "WSH"
+      ],
+      "artist": "Gene Gallin",
+      "page": "https://unsplash.com/photos/Y7-kgHMRnfI",
+      "source": "Unsplash"
+    }
+  ]
 }
