@@ -1224,19 +1224,25 @@ def fetch_photos(players, today):
         k = str(pid)
         m = meta.get(k) or {}
         age = (today - dt.date.fromisoformat(m["checked"])).days if m.get("checked") else 999
-        fresh = m.get("v") == PHOTO_VER and m.get("team") == team_abbr
+        appr_f = (CFG.get("photoApproved") or {}).get(k)
+        fresh = m.get("v") == PHOTO_VER and m.get("team") == team_abbr and (not appr_f or m.get("file") == appr_f)
         if (fresh and m.get("file") and age < 30) or (fresh and not m.get("file") and age < 7) or FIXTURES or not Image or budget <= 0:
             continue
         budget -= 1
         team_full = tname(team_abbr) if team_abbr else ""
         seasons = _current_team_seasons(PROFILES.get(pid) or {}, team_full)
         m = {"checked": today.isoformat(), "v": PHOTO_VER, "team": team_abbr}
+        appr = (CFG.get("photoApproved") or {}).get(k)
         try:
-            if not team_full or not seasons:
+            if appr:
+                titles_direct = ["File:" + appr]
+            elif not team_full or not seasons:
                 raise ValueError("ei nykyistä seuraa tai kausitietoja")
-            q = get(f"https://www.wikidata.org/w/api.php?action=query&list=search&srsearch=haswbstatement:P3522={pid}&format=json")
+            else:
+                titles_direct = None
+            q = None if titles_direct else get(f"https://www.wikidata.org/w/api.php?action=query&list=search&srsearch=haswbstatement:P3522={pid}&format=json")
             hits = ((q or {}).get("query") or {}).get("search") or []
-            titles = []
+            titles = list(titles_direct or [])
             if hits:
                 qid = hits[0]["title"]
                 for prop in ("P18", "P373"):
@@ -1263,8 +1269,8 @@ def fetch_photos(players, today):
                     cand = {"title": pg.get("title", ""), "desc": _plain((em.get("ImageDescription") or {}).get("value")),
                             "cats": " ".join(c.get("title", "") for c in pg.get("categories") or []),
                             "date": _plain((em.get("DateTimeOriginal") or {}).get("value"))[:10], "lic": lic, "info": info, "em": em}
-                    if (info.get("width", 0) >= 1200 and FREE_LIC.match(lic or "") and _subject_ok(cand, name)
-                            and _team_ok(cand, team_abbr, team_full, seasons)):
+                    if info.get("width", 0) >= 1200 and FREE_LIC.match(lic or "") and (
+                            titles_direct or (_subject_ok(cand, name) and _team_ok(cand, team_abbr, team_full, seasons))):
                         cands.append(cand)
             cands.sort(key=lambda c: c["date"] or "", reverse=True)
             for cand in cands[:3]:
@@ -1294,16 +1300,17 @@ def fetch_photos(players, today):
         save_json(meta_path, meta)
     for name, pid, team_abbr in players:
         m = meta.get(str(pid)) or {}
-        if (m.get("file") and m.get("v") == PHOTO_VER and m.get("team") == team_abbr
+        if (m.get("file") and m.get("file") == (CFG.get("photoApproved") or {}).get(str(pid))
                 and os.path.exists(os.path.join(PHOTO_DIR, f"{pid}-169.jpg"))):
             PHOTOS[name] = dict(m, pid=pid)
 
 
-ILLU_THEMES = [("areena", "NHL-ottelu", "National Hockey League game"), ("areena", "NHL-areena", "NHL arena ice hockey"),
-               ("areena", "Jääkiekko-ottelu", "ice hockey game players"), ("aloitus", "Aloitus", "ice hockey faceoff"),
-               ("maalivahti", "Maalivahti", "ice hockey goaltender"), ("kiekko", "Kiekko", "hockey puck"),
-               ("maila", "Mailat", "ice hockey stick"), ("luistimet", "Luistimet", "ice hockey skates"),
-               ("jaa", "Jäänhoitokone", "ice resurfacer arena")]
+ILLU_THEMES = [("areena", "NHL-ottelu", "Seattle Kraken game Climate Pledge Arena"), ("areena", "NHL-areena", "Climate Pledge Arena hockey interior"),
+               ("ulko", "NHL:n ulkoilmaottelu", "NHL Winter Classic"), ("ulko", "NHL:n ulkoilmaottelu", "NHL Stadium Series game"),
+               ("areena", "NHL-ottelu", "Stanley Cup Final game"), ("areena", "NHL-areena", "Madison Square Garden hockey"),
+               ("areena", "NHL-areena", "Scotiabank Arena hockey game"), ("areena", "NHL-areena", "Bell Centre hockey game"),
+               ("areena", "NHL-areena", "Capital One Arena hockey"), ("aloitus", "Aloitus NHL-ottelussa", "NHL faceoff"),
+               ("areena", "NHL-ottelu", "NHL game ice hockey arena crowd")]
 ILLUS = []  # [{"key", "alt", "base", "sizes", "artist", "license", "licurl", "page"}]
 
 
@@ -1317,10 +1324,10 @@ def fetch_illustrations(today):
         os.makedirs(PHOTO_DIR, exist_ok=True)
         for key, alt, q in ILLU_THEMES:
             got = 0
-            res = get("https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=15&format=json&srsearch="
-                      + quote(f'{q} incategory:"Quality_images"')) or {}
+            res = get("https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=20&format=json&srsearch="
+                      + quote(q)) or {}
             for hit in ((res.get("query") or {}).get("search") or []):
-                if got >= 4:
+                if got >= 5:
                     break
                 title = hit["title"]
                 if title in seen or title[5:] in (CFG.get("illuExclude") or []) or not re.search(r"\.(jpe?g|png)$", title, re.I):
