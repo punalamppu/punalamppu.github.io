@@ -675,6 +675,252 @@
       "artist": "Gene Gallin",
       "page": "https://unsplash.com/photos/Y7-kgHMRnfI",
       "source": "Unsplash"
+    },
+    {
+      "key": "c-Beniers-3rd-12-10-2-54197298608-jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Beniers_3rd_12_10-2_%2854197298608%29.jpg/3840px-Beniers_3rd_12_10-2_%2854197298608%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Florida Panthers ja Seattle Kraken NHL-ottelussa",
+      "teams": [
+        "FLA",
+        "SEA"
+      ],
+      "artist": "Jenn G from Seattle, WA",
+      "page": "https://commons.wikimedia.org/wiki/File:Beniers_3rd_12_10-2_(54197298608).jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "key": "c-Beniers-3rd-12-10-3-54197496720-jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Beniers_3rd_12_10-3_%2854197496720%29.jpg/3840px-Beniers_3rd_12_10-3_%2854197496720%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Floridan maalivahti torjuu NHL-ottelussa",
+      "teams": [
+        "FLA",
+        "SEA"
+      ],
+      "artist": "Jenn G from Seattle, WA",
+      "page": "https://commons.wikimedia.org/wiki/File:Beniers_3rd_12_10-3_(54197496720).jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "key": "c-Beniers-schwartz-3rd-12-10-54197496865-jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Beniers_schwartz_3rd_12_10_%2854197496865%29.jpg/3840px-Beniers_schwartz_3rd_12_10_%2854197496865%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Maalintekotilanne Florida Panthersin maalilla",
+      "teams": [
+        "FLA",
+        "SEA"
+      ],
+      "artist": "Jenn G from Seattle, WA",
+      "page": "https://commons.wikimedia.org/wiki/File:Beniers_schwartz_3rd_12_10_(54197496865).jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "key": "c-Noel-Acciari-and-Jaden-Schwartz-jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Noel_Acciari_and_Jaden_Schwartz.jpg/3840px-Noel_Acciari_and_Jaden_Schwartz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Toronto Maple Leafs ja Seattle Kraken NHL-ottelussa",
+      "teams": [
+        "TOR",
+        "SEA"
+      ],
+      "artist": "Jenn G",
+      "page": "https://commons.wikimedia.org/wiki/File:Noel_Acciari_and_Jaden_Schwartz.jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "key": "c-Toronto-Maple-Leafs-at-Seattle-Kraken-February-26-202",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Toronto_Maple_Leafs_at_Seattle_Kraken_%28February_26%2C_2023%29_-_Adam_Larsson_%2852716518535%29.jpg/3840px-Toronto_Maple_Leafs_at_Seattle_Kraken_%28February_26%2C_2023%29_-_Adam_Larsson_%2852716518535%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Toronto Maple Leafs NHL-ottelussa",
+      "teams": [
+        "TOR",
+        "SEA"
+      ],
+      "artist": "Jenn G from Seattle, WA",
+      "page": "https://commons.wikimedia.org/wiki/File:Toronto_Maple_Leafs_at_Seattle_Kraken_(February_26,_2023)_-_Adam_Larsson_(52716518535).jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "key": "c-AirCanadaCentre-jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/AirCanadaCentre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Toronton Scotiabank Arena ottelun aikana",
+      "teams": [
+        "TOR"
+      ],
+      "artist": "Ville Miettinen",
+      "page": "https://commons.wikimedia.org/wiki/File:AirCanadaCentre.jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "licurl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "key": "c-Ben-Chiarot-Red-Wings-Warmup-jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ben_Chiarot_Red_Wings_Warmup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Detroit Red Wingsin pelaaja alkulämmittelyssä",
+      "teams": [
+        "DET"
+      ],
+      "artist": "Ryan Tanner",
+      "page": "https://commons.wikimedia.org/wiki/File:Ben_Chiarot_Red_Wings_Warmup.jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "key": "c-EM-LA-KINGS-vs-CHICAGO-BLACKHAWKS-2294927875-jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/EM_LA_KINGS_vs._CHICAGO_BLACKHAWKS_%282294927875%29.jpg/3840px-EM_LA_KINGS_vs._CHICAGO_BLACKHAWKS_%282294927875%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Los Angeles Kingsin keskiympyrä",
+      "teams": [
+        "LAK"
+      ],
+      "artist": "Eddie Maloney from North Las Vegas, USA",
+      "page": "https://commons.wikimedia.org/wiki/File:EM_LA_KINGS_vs._CHICAGO_BLACKHAWKS_(2294927875).jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "key": "c-Erik-Karlsson-Warmup-jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Erik_Karlsson_Warmup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Pittsburgh Penguinsin pelaaja NHL-ottelussa",
+      "teams": [
+        "PIT"
+      ],
+      "artist": "Ryan Tanner",
+      "page": "https://commons.wikimedia.org/wiki/File:Erik_Karlsson_Warmup.jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "key": "c-Anaheim-Ducks-vs-New-York-Islanders-December-9-2013",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Anaheim_Ducks_vs._New_York_Islanders_-_December_9%2C_2013_%2811347877653%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Anaheim Ducks ja New York Islanders Honda Centerissä",
+      "teams": [
+        "ANA",
+        "NYI"
+      ],
+      "artist": "Doug Kerr from Albany, NY, United States",
+      "page": "https://commons.wikimedia.org/wiki/File:Anaheim_Ducks_vs._New_York_Islanders_-_December_9,_2013_(11347877653).jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "key": "c-Zegras-Benoit-and-Shattenkirk-jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Zegras%2C_Benoit%2C_and_Shattenkirk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Anaheim Ducksin pelaajia NHL-ottelussa",
+      "teams": [
+        "ANA"
+      ],
+      "artist": "Sewageboy",
+      "page": "https://commons.wikimedia.org/wiki/File:Zegras,_Benoit,_and_Shattenkirk.jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "key": "c-Dunn-10-8-54055522001-jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Dunn_10_8_%2854055522001%29.jpg/3840px-Dunn_10_8_%2854055522001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "St. Louis Blues ja Seattle Kraken maalin edessä",
+      "teams": [
+        "STL",
+        "SEA"
+      ],
+      "artist": "Jenn G from Seattle, WA",
+      "page": "https://commons.wikimedia.org/wiki/File:Dunn_10_8_(54055522001).jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "key": "c-Brandon-Tanev-54365525167-jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Brandon_Tanev_%2854365525167%29.jpg/3840px-Brandon_Tanev_%2854365525167%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Minnesota Wild ja Seattle Kraken maalin edessä",
+      "teams": [
+        "MIN",
+        "SEA"
+      ],
+      "artist": "Jenn G from Seattle, WA",
+      "page": "https://commons.wikimedia.org/wiki/File:Brandon_Tanev_(54365525167).jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "key": "c-Declan-Chisholm-and-Filip-Gustavsson-54366796275-jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Declan_Chisholm_and_Filip_Gustavsson_%2854366796275%29.jpg/3840px-Declan_Chisholm_and_Filip_Gustavsson_%2854366796275%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Minnesota Wildin maalivahti NHL-ottelussa",
+      "teams": [
+        "MIN",
+        "SEA"
+      ],
+      "artist": "Jenn G from Seattle, WA",
+      "page": "https://commons.wikimedia.org/wiki/File:Declan_Chisholm_and_Filip_Gustavsson_(54366796275).jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "key": "c-Bjorkstrand-3rd-12-30-2-54239020063-jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Bjorkstrand_3rd_12_30-2_%2854239020063%29.jpg/3840px-Bjorkstrand_3rd_12_30-2_%2854239020063%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Utah ja Seattle Kraken NHL-ottelussa",
+      "teams": [
+        "UTA",
+        "SEA"
+      ],
+      "artist": "Jenn G from Seattle, WA",
+      "page": "https://commons.wikimedia.org/wiki/File:Bjorkstrand_3rd_12_30-2_(54239020063).jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "key": "c-Brandon-Tanev-and-Mikhail-Sergachev-2024-12-30-jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Brandon_Tanev_and_Mikhail_Sergachev_2024-12-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Utah ja Seattle Kraken kamppailevat kiekosta",
+      "teams": [
+        "UTA",
+        "SEA"
+      ],
+      "artist": "Jenn G",
+      "page": "https://commons.wikimedia.org/wiki/File:Brandon_Tanev_and_Mikhail_Sergachev_2024-12-30.jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "key": "c-Mccann-1st-11-30-54175511248-jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Mccann_1st_11_30_%2854175511248%29.jpg/3840px-Mccann_1st_11_30_%2854175511248%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "San Jose Sharks ja Seattle Kraken NHL-ottelussa",
+      "teams": [
+        "SJS",
+        "SEA"
+      ],
+      "artist": "Jenn G from Seattle, WA",
+      "page": "https://commons.wikimedia.org/wiki/File:Mccann_1st_11_30_(54175511248).jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "key": "c-Brent-Burns-Hurricanes-cropped-jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Brent_Burns_Hurricanes_%28cropped%29.jpg/3840px-Brent_Burns_Hurricanes_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Carolina Hurricanesin pelaaja NHL-ottelussa",
+      "teams": [
+        "CAR"
+      ],
+      "artist": "Jenn G",
+      "page": "https://commons.wikimedia.org/wiki/File:Brent_Burns_Hurricanes_(cropped).jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
     }
   ]
 }
