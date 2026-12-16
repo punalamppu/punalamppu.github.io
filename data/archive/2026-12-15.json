@@ -422,6 +422,734 @@
      }
     ]
    }
+  },
+  "2026020536": {
+   "id": 2026020536,
+   "away": "FLA",
+   "home": "BOS",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-16T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "02:02",
+     "team": "FLA",
+     "who": "Sam Reinhart",
+     "tag": "YV",
+     "ast": [
+      "B. Tkachuk",
+      "A. Barkov"
+     ],
+     "fin": false,
+     "clip": "6409764797112",
+     "gtd": 15
+    },
+    {
+     "p": "1",
+     "t": "10:20",
+     "team": "BOS",
+     "who": "Matthew Poitras",
+     "tag": "",
+     "ast": [
+      "M. Lohrei"
+     ],
+     "fin": false,
+     "clip": "6409767166112",
+     "gtd": 7
+    },
+    {
+     "p": "1",
+     "t": "18:58",
+     "team": "FLA",
+     "who": "Sandis Vilmanis",
+     "tag": "",
+     "ast": [
+      "L. Eller",
+      "E. Luostarinen"
+     ],
+     "fin": false,
+     "clip": "6409767121112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "01:16",
+     "team": "FLA",
+     "who": "Brady Tkachuk",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409771636112",
+     "gtd": 17
+    },
+    {
+     "p": "3",
+     "t": "06:44",
+     "team": "BOS",
+     "who": "Charlie McAvoy",
+     "tag": "YV",
+     "ast": [
+      "C. Mittelstadt",
+      "P. Zacha"
+     ],
+     "fin": false,
+     "clip": "6409770469112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "13:48",
+     "team": "BOS",
+     "who": "Jonathan Aspirot",
+     "tag": "",
+     "ast": [
+      "M. Khusnutdinov",
+      "Connor Clifton"
+     ],
+     "fin": false,
+     "clip": "6409772275112",
+     "gtd": 1
+    },
+    {
+     "p": "JA",
+     "t": "04:57",
+     "team": "BOS",
+     "who": "JJ Peterka",
+     "tag": "",
+     "ast": [
+      "C. McAvoy"
+     ],
+     "fin": false,
+     "clip": "6409772895112",
+     "gtd": 10
+    }
+   ],
+   "goalies": "Jacob Markström (FLA) 32 torjuntaa · Jeremy Swayman (BOS) 28 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "JJ Peterka",
+     "team": "BOS",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "C. McAvoy",
+     "team": "BOS",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "B. Tkachuk",
+     "team": "FLA",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "TD Garden",
+   "finStats": [
+    {
+     "name": "A. Lundell",
+     "team": "FLA",
+     "opp": "BOS",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 5,
+     "toi": "17:54"
+    },
+    {
+     "name": "A. Barkov",
+     "team": "FLA",
+     "opp": "BOS",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": -3,
+     "sog": 1,
+     "toi": "21:11"
+    },
+    {
+     "name": "E. Luostarinen",
+     "team": "FLA",
+     "opp": "BOS",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 1,
+     "toi": "15:49"
+    },
+    {
+     "name": "Niko Mikkola",
+     "team": "FLA",
+     "opp": "BOS",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "22:09"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Jacob Markström (FLA) 32 torjuntaa · Jeremy Swayman (BOS) 28 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "JJ Peterka",
+      "team": "BOS",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "C. McAvoy",
+      "team": "BOS",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "B. Tkachuk",
+      "team": "FLA",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "TD Garden",
+    "finStats": [
+     {
+      "name": "A. Lundell",
+      "team": "FLA",
+      "opp": "BOS",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 5,
+      "toi": "17:54"
+     },
+     {
+      "name": "A. Barkov",
+      "team": "FLA",
+      "opp": "BOS",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": -3,
+      "sog": 1,
+      "toi": "21:11"
+     },
+     {
+      "name": "E. Luostarinen",
+      "team": "FLA",
+      "opp": "BOS",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 1,
+      "toi": "15:49"
+     },
+     {
+      "name": "Niko Mikkola",
+      "team": "FLA",
+      "opp": "BOS",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "22:09"
+     }
+    ]
+   }
+  },
+  "2026020537": {
+   "id": 2026020537,
+   "away": "CGY",
+   "home": "BUF",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-16T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "07:08",
+     "team": "BUF",
+     "who": "Jason Zucker",
+     "tag": "",
+     "ast": [
+      "K. Helenius",
+      "J. Norris"
+     ],
+     "fin": false,
+     "clip": "6409766755112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "16:51",
+     "team": "BUF",
+     "who": "Josh Norris",
+     "tag": "",
+     "ast": [
+      "C. Timmins",
+      "K. Helenius"
+     ],
+     "fin": false,
+     "clip": "6409770323112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "09:23",
+     "team": "CGY",
+     "who": "Jahor Šaranhovitš",
+     "tag": "",
+     "ast": [
+      "Z. Whitecloud"
+     ],
+     "fin": false,
+     "clip": "6409771977112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "13:36",
+     "team": "BUF",
+     "who": "Jason Zucker",
+     "tag": "",
+     "ast": [
+      "J. Quinn",
+      "R. Dahlin"
+     ],
+     "fin": false,
+     "clip": "6409771682112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "16:04",
+     "team": "CGY",
+     "who": "Joel Farabee",
+     "tag": "",
+     "ast": [
+      "M. Gridin",
+      "S. Nemec"
+     ],
+     "fin": false,
+     "clip": "6409774817112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "19:56",
+     "team": "CGY",
+     "who": "Aydar Suniev",
+     "tag": "",
+     "ast": [
+      "Y. Sharangovich",
+      "A. Klapka"
+     ],
+     "fin": false,
+     "clip": "6409775128112",
+     "gtd": 5
+    },
+    {
+     "p": "JA",
+     "t": "03:04",
+     "team": "BUF",
+     "who": "Tage Thompson",
+     "tag": "",
+     "ast": [
+      "R. Dahlin"
+     ],
+     "fin": false,
+     "clip": "6409774373112",
+     "gtd": 20
+    }
+   ],
+   "goalies": "Dustin Wolf (CGY) 26 torjuntaa · Ukko-Pekka Luukkonen (BUF) 27 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Jason Zucker",
+     "team": "BUF",
+     "pos": "L",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "T. Thompson",
+     "team": "BUF",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Norris",
+     "team": "BUF",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "KeyBank Center",
+   "finStats": [
+    {
+     "name": "K. Helenius",
+     "team": "BUF",
+     "opp": "CGY",
+     "pos": "H",
+     "g": 0,
+     "a": 2,
+     "p": 2,
+     "pm": 2,
+     "sog": 1,
+     "toi": "15:41"
+    },
+    {
+     "name": "Ukko-Pekka Luukkonen",
+     "team": "BUF",
+     "opp": "CGY",
+     "pos": "MV",
+     "saves": 27,
+     "shots": 30,
+     "dec": "W",
+     "toi": "63:04"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Dustin Wolf (CGY) 26 torjuntaa · Ukko-Pekka Luukkonen (BUF) 27 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Jason Zucker",
+      "team": "BUF",
+      "pos": "L",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "T. Thompson",
+      "team": "BUF",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Norris",
+      "team": "BUF",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "KeyBank Center",
+    "finStats": [
+     {
+      "name": "K. Helenius",
+      "team": "BUF",
+      "opp": "CGY",
+      "pos": "H",
+      "g": 0,
+      "a": 2,
+      "p": 2,
+      "pm": 2,
+      "sog": 1,
+      "toi": "15:41"
+     },
+     {
+      "name": "Ukko-Pekka Luukkonen",
+      "team": "BUF",
+      "opp": "CGY",
+      "pos": "MV",
+      "saves": 27,
+      "shots": 30,
+      "dec": "W",
+      "toi": "63:04"
+     }
+    ]
+   }
+  },
+  "2026020540": {
+   "id": 2026020540,
+   "away": "TBL",
+   "home": "PIT",
+   "awayScore": 2,
+   "homeScore": 6,
+   "start": "2026-12-16T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "09:41",
+     "team": "PIT",
+     "who": "Samuel Girard",
+     "tag": "",
+     "ast": [
+      "B. Lizotte",
+      "C. Dewar"
+     ],
+     "fin": false,
+     "clip": "6409767453112",
+     "gtd": 5
+    },
+    {
+     "p": "1",
+     "t": "17:02",
+     "team": "PIT",
+     "who": "Bryan Rust",
+     "tag": "",
+     "ast": [
+      "S. Crosby"
+     ],
+     "fin": false,
+     "clip": "6409769068112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "08:42",
+     "team": "TBL",
+     "who": "Charle-Edouard D'Astous",
+     "tag": "",
+     "ast": [
+      "I. Mikheyev",
+      "Z. Girgensons"
+     ],
+     "fin": false,
+     "clip": "6409768730112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "11:28",
+     "team": "PIT",
+     "who": "Rickard Rakell",
+     "tag": "YV",
+     "ast": [
+      "E. Karlsson",
+      "E. Malkin"
+     ],
+     "fin": false,
+     "clip": "6409769532112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "17:26",
+     "team": "PIT",
+     "who": "Ben Kindel",
+     "tag": "",
+     "ast": [
+      "C. Dewar",
+      "N. Robertson"
+     ],
+     "fin": false,
+     "clip": "6409771405112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "00:52",
+     "team": "PIT",
+     "who": "Erik Karlsson",
+     "tag": "TM",
+     "ast": [
+      "S. Crosby",
+      "S. Stastney"
+     ],
+     "fin": false,
+     "clip": "6409772532112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "01:30",
+     "team": "TBL",
+     "who": "Gage Goncalves",
+     "tag": "",
+     "ast": [
+      "A. Cirelli",
+      "J.J. Moser"
+     ],
+     "fin": false,
+     "clip": "6409772547112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "16:31",
+     "team": "PIT",
+     "who": "Tommy Novak",
+     "tag": "TM",
+     "ast": [
+      "E. Malkin",
+      "B. Kindel"
+     ],
+     "fin": false,
+     "clip": "6409773482112",
+     "gtd": 12
+    }
+   ],
+   "goalies": "Dennis Hildeby (TBL) 13 torjuntaa · Arturs Silovs (PIT) 21 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "E. Karlsson",
+     "team": "PIT",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Arturs Silovs",
+     "team": "PIT",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.913
+    },
+    {
+     "star": 3,
+     "name": "B. Rust",
+     "team": "PIT",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "PPG Paints Arena",
+   "finStats": [
+    {
+     "name": "V. Koivunen",
+     "team": "PIT",
+     "opp": "TBL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "13:08"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Dennis Hildeby (TBL) 13 torjuntaa · Arturs Silovs (PIT) 21 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "E. Karlsson",
+      "team": "PIT",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Arturs Silovs",
+      "team": "PIT",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.913
+     },
+     {
+      "star": 3,
+      "name": "B. Rust",
+      "team": "PIT",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "PPG Paints Arena",
+    "finStats": [
+     {
+      "name": "V. Koivunen",
+      "team": "PIT",
+      "opp": "TBL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "13:08"
+     }
+    ]
+   }
   }
  }
 }
