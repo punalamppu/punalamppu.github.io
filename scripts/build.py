@@ -1305,12 +1305,12 @@ def fetch_photos(players, today):
             PHOTOS[name] = dict(m, pid=pid)
 
 
-ILLU_THEMES = [("areena", "NHL-ottelu", "Seattle Kraken game Climate Pledge Arena"), ("areena", "NHL-areena", "Climate Pledge Arena hockey interior"),
-               ("ulko", "NHL:n ulkoilmaottelu", "NHL Winter Classic"), ("ulko", "NHL:n ulkoilmaottelu", "NHL Stadium Series game"),
-               ("areena", "NHL-ottelu", "Stanley Cup Final game"), ("areena", "NHL-areena", "Madison Square Garden hockey"),
-               ("areena", "NHL-areena", "Scotiabank Arena hockey game"), ("areena", "NHL-areena", "Bell Centre hockey game"),
-               ("areena", "NHL-areena", "Capital One Arena hockey"), ("aloitus", "Aloitus NHL-ottelussa", "NHL faceoff"),
-               ("areena", "NHL-ottelu", "NHL game ice hockey arena crowd")]
+ILLU_THEMES = [("areena", "NHL-ottelu", '"at Seattle Kraken"'), ("areena", "NHL-areena", '"Climate Pledge Arena"'),
+               ("areena", "NHL-ottelu", '"Stanley Cup" game'), ("ulko", "NHL:n ulkoilmaottelu", '"Winter Classic"'),
+               ("ulko", "NHL:n ulkoilmaottelu", '"Stadium Series"'), ("areena", "NHL-areena", '"Madison Square Garden" Rangers'),
+               ("areena", "NHL-areena", '"TD Garden" Bruins'), ("areena", "NHL-areena", '"Capital One Arena" Capitals'),
+               ("areena", "NHL-areena", '"Scotiabank Arena" Maple Leafs'), ("areena", "NHL-areena", '"Bell Centre" Canadiens'),
+               ("areena", "NHL-areena", '"Rogers Place" Oilers'), ("areena", "NHL-areena", '"Ball Arena" Avalanche')]
 ILLUS = []  # [{"key", "alt", "base", "sizes", "artist", "license", "licurl", "page"}]
 
 
@@ -1324,10 +1324,10 @@ def fetch_illustrations(today):
         os.makedirs(PHOTO_DIR, exist_ok=True)
         for key, alt, q in ILLU_THEMES:
             got = 0
-            res = get("https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=20&format=json&srsearch="
+            res = get("https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=50&format=json&srsearch="
                       + quote(q)) or {}
             for hit in ((res.get("query") or {}).get("search") or []):
-                if got >= 5:
+                if got >= 6:
                     break
                 title = hit["title"]
                 if title in seen or title[5:] in (CFG.get("illuExclude") or []) or not re.search(r"\.(jpe?g|png)$", title, re.I):
