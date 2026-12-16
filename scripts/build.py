@@ -1221,10 +1221,11 @@ def fetch_photos(names_pids, today):
             PHOTOS[name] = dict(m, pid=pid)
 
 
-ILLU_THEMES = [("areena", "NHL-areena", "NHL arena hockey game"), ("areena", "Jäähalli", "ice hockey arena interior"),
-               ("kiekko", "Jääkiekko", "ice hockey puck"), ("maila", "Jääkiekkomaila", "ice hockey stick"),
-               ("luistimet", "Luistimet", "ice hockey skates"), ("jaa", "Jää", "ice rink ice surface"),
-               ("pelipaita", "Pelipaidat", "ice hockey jerseys"), ("maali", "Jääkiekkomaali", "ice hockey goal net")]
+ILLU_THEMES = [("areena", "NHL-ottelu", "National Hockey League game"), ("areena", "NHL-areena", "NHL arena ice hockey"),
+               ("areena", "Jääkiekko-ottelu", "ice hockey game players"), ("aloitus", "Aloitus", "ice hockey faceoff"),
+               ("maalivahti", "Maalivahti", "ice hockey goaltender"), ("kiekko", "Kiekko", "hockey puck"),
+               ("maila", "Mailat", "ice hockey stick"), ("luistimet", "Luistimet", "ice hockey skates"),
+               ("jaa", "Jäänhoitokone", "ice resurfacer arena")]
 ILLUS = []  # [{"key", "alt", "base", "sizes", "artist", "license", "licurl", "page"}]
 
 
@@ -1241,10 +1242,10 @@ def fetch_illustrations(today):
             res = get("https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=15&format=json&srsearch="
                       + quote(f'{q} incategory:"Quality_images"')) or {}
             for hit in ((res.get("query") or {}).get("search") or []):
-                if got >= 3:
+                if got >= 4:
                     break
                 title = hit["title"]
-                if title in seen or not re.search(r"\.(jpe?g|png)$", title, re.I):
+                if title in seen or title[5:] in (CFG.get("illuExclude") or []) or not re.search(r"\.(jpe?g|png)$", title, re.I):
                     continue
                 seen.add(title)
                 try:
