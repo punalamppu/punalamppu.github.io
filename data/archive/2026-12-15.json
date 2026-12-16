@@ -1266,6 +1266,233 @@
      }
     ]
    }
+  },
+  "2026020543": {
+   "id": 2026020543,
+   "away": "SEA",
+   "home": "NSH",
+   "awayScore": 8,
+   "homeScore": 2,
+   "start": "2026-12-16T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:08",
+     "team": "NSH",
+     "who": "Ryan O'Reilly",
+     "tag": "",
+     "ast": [
+      "M. Bourque",
+      "Nicolas Hague"
+     ],
+     "fin": false,
+     "clip": "6409768995112",
+     "gtd": 12
+    },
+    {
+     "p": "1",
+     "t": "02:30",
+     "team": "SEA",
+     "who": "Adam Larsson",
+     "tag": "",
+     "ast": [
+      "O. Fisker Molgaard"
+     ],
+     "fin": false,
+     "clip": "6409768909112",
+     "gtd": 1
+    },
+    {
+     "p": "1",
+     "t": "14:51",
+     "team": "SEA",
+     "who": "Vince Dunn",
+     "tag": "",
+     "ast": [
+      "B. McMann",
+      "F. Gaudreau"
+     ],
+     "fin": false,
+     "clip": "6409769358112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "01:20",
+     "team": "SEA",
+     "who": "Jordan Eberle",
+     "tag": "",
+     "ast": [
+      "M. Beniers",
+      "K. Kakko"
+     ],
+     "fin": false,
+     "clip": "6409772612112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "13:48",
+     "team": "SEA",
+     "who": "Jordan Eberle",
+     "tag": "",
+     "ast": [
+      "M. Beniers",
+      "K. Kakko"
+     ],
+     "fin": false,
+     "clip": "6409771867112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "16:21",
+     "team": "NSH",
+     "who": "Jonathan Marchessault",
+     "tag": "YV",
+     "ast": [
+      "R. O'Reilly",
+      "F. Forsberg"
+     ],
+     "fin": false,
+     "clip": "6409775019112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "06:35",
+     "team": "SEA",
+     "who": "Bobby McMann",
+     "tag": "",
+     "ast": [
+      "F. Gaudreau"
+     ],
+     "fin": false,
+     "clip": "6409774101112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "07:16",
+     "team": "SEA",
+     "who": "Matthew Wood",
+     "tag": "",
+     "ast": [
+      "R. Winterton"
+     ],
+     "fin": false,
+     "clip": "6409774987112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "09:50",
+     "team": "SEA",
+     "who": "Matty Beniers",
+     "tag": "",
+     "ast": [
+      "J. Eberle",
+      "R. Evans"
+     ],
+     "fin": false,
+     "clip": "6409775870112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "14:24",
+     "team": "SEA",
+     "who": "Matty Beniers",
+     "tag": "",
+     "ast": [
+      "J. Eberle",
+      "B. Montour"
+     ],
+     "fin": false,
+     "clip": "6409776947112",
+     "gtd": 11
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Bridgestone Arena",
+   "finStats": [
+    {
+     "name": "K. Kakko",
+     "team": "SEA",
+     "opp": "NSH",
+     "pos": "H",
+     "g": 0,
+     "a": 2,
+     "p": 2,
+     "pm": 3,
+     "sog": 0,
+     "toi": "14:29"
+    },
+    {
+     "name": "Justus Annunen",
+     "team": "NSH",
+     "opp": "SEA",
+     "pos": "MV",
+     "saves": 3,
+     "shots": 4,
+     "dec": "",
+     "toi": "10:10"
+    },
+    {
+     "name": "Juuse Saros",
+     "team": "NSH",
+     "opp": "SEA",
+     "pos": "MV",
+     "saves": 20,
+     "shots": 27,
+     "dec": "",
+     "toi": "49:50"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Bridgestone Arena",
+    "finStats": [
+     {
+      "name": "K. Kakko",
+      "team": "SEA",
+      "opp": "NSH",
+      "pos": "H",
+      "g": 0,
+      "a": 2,
+      "p": 2,
+      "pm": 3,
+      "sog": 0,
+      "toi": "14:29"
+     },
+     {
+      "name": "Justus Annunen",
+      "team": "NSH",
+      "opp": "SEA",
+      "pos": "MV",
+      "saves": 3,
+      "shots": 4,
+      "dec": "",
+      "toi": "10:10"
+     },
+     {
+      "name": "Juuse Saros",
+      "team": "NSH",
+      "opp": "SEA",
+      "pos": "MV",
+      "saves": 20,
+      "shots": 27,
+      "dec": "",
+      "toi": "49:50"
+     }
+    ]
+   }
   }
  }
 }
