@@ -3143,36 +3143,60 @@ def player_kind(f):
     return None
 
 
+def _vari(key, opts):
+    """Valitsee otsikkovaihtoehdon pysyvästi (sama juttu saa aina saman otsikon)."""
+    import hashlib
+    return opts[int(hashlib.md5(key.encode()).hexdigest(), 16) % len(opts)]
+
+
 def headline_one(kind, g, f):
+    """Discover-henkinen otsikko (Yle Urheilu / Jatkoaika -tyyli): värikäs verbi, nimi kärjessä,
+    lopputulos ja tarkat luvut jätetään ingressiin. Vain tilastojen tukemia väitteitä, ei kysymyksiä."""
     n = f["name"]
-    tgen = GEN.get(f["team"], place(f["team"]))
-    tnom = place(f["team"])
-    win, res = team_result(g, f["team"])
-    my, th = res.split()[-1].split("–")
-    score = f"{my}–{th}"
-    if kind == "nolla":
-        return f"Nollapeli! {n} torjui kaikki {f['saves']} laukausta – {tnom} voitti {score}"
+    t = f["team"]
+    opp = g["home"] if g["away"] == t else g["away"]
+    tg, tn, og = GEN.get(t, place(t)), place(t), GEN.get(opp, place(opp))
+    win, _ = team_result(g, t)
     gg, aa, pp = f.get("g") or 0, f.get("a") or 0, f.get("p") or 0
-    if gg and gwg_scorer(g) == n and g.get("final") == "JA":
-        return f"Jatkoaikasankari {n}! Iski {tgen} voittomaalin"
+    ot = g.get("final") == "JA"
+    gwg = bool(gg) and gwg_scorer(g) == n
+    v = lambda *o: _vari(f"{n}|{g.get('id', '')}|{kind}", o)
+    if kind == "nolla":
+        return v(f"{n} sulki maalinsa – {tn} kaatoi {og} nollapelillä",
+                 f"Mikään ei mennyt läpi: {n} pelasi nollapelin",
+                 f"{n} oli läpäisemätön – {og} hyökkäys jäi nollille")
+    if gwg and ot:
+        return v(f"{n} nousi sankariksi jatkoajalla",
+                 f"{n} ratkaisi jatkoajalla – {tn} kaatoi {og}",
+                 f"Jatkoajan ratkaisija oli {n}")
     if kind == "hattu":
-        return f"Hattutemppu! {n} iski {nw(gg)} maalia" + (f" – {tnom} voitti {score}" if win else "")
+        return v(f"{n} räjäytti hattutempun",
+                 f"Hattutemppu! {n} tykitti {nw(gg)} maalia",
+                 f"{n} oli pysäyttämätön – {og} maaliin upposi {nw(gg)} kiekkoa")
     if pp >= 4:
-        return f"Huikea yö: {n} takoi {nw(pp)} pistettä ({gg}+{aa})" + (f" – {tnom} voitti {score}" if win else "")
-    if gg and gwg_scorer(g) == n:
-        return f"{n} ratkaisi! Iski {tgen} voittomaalin" + (f" – lisäksi {nw(pp - 1)} pistettä" if pp >= 3 else "")
+        return v(f"{n} villissä vireessä – {nw(pp)} pistettä yhdessä yössä",
+                 f"{n} oli yön ykkönen: {nw(pp)} tehopistettä",
+                 f"{n} repi {og} puolustuksen riekaleiksi")
+    if gwg:
+        return v(f"{n} nousi {tg} sankariksi",
+                 f"{n} iski ratkaisun – {tn} kaatoi {og}",
+                 f"{n} vei {tg} voittoon")
     if pp == 3:
-        return f"{n} liekeissä: kolme pistettä ({gg}+{aa})" + (f" – {tnom} voitti {score}" if win else "")
+        return (v(f"{n} kantoi {tg} voittoon", f"{n} liekeissä – {tn} kaatoi {og}", f"{n} jyräsi {og} kustannuksella")
+                if win else v(f"{n} loisti, mutta {tn} kaatui", f"{n} teki kaikkensa – kolme pistettä ei riittänyt"))
     if gg == 2:
-        return f"{n} iski kahdesti" + (f" – {tnom} voitti {score}" if win else f", mutta {tnom} hävisi {score}")
+        return (v(f"{n} tuplasi – {tn} kaatoi {og}", f"{n} iski kahdesti {og} verkkoon", f"Kaksi maalia! {n} piti {tg} vauhdissa")
+                if win else v(f"{n} iski kahdesti, mutta se ei riittänyt", f"{n} tuplasi turhaan – {tn} kaatui"))
     if gg == 1:
-        return (f"{n} osui, {tnom} voitti {score}" if win else f"{n} osui, mutta {tnom} hävisi {score}")
+        return (v(f"{n} pääsi maalinteon makuun – {tn} kaatoi {og}", f"{n} osui, {tn} juhli", f"{n} sinkosi kiekon {og} verkkoon")
+                if win else v(f"{n} osui, mutta {tn} kaatui", f"{n} sinkosi kiekon {og} verkkoon – tappio silti"))
     if kind == "piste":
-        return f"{n} syötti {nw(aa)} kertaa" + (f" – {tnom} voitti {score}" if win else "")
+        return (v(f"{n} jakoi herkkuja – {nw(aa)} syöttöpistettä", f"{n} pelinrakentajana: {tn} kaatoi {og}", f"{n} veti {tg} hyökkäyksen lankoja")
+                if win else v(f"{n} syötti {nw(aa)} kertaa, mutta {tn} kaatui", f"{n} jakoi kiekkoja – {tn} jäi silti ilman voittoa"))
     sv = f.get("saves") or 0
     if win:
-        return f"{n} oli muuri: {sv} torjuntaa {tgen} voitossa"
-    return f"{n} torjui {sv} kertaa, mutta {tnom} hävisi {score}"
+        return v(f"{n} oli muuri – {og} hyökkäys ei pärjännyt", f"{n} torjui {tg} voittoon", f"{n} sulki {og} paikat")
+    return v(f"{n} teki kaikkensa, mutta {tn} kaatui", f"{n} torjui {sv} kertaa – silti tappio")
 
 
 def build_article(d, gl, data, latest):
@@ -3680,14 +3704,14 @@ def preview_article(data, D, now, arch_days=None):
     elif fo:
         fo.sort(key=lambda x: -x[0])
         _, u, fa, fh, ch = fo[0]
-        title = f"Suomalaisten kaksintaistelu yöllä: {best(fa)} vastaan {best(fh)}" + (f" – näet ilmaiseksi ({ch})" if ch else "")
+        title = f"Suomalaiset vastakkain yöllä: {best(fa)} vs. {best(fh)}" + (f" – näet ilmaiseksi ({ch})" if ch else "")
     elif frees:
         t, u, ch = frees[0]
-        title = f"Ilmaista NHL:ää tänä yönä: {tname(u['away'])} – {tname(u['home'])} ({ch})"
+        title = f"Tämän näet ilmaiseksi: {place(u['away'])} haastaa {GEN.get(u['home'], place(u['home']))} yöllä"
     elif fin_games:
         top = sorted({n for _, _, fa, fh, _, _ in fin_games for n in fa + fh}, key=lambda n: -(sk[n][6] if n in sk else 0))
-        title = (f"NHL-yö {dd}: {top[0]} ja {nw(len(top) - 1)} muuta suomalaista jäällä" if len(top) > 1
-                 else f"NHL-yö {dd}: {top[0]} ainoana suomalaisena jäällä") if top else f"NHL-yö {dd}: suomalaisia {nwi(len(fin_games))} ottelussa"
+        title = (f"{top[0]} johtaa suomalaisjoukkoa – tässä yön NHL-ottelut" if len(top) > 1
+                 else f"{top[0]} yksin suomalaisena jäällä – tässä yön NHL-ottelut") if top else "Suomalaiset jäällä – tässä yön NHL-ottelut"
     else:
         title = f"NHL-yö {dd}: ottelut ja lähetykset"
     lead = (f"NHL:ssä pelataan tänä yönä {nw(len(games)) if len(games) <= 10 else len(games)} ottelua. "
@@ -3774,11 +3798,11 @@ def roster_articles(st, data, D):
         for pid, p in now_map.items():
             o = prev.get(pid)
             if not o:
-                title = f"{p['name']} mukaan {tname(p['team'])} -joukkueen NHL-kokoonpanoon"
+                title = f"Paikka aukesi: {p['name']} nousi {GEN.get(p['team'], place(p['team']))} kokoonpanoon"
                 lead = f"{p['name']} on lisätty {tname(p['team'])} -joukkueen NHL-kokoonpanoon."
                 kind = "nousu"
             elif o["team"] != p["team"]:
-                title = f"Uusi joukkue! {p['name']} siirtyi {tname(o['team'])} -joukkueesta {tname(p['team'])} -joukkueeseen"
+                title = f"{p['name']} vaihtoi maisemaa – uusi seura on {place(p['team'])}"
                 lead = f"{p['name']} kuuluu nyt {tname(p['team'])} -joukkueen NHL-kokoonpanoon. Aiemmin hän oli {tname(o['team'])} -joukkueen kokoonpanossa."
                 kind = "siirto"
             else:
@@ -3791,7 +3815,7 @@ def roster_articles(st, data, D):
                         "title": title, "lead": lead, "html": body, "frozen": True})
         for pid, o in prev.items():
             if pid not in now_map:
-                title = f"{o['name']} putosi {tname(o['team'])} -joukkueen NHL-kokoonpanosta"
+                title = f"Karvas käänne: {o['name']} putosi {GEN.get(o['team'], place(o['team']))} kokoonpanosta"
                 lead = f"{o['name']} on poistunut {tname(o['team'])} -joukkueen NHL-kokoonpanosta."
                 body = (f"<p class='ingressi'>{esc(lead)}</p><p>Tieto perustuu NHL:n julkaisemiin joukkueiden kokoonpanoihin ({esc(fi_date(D.isoformat()))}). "
                         "Muutoksen syy, esimerkiksi siirto farmiin, kauppa tai loukkaantuminen, ei käy ilmi kokoonpanotiedoista.</p>")
@@ -3827,7 +3851,7 @@ def weekly_article(data, arch_days, D):
     a, b = dt.date.fromisoformat(days[0]), dt.date.fromisoformat(days[-1])
     rng = f"{a.day}.{a.month}.–{b.day}.{b.month}."
     best = top[0]
-    title = f"Viikon kovin suomalainen: {best[0]} takoi {best[1][4]} pistettä {best[1][1]} ottelussa"
+    title = f"Kukaan ei pystynyt parempaan: {best[0]} oli viikon kovin suomalainen"
     lead = f"Viikolla {rng} pelattiin {games} NHL-ottelua. Suomalaisista eniten pisteitä keräsi {best[0]}: {best[1][2]}+{best[1][3]}={best[1][4]} {best[1][1]} ottelussa."
     slugs = data["finnSlugs"]
     def nm(n):
