@@ -1,7 +1,9 @@
 {
  "8483497": {
   "checked": "2026-12-16",
-  "file": "Jani Nyman Cochella Firebirds at San Jose Barracuda 25 Nov 2026 04.jpg",
+  "v": 3,
+  "team": "SEA",
+  "file": "Jani Nyman and Sam Girard 2025.jpg",
   "sizes": {
    "169": [
     1200,
@@ -18,9 +20,9 @@
   },
   "license": "CC BY-SA 4.0",
   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Jesse Kornblum",
-  "page": "https://commons.wikimedia.org/wiki/File:Jani_Nyman_Cochella_Firebirds_at_San_Jose_Barracuda_25_Nov_2026_04.jpg",
-  "date": "2026-11-25"
+  "artist": "Jenn G",
+  "page": "https://commons.wikimedia.org/wiki/File:Jani_Nyman_and_Sam_Girard_2025.jpg",
+  "date": "2025-12-16"
  },
  "8475798": {
   "checked": "2026-12-16",
@@ -32,7 +34,26 @@
   "checked": "2026-12-16",
   "v": 3,
   "team": "BUF",
-  "skip": "ei kelpaavaa kuvaa nykyisen seuran asussa (1 ehdokasta)"
+  "file": "Konsta Helenius Dev Camp 2024 1.jpg",
+  "sizes": {
+   "169": [
+    1200,
+    675
+   ],
+   "43": [
+    1200,
+    900
+   ],
+   "11": [
+    1200,
+    1200
+   ]
+  },
+  "license": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Awhalen0601",
+  "page": "https://commons.wikimedia.org/wiki/File:Konsta_Helenius_Dev_Camp_2024_1.jpg",
+  "date": "2024-07-01"
  },
  "8478427": {
   "checked": "2026-12-16",
