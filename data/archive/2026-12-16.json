@@ -193,6 +193,484 @@
      }
     ]
    }
+  },
+  "2026020548": {
+   "id": 2026020548,
+   "away": "NYI",
+   "home": "COL",
+   "awayScore": 3,
+   "homeScore": 5,
+   "start": "2026-12-17T02:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "10:29",
+     "team": "NYI",
+     "who": "Matias Maccelli",
+     "tag": "",
+     "ast": [
+      "M. Schaefer",
+      "M. Chaffee"
+     ],
+     "fin": true,
+     "clip": "6409820043112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "16:19",
+     "team": "COL",
+     "who": "Nicolas Roy",
+     "tag": "YV",
+     "ast": [
+      "M. Necas",
+      "C. Makar"
+     ],
+     "fin": false,
+     "clip": "6409824252112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "09:14",
+     "team": "COL",
+     "who": "Nicolas Roy",
+     "tag": "",
+     "ast": [
+      "B. Kulak",
+      "M. DiMarsico"
+     ],
+     "fin": false,
+     "clip": "6409823421112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "13:47",
+     "team": "COL",
+     "who": "Parker Kelly",
+     "tag": "",
+     "ast": [
+      "J. Schwartz",
+      "C. Makar"
+     ],
+     "fin": false,
+     "clip": "6409823074112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "02:30",
+     "team": "NYI",
+     "who": "Jean-Gabriel Pageau",
+     "tag": "",
+     "ast": [
+      "O. Palat"
+     ],
+     "fin": false,
+     "clip": "6409825151112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "10:01",
+     "team": "COL",
+     "who": "Nicolas Roy",
+     "tag": "YV",
+     "ast": [
+      "C. Makar",
+      "M. Necas"
+     ],
+     "fin": false,
+     "clip": "6409826047112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "13:59",
+     "team": "NYI",
+     "who": "Matthew Kessel",
+     "tag": "",
+     "ast": [
+      "O. Palat"
+     ],
+     "fin": false,
+     "clip": "6409824871112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "19:28",
+     "team": "COL",
+     "who": "Artturi Lehkonen",
+     "tag": "TM",
+     "ast": [],
+     "fin": true,
+     "clip": "6409825593112",
+     "gtd": 21
+    }
+   ],
+   "goalies": "Ilja Sorokin (NYI) 9 torjuntaa · Ilya Nabokov (COL) 29 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "N. Roy",
+     "team": "COL",
+     "pos": "C",
+     "goals": 3,
+     "assists": 0,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "C. Makar",
+     "team": "COL",
+     "pos": "D",
+     "goals": 0,
+     "assists": 3,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "M. Necas",
+     "team": "COL",
+     "pos": "C",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Ball Arena",
+   "finStats": [
+    {
+     "name": "M. Maccelli",
+     "team": "NYI",
+     "opp": "COL",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 0,
+     "sog": 2,
+     "toi": "14:55"
+    },
+    {
+     "name": "A. Lehkonen",
+     "team": "COL",
+     "opp": "NYI",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 0,
+     "sog": 8,
+     "toi": "22:31"
+    }
+   ],
+   "note": "Nicolas Roy hattutemppu · Suomalaiset: Maccelli 1+0, Lehkonen 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Ilja Sorokin (NYI) 9 torjuntaa · Ilya Nabokov (COL) 29 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "N. Roy",
+      "team": "COL",
+      "pos": "C",
+      "goals": 3,
+      "assists": 0,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "C. Makar",
+      "team": "COL",
+      "pos": "D",
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "M. Necas",
+      "team": "COL",
+      "pos": "C",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Ball Arena",
+    "finStats": [
+     {
+      "name": "M. Maccelli",
+      "team": "NYI",
+      "opp": "COL",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 0,
+      "sog": 2,
+      "toi": "14:55"
+     },
+     {
+      "name": "A. Lehkonen",
+      "team": "COL",
+      "opp": "NYI",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 0,
+      "sog": 8,
+      "toi": "22:31"
+     }
+    ]
+   }
+  },
+  "2026020549": {
+   "id": 2026020549,
+   "away": "VAN",
+   "home": "ANA",
+   "awayScore": 2,
+   "homeScore": 4,
+   "start": "2026-12-17T02:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "05:43",
+     "team": "ANA",
+     "who": "Nikita Nesterenko",
+     "tag": "",
+     "ast": [
+      "S. Colangelo",
+      "A. Greer"
+     ],
+     "fin": false,
+     "clip": "6409819938112",
+     "gtd": 7
+    },
+    {
+     "p": "1",
+     "t": "09:42",
+     "team": "VAN",
+     "who": "Luke Schenn",
+     "tag": "",
+     "ast": [
+      "D. O'Connor",
+      "T. Mueller"
+     ],
+     "fin": false,
+     "clip": "6409820867112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "01:41",
+     "team": "ANA",
+     "who": "Beckett Sennecke",
+     "tag": "YV",
+     "ast": [
+      "L. Carlsson",
+      "J. LaCombe"
+     ],
+     "fin": false,
+     "clip": "6409820769112",
+     "gtd": 18
+    },
+    {
+     "p": "2",
+     "t": "07:22",
+     "team": "VAN",
+     "who": "Brendan Gallagher",
+     "tag": "",
+     "ast": [
+      "L. Ohgren",
+      "K. Kudryavtsev"
+     ],
+     "fin": false,
+     "clip": "6409823920112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "02:54",
+     "team": "ANA",
+     "who": "Cutter Gauthier",
+     "tag": "",
+     "ast": [
+      "R. Poehling",
+      "S. Solberg"
+     ],
+     "fin": false,
+     "clip": "6409826030112",
+     "gtd": 29
+    },
+    {
+     "p": "3",
+     "t": "18:24",
+     "team": "ANA",
+     "who": "Alex Killorn",
+     "tag": "TM",
+     "ast": [
+      "B. Sennecke"
+     ],
+     "fin": false,
+     "clip": "6409826576112",
+     "gtd": 7
+    }
+   ],
+   "goalies": "Leevi Meriläinen (VAN) 26 torjuntaa · Ville Husso (ANA) 17 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "C. Gauthier",
+     "team": "ANA",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "B. Sennecke",
+     "team": "ANA",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "N. Nesterenko",
+     "team": "ANA",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Honda Center",
+   "finStats": [
+    {
+     "name": "Leevi Meriläinen",
+     "team": "VAN",
+     "opp": "ANA",
+     "pos": "MV",
+     "saves": 26,
+     "shots": 29,
+     "dec": "L",
+     "toi": "58:18"
+    },
+    {
+     "name": "M. Granlund",
+     "team": "ANA",
+     "opp": "VAN",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 0,
+     "toi": "18:17"
+    },
+    {
+     "name": "Ville Husso",
+     "team": "ANA",
+     "opp": "VAN",
+     "pos": "MV",
+     "saves": 17,
+     "shots": 19,
+     "dec": "W",
+     "toi": "60:00"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Leevi Meriläinen (VAN) 26 torjuntaa · Ville Husso (ANA) 17 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "C. Gauthier",
+      "team": "ANA",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "B. Sennecke",
+      "team": "ANA",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "N. Nesterenko",
+      "team": "ANA",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Honda Center",
+    "finStats": [
+     {
+      "name": "Leevi Meriläinen",
+      "team": "VAN",
+      "opp": "ANA",
+      "pos": "MV",
+      "saves": 26,
+      "shots": 29,
+      "dec": "L",
+      "toi": "58:18"
+     },
+     {
+      "name": "M. Granlund",
+      "team": "ANA",
+      "opp": "VAN",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 0,
+      "toi": "18:17"
+     },
+     {
+      "name": "Ville Husso",
+      "team": "ANA",
+      "opp": "VAN",
+      "pos": "MV",
+      "saves": 17,
+      "shots": 19,
+      "dec": "W",
+      "toi": "60:00"
+     }
+    ]
+   }
   }
  }
 }
