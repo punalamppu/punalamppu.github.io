@@ -1,0 +1,198 @@
+{
+ "gameDate": "2026-12-16",
+ "games": {
+  "2026020547": {
+   "id": 2026020547,
+   "away": "NYR",
+   "home": "PHI",
+   "awayScore": 2,
+   "homeScore": 4,
+   "start": "2026-12-17T00:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "02:22",
+     "team": "PHI",
+     "who": "Matvei Mitškov",
+     "tag": "",
+     "ast": [
+      "N. Cates",
+      "M. Bunting"
+     ],
+     "fin": false,
+     "clip": "6409816802112",
+     "gtd": 16
+    },
+    {
+     "p": "1",
+     "t": "19:49",
+     "team": "PHI",
+     "who": "Sean Couturier",
+     "tag": "",
+     "ast": [
+      "P. Martone"
+     ],
+     "fin": false,
+     "clip": "6409818876112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "02:19",
+     "team": "PHI",
+     "who": "Denver Barkey",
+     "tag": "",
+     "ast": [
+      "S. Benoit"
+     ],
+     "fin": false,
+     "clip": "6409819882112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "11:23",
+     "team": "NYR",
+     "who": "Alexis Lafrenière",
+     "tag": "YV",
+     "ast": [
+      "A. Fox",
+      "J. Miller"
+     ],
+     "fin": false,
+     "clip": "6409822099112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "13:06",
+     "team": "NYR",
+     "who": "Alexis Lafrenière",
+     "tag": "YV",
+     "ast": [
+      "A. Fox",
+      "M. Zibanejad"
+     ],
+     "fin": false,
+     "clip": "6409821170112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "19:43",
+     "team": "PHI",
+     "who": "Christian Dvorak",
+     "tag": "TM",
+     "ast": [
+      "Denver Barkey"
+     ],
+     "fin": false,
+     "clip": "6409823314112",
+     "gtd": 6
+    }
+   ],
+   "goalies": "Dylan Garand (NYR) 26 torjuntaa · Joseph Woll (PHI) 24 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Denver Barkey",
+     "team": "PHI",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "A. Lafrenière",
+     "team": "NYR",
+     "pos": "L",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "P. Martone",
+     "team": "PHI",
+     "pos": "R",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Xfinity Mobile Arena",
+   "finStats": [
+    {
+     "name": "R. Ristolainen",
+     "team": "PHI",
+     "opp": "NYR",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 2,
+     "sog": 4,
+     "toi": "19:41"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Dylan Garand (NYR) 26 torjuntaa · Joseph Woll (PHI) 24 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Denver Barkey",
+      "team": "PHI",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "A. Lafrenière",
+      "team": "NYR",
+      "pos": "L",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "P. Martone",
+      "team": "PHI",
+      "pos": "R",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Xfinity Mobile Arena",
+    "finStats": [
+     {
+      "name": "R. Ristolainen",
+      "team": "PHI",
+      "opp": "NYR",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 2,
+      "sog": 4,
+      "toi": "19:41"
+     }
+    ]
+   }
+  }
+ }
+}
