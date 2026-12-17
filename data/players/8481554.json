@@ -30,14 +30,14 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "assists": 13,
+    "assists": 15,
     "gameWinningGoals": 2,
-    "gamesPlayed": 31,
+    "gamesPlayed": 32,
     "goals": 6,
     "otGoals": 0,
     "pim": 4,
-    "plusMinus": -2,
-    "points": 19,
+    "plusMinus": 1,
+    "points": 21,
     "powerPlayGoals": 0,
     "powerPlayPoints": 4,
     "shootingPctg": 0.166667,
@@ -46,14 +46,14 @@
     "shots": 36
    },
    "career": {
-    "assists": 130,
+    "assists": 132,
     "gameWinningGoals": 15,
-    "gamesPlayed": 475,
+    "gamesPlayed": 476,
     "goals": 90,
     "otGoals": 1,
     "pim": 122,
-    "plusMinus": 14,
-    "points": 220,
+    "plusMinus": 17,
+    "points": 222,
     "powerPlayGoals": 12,
     "powerPlayPoints": 42,
     "shootingPctg": 0.12869999999999998,
@@ -65,16 +65,16 @@
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 130,
+   "assists": 132,
    "avgToi": "14:44",
    "faceoffWinningPctg": 0.4507,
    "gameWinningGoals": 15,
-   "gamesPlayed": 475,
+   "gamesPlayed": 476,
    "goals": 90,
    "otGoals": 1,
    "pim": 122,
-   "plusMinus": 14,
-   "points": 220,
+   "plusMinus": 17,
+   "points": 222,
    "powerPlayGoals": 12,
    "powerPlayPoints": 42,
    "shootingPctg": 0.12869999999999998,
@@ -102,6 +102,24 @@
   }
  },
  "last5Games": [
+  {
+   "assists": 2,
+   "gameDate": "2026-12-15",
+   "gameId": 2026020543,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "NSH",
+   "pim": 0,
+   "plusMinus": 3,
+   "points": 2,
+   "powerPlayGoals": 0,
+   "shifts": 20,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "SEA",
+   "toi": "14:29"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-12",
@@ -173,24 +191,6 @@
    "shots": 2,
    "teamAbbrev": "SEA",
    "toi": "18:01"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-12-04",
-   "gameId": 2026020463,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "ANA",
-   "pim": 0,
-   "plusMinus": -1,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 22,
-   "shorthandedGoals": 0,
-   "shots": 0,
-   "teamAbbrev": "SEA",
-   "toi": "18:46"
   }
  ],
  "isActive": true,
@@ -592,18 +592,18 @@
    }
   },
   {
-   "assists": 13,
-   "avgToi": "15:18",
+   "assists": 15,
+   "avgToi": "15:16",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 2,
-   "gamesPlayed": 31,
+   "gamesPlayed": 32,
    "goals": 6,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
    "pim": 4,
-   "plusMinus": -2,
-   "points": 19,
+   "plusMinus": 1,
+   "points": 21,
    "powerPlayGoals": 0,
    "powerPlayPoints": 4,
    "season": 20262027,
@@ -707,7 +707,7 @@
    "sv": null
   }
  ],
- "_fetched": "2026-12-16",
+ "_fetched": "2026-12-17",
  "gameLog": [
   [
    "2026-10-01",
