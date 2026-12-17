@@ -671,6 +671,176 @@
      }
     ]
    }
+  },
+  "2026020550": {
+   "id": 2026020550,
+   "away": "SJS",
+   "home": "VGK",
+   "awayScore": 4,
+   "homeScore": 3,
+   "start": "2026-12-17T03:00:00Z",
+   "final": "VL",
+   "goals": [
+    {
+     "p": "1",
+     "t": "02:08",
+     "team": "VGK",
+     "who": "Jeremy Lauzon",
+     "tag": "",
+     "ast": [
+      "R. Lavoie",
+      "B. Bowman"
+     ],
+     "fin": false,
+     "clip": "6409823149112",
+     "gtd": 3
+    },
+    {
+     "p": "1",
+     "t": "07:13",
+     "team": "SJS",
+     "who": "Will Smith",
+     "tag": "",
+     "ast": [
+      "Macklin Celebrini",
+      "I. Stenberg"
+     ],
+     "fin": false,
+     "clip": "6409822260112",
+     "gtd": 15
+    },
+    {
+     "p": "1",
+     "t": "10:25",
+     "team": "VGK",
+     "who": "Trevor Connelly",
+     "tag": "YV",
+     "ast": [
+      "M. Stone",
+      "M. Marner"
+     ],
+     "fin": false,
+     "clip": "6409824236112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "02:56",
+     "team": "SJS",
+     "who": "Kiefer Sherwood",
+     "tag": "",
+     "ast": [
+      "M. Kesselring",
+      "M. Marchment"
+     ],
+     "fin": false,
+     "clip": "6409826147112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "10:01",
+     "team": "VGK",
+     "who": "Shea Theodore",
+     "tag": "YV",
+     "ast": [
+      "B. Bowman",
+      "I. Barbashev"
+     ],
+     "fin": false,
+     "clip": "6409824302112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "00:18",
+     "team": "SJS",
+     "who": "Tyler Toffoli",
+     "tag": "YV",
+     "ast": [
+      "I. Stenberg",
+      "L. Cagnoni"
+     ],
+     "fin": false,
+     "clip": "6409827860112",
+     "gtd": 10
+    }
+   ],
+   "goalies": "Yaroslav Askarov (SJS) 30 torjuntaa · Adin Hill (VGK) 15 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Macklin Celebrini",
+     "team": "SJS",
+     "pos": "C",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "B. Bowman",
+     "team": "VGK",
+     "pos": "R",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Shea Theodore",
+     "team": "VGK",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "T-Mobile Arena",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "Yaroslav Askarov (SJS) 30 torjuntaa · Adin Hill (VGK) 15 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "pos": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "B. Bowman",
+      "team": "VGK",
+      "pos": "R",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Shea Theodore",
+      "team": "VGK",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "T-Mobile Arena",
+    "finStats": []
+   }
   }
  }
 }
