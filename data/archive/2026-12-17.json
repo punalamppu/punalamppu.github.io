@@ -740,7 +740,7 @@
      "gtd": 6
     }
    ],
-   "goalies": "A. Forsberg (LAK) 6 torjuntaa · S. Murashov (PIT) 43 torjuntaa",
+   "goalies": "A. Forsberg (LAK) 6 torjuntaa · D. Kuemper (LAK) 6 torjuntaa · S. Murashov (PIT) 43 torjuntaa",
    "threeStars": [
     {
      "star": 1,
@@ -816,7 +816,7 @@
    "recapUrl": "https://www.nhl.com/video/lak-at-pit-recap-6409871877112",
    "videoId": "",
    "details": {
-    "goalies": "A. Forsberg (LAK) 6 torjuntaa · S. Murashov (PIT) 43 torjuntaa",
+    "goalies": "A. Forsberg (LAK) 6 torjuntaa · D. Kuemper (LAK) 6 torjuntaa · S. Murashov (PIT) 43 torjuntaa",
     "threeStars": [
      {
       "star": 1,
@@ -1040,6 +1040,346 @@
       "pm": 0,
       "sog": 0,
       "toi": "08:45"
+     }
+    ]
+   }
+  },
+  "2026020557": {
+   "id": 2026020557,
+   "away": "DAL",
+   "home": "EDM",
+   "awayScore": 1,
+   "homeScore": 5,
+   "start": "2026-12-18T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "06:41",
+     "team": "EDM",
+     "who": "Leon Draisaitl",
+     "tag": "",
+     "ast": [
+      "E. Bouchard",
+      "V. Podkolzin"
+     ],
+     "fin": false,
+     "clip": "6409868136112",
+     "gtd": 30
+    },
+    {
+     "p": "1",
+     "t": "16:25",
+     "team": "EDM",
+     "who": "Owen Michaels",
+     "tag": "",
+     "ast": [
+      "K. Kapanen",
+      "C. Dach"
+     ],
+     "fin": false,
+     "clip": "6409870895112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "00:49",
+     "team": "EDM",
+     "who": "Leon Draisaitl",
+     "tag": "YV",
+     "ast": [
+      "C. McDavid",
+      "R. Nugent-Hopkins"
+     ],
+     "fin": false,
+     "clip": "6409871485112",
+     "gtd": 31
+    },
+    {
+     "p": "3",
+     "t": "02:05",
+     "team": "EDM",
+     "who": "Connor McDavid",
+     "tag": "",
+     "ast": [
+      "L. Draisaitl",
+      "E. Bouchard"
+     ],
+     "fin": false,
+     "clip": "6409872555112",
+     "gtd": 23
+    },
+    {
+     "p": "3",
+     "t": "03:54",
+     "team": "DAL",
+     "who": "Jason Robertson",
+     "tag": "",
+     "ast": [
+      "T. Harley",
+      "M. Heiskanen"
+     ],
+     "fin": false,
+     "clip": "6409873638112",
+     "gtd": 18
+    },
+    {
+     "p": "3",
+     "t": "16:20",
+     "team": "EDM",
+     "who": "Connor McDavid",
+     "tag": "TM",
+     "ast": [
+      "L. Draisaitl",
+      "C. Murphy"
+     ],
+     "fin": false,
+     "clip": "6409873566112",
+     "gtd": 24
+    }
+   ],
+   "goalies": "C. DeSmith (DAL) 22 torjuntaa · D. Levi (EDM) 21 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "L. Draisaitl",
+     "team": "EDM",
+     "pos": "C",
+     "goals": 2,
+     "assists": 2,
+     "points": 4,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "K. Kapanen",
+     "team": "EDM",
+     "pos": "R",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "D. Levi",
+     "team": "EDM",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.955
+    }
+   ],
+   "venue": "Rogers Place",
+   "finStats": [
+    {
+     "name": "J. Kiviranta",
+     "team": "DAL",
+     "opp": "EDM",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "09:55"
+    },
+    {
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "EDM",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 2,
+     "toi": "17:11"
+    },
+    {
+     "name": "A. Hyry",
+     "team": "DAL",
+     "opp": "EDM",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 0,
+     "toi": "15:06"
+    },
+    {
+     "name": "M. Rantanen",
+     "team": "DAL",
+     "opp": "EDM",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 4,
+     "toi": "18:39"
+    },
+    {
+     "name": "M. Heiskanen",
+     "team": "DAL",
+     "opp": "EDM",
+     "pos": "P",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": -2,
+     "sog": 0,
+     "toi": "26:53"
+    },
+    {
+     "name": "E. Lindell",
+     "team": "DAL",
+     "opp": "EDM",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -3,
+     "sog": 1,
+     "toi": "19:36"
+    },
+    {
+     "name": "K. Kapanen",
+     "team": "EDM",
+     "opp": "DAL",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 4,
+     "toi": "18:50"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "C. DeSmith (DAL) 22 torjuntaa · D. Levi (EDM) 21 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "L. Draisaitl",
+      "team": "EDM",
+      "pos": "C",
+      "goals": 2,
+      "assists": 2,
+      "points": 4,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "K. Kapanen",
+      "team": "EDM",
+      "pos": "R",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "D. Levi",
+      "team": "EDM",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.955
+     }
+    ],
+    "venue": "Rogers Place",
+    "finStats": [
+     {
+      "name": "J. Kiviranta",
+      "team": "DAL",
+      "opp": "EDM",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "09:55"
+     },
+     {
+      "name": "R. Hintz",
+      "team": "DAL",
+      "opp": "EDM",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 2,
+      "toi": "17:11"
+     },
+     {
+      "name": "A. Hyry",
+      "team": "DAL",
+      "opp": "EDM",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 0,
+      "toi": "15:06"
+     },
+     {
+      "name": "M. Rantanen",
+      "team": "DAL",
+      "opp": "EDM",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 4,
+      "toi": "18:39"
+     },
+     {
+      "name": "M. Heiskanen",
+      "team": "DAL",
+      "opp": "EDM",
+      "pos": "P",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": -2,
+      "sog": 0,
+      "toi": "26:53"
+     },
+     {
+      "name": "E. Lindell",
+      "team": "DAL",
+      "opp": "EDM",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -3,
+      "sog": 1,
+      "toi": "19:36"
+     },
+     {
+      "name": "K. Kapanen",
+      "team": "EDM",
+      "opp": "DAL",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 4,
+      "toi": "18:50"
      }
     ]
    }
