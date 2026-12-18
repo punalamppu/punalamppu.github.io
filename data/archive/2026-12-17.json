@@ -586,7 +586,7 @@
      "gtd": 2
     }
    ],
-   "goalies": "D. Wolf (CGY) 38 torjuntaa · D. Hildeby (TBL) 24 torjuntaa",
+   "goalies": "D. Wolf (CGY) 38 torjuntaa · D. Hildeby (TBL) 25 torjuntaa",
    "threeStars": [
     {
      "star": 1,
@@ -622,10 +622,10 @@
    "venue": "Benchmark International Arena",
    "finStats": [],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/cgy-at-tbl-recap-6409873240112",
    "videoId": "",
    "details": {
-    "goalies": "D. Wolf (CGY) 38 torjuntaa · D. Hildeby (TBL) 24 torjuntaa",
+    "goalies": "D. Wolf (CGY) 38 torjuntaa · D. Hildeby (TBL) 25 torjuntaa",
     "threeStars": [
      {
       "star": 1,
@@ -886,6 +886,160 @@
       "pm": -1,
       "sog": 0,
       "toi": "11:40"
+     }
+    ]
+   }
+  },
+  "2026020553": {
+   "id": 2026020553,
+   "away": "TOR",
+   "home": "NJD",
+   "awayScore": 1,
+   "homeScore": 2,
+   "start": "2026-12-18T00:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:22",
+     "team": "NJD",
+     "who": "Nico Hischier",
+     "tag": "",
+     "ast": [
+      "A. Gritsyuk",
+      "L. Evangelista"
+     ],
+     "fin": false,
+     "clip": "6409866794112",
+     "gtd": 18
+    },
+    {
+     "p": "2",
+     "t": "08:57",
+     "team": "NJD",
+     "who": "Connor Brown",
+     "tag": "",
+     "ast": [
+      "T. Meier",
+      "D. Hamilton"
+     ],
+     "fin": false,
+     "clip": "6409870988112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "19:56",
+     "team": "TOR",
+     "who": "Kirill Martšenko",
+     "tag": "",
+     "ast": [
+      "D. Raddysh",
+      "W. Nylander"
+     ],
+     "fin": false,
+     "clip": "6409874110112",
+     "gtd": 7
+    }
+   ],
+   "goalies": "A. Stolarz (TOR) 19 torjuntaa · C. Hellebuyck (NJD) 19 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "C. Hellebuyck",
+     "team": "NJD",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.95
+    },
+    {
+     "star": 2,
+     "name": "C. Brown",
+     "team": "NJD",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "N. Hischier",
+     "team": "NJD",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Prudential Center",
+   "finStats": [
+    {
+     "name": "L. Hämeenaho",
+     "team": "NJD",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "08:45"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Stolarz (TOR) 19 torjuntaa · C. Hellebuyck (NJD) 19 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "C. Hellebuyck",
+      "team": "NJD",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.95
+     },
+     {
+      "star": 2,
+      "name": "C. Brown",
+      "team": "NJD",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "N. Hischier",
+      "team": "NJD",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Prudential Center",
+    "finStats": [
+     {
+      "name": "L. Hämeenaho",
+      "team": "NJD",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "08:45"
      }
     ]
    }
