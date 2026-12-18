@@ -1,0 +1,484 @@
+{
+ "gameDate": "2026-12-17",
+ "games": {
+  "2026020551": {
+   "id": 2026020551,
+   "away": "STL",
+   "home": "BOS",
+   "awayScore": 5,
+   "homeScore": 3,
+   "start": "2026-12-18T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "02:56",
+     "team": "STL",
+     "who": "Jake Neighbours",
+     "tag": "",
+     "ast": [
+      "C. Fowler",
+      "R. Thomas"
+     ],
+     "fin": false,
+     "clip": "6409864788112",
+     "gtd": 9
+    },
+    {
+     "p": "1",
+     "t": "04:11",
+     "team": "STL",
+     "who": "Mason McTavish",
+     "tag": "",
+     "ast": [
+      "J. Barron"
+     ],
+     "fin": false,
+     "clip": "6409866139112",
+     "gtd": 11
+    },
+    {
+     "p": "1",
+     "t": "08:20",
+     "team": "STL",
+     "who": "Aleksei Toroptšenko",
+     "tag": "AV",
+     "ast": [
+      "P. Suter"
+     ],
+     "fin": false,
+     "clip": "6409866161112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "04:22",
+     "team": "BOS",
+     "who": "Marat Husnutdinov",
+     "tag": "",
+     "ast": [
+      "W. Borgen",
+      "J. Peterka"
+     ],
+     "fin": false,
+     "clip": "6409867977112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "10:30",
+     "team": "STL",
+     "who": "Ross Johnston",
+     "tag": "",
+     "ast": [
+      "P. Suter",
+      "A. Toropchenko"
+     ],
+     "fin": false,
+     "clip": "6409867997112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "12:28",
+     "team": "STL",
+     "who": "Mason McTavish",
+     "tag": "",
+     "ast": [
+      "C. Parayko",
+      "J. Berggren"
+     ],
+     "fin": false,
+     "clip": "6409870740112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "16:47",
+     "team": "BOS",
+     "who": "Morgan Geekie",
+     "tag": "",
+     "ast": [
+      "D. Pastrnak",
+      "P. Zacha"
+     ],
+     "fin": false,
+     "clip": "6409868420112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "14:44",
+     "team": "BOS",
+     "who": "Sean Kuraly",
+     "tag": "",
+     "ast": [
+      "J. Hagens"
+     ],
+     "fin": false,
+     "clip": "6409870845112",
+     "gtd": 2
+    }
+   ],
+   "goalies": "J. Hofer (STL) 28 torjuntaa · J. Swayman (BOS) 9 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Toropchenko",
+     "team": "STL",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "P. Suter",
+     "team": "STL",
+     "pos": "C",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "M. Geekie",
+     "team": "BOS",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "TD Garden",
+   "finStats": [
+    {
+     "name": "A. Kaskimäki",
+     "team": "STL",
+     "opp": "BOS",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 4,
+     "toi": "14:29"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Hofer (STL) 28 torjuntaa · J. Swayman (BOS) 9 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Toropchenko",
+      "team": "STL",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "P. Suter",
+      "team": "STL",
+      "pos": "C",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "M. Geekie",
+      "team": "BOS",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "TD Garden",
+    "finStats": [
+     {
+      "name": "A. Kaskimäki",
+      "team": "STL",
+      "opp": "BOS",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 4,
+      "toi": "14:29"
+     }
+    ]
+   }
+  },
+  "2026020555": {
+   "id": 2026020555,
+   "away": "DET",
+   "home": "WSH",
+   "awayScore": 4,
+   "homeScore": 1,
+   "start": "2026-12-18T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:18",
+     "team": "DET",
+     "who": "Alex DeBrincat",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409864385112",
+     "gtd": 12
+    },
+    {
+     "p": "1",
+     "t": "03:25",
+     "team": "DET",
+     "who": "Lucas Raymond",
+     "tag": "",
+     "ast": [
+      "A. Copp",
+      "V. Arvidsson"
+     ],
+     "fin": false,
+     "clip": "6409864600112",
+     "gtd": 13
+    },
+    {
+     "p": "2",
+     "t": "07:26",
+     "team": "WSH",
+     "who": "Jordan Kyrou",
+     "tag": "",
+     "ast": [
+      "P. Dubois",
+      "R. Sandin"
+     ],
+     "fin": false,
+     "clip": "6409867332112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "07:03",
+     "team": "DET",
+     "who": "Michael Brandsegg-Nygård",
+     "tag": "",
+     "ast": [
+      "J. Faulk",
+      "S. Edvinsson"
+     ],
+     "fin": false,
+     "clip": "6409869929112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "16:21",
+     "team": "DET",
+     "who": "Marco Kasper",
+     "tag": "TM",
+     "ast": [
+      "L. Raymond",
+      "A. Copp"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 2
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Capital One Arena",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Capital One Arena",
+    "finStats": []
+   }
+  },
+  "2026020556": {
+   "id": 2026020556,
+   "away": "SEA",
+   "home": "CBJ",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-18T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "05:29",
+     "team": "CBJ",
+     "who": "Luca Del Bel Belluz",
+     "tag": "",
+     "ast": [
+      "K. Johnson"
+     ],
+     "fin": false,
+     "clip": "6409864798112",
+     "gtd": 6
+    },
+    {
+     "p": "1",
+     "t": "15:11",
+     "team": "SEA",
+     "who": "Ryan Winterton",
+     "tag": "",
+     "ast": [
+      "J. Firkus"
+     ],
+     "fin": false,
+     "clip": "6409867263112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "05:54",
+     "team": "SEA",
+     "who": "Ryan Winterton",
+     "tag": "",
+     "ast": [
+      "J. Firkus",
+      "B. Montour"
+     ],
+     "fin": false,
+     "clip": "6409867315112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "09:07",
+     "team": "CBJ",
+     "who": "Cole Sillinger",
+     "tag": "",
+     "ast": [
+      "D. Fabbro",
+      "J. Christiansen"
+     ],
+     "fin": false,
+     "clip": "6409870365112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "11:04",
+     "team": "CBJ",
+     "who": "Zach Werenski",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409869013112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "18:12",
+     "team": "SEA",
+     "who": "Kaapo Kakko",
+     "tag": "",
+     "ast": [
+      "C. Stephenson",
+      "M. Beniers"
+     ],
+     "fin": true,
+     "clip": "6409871514112",
+     "gtd": 7
+    },
+    {
+     "p": "JA",
+     "t": "03:55",
+     "team": "CBJ",
+     "who": "Matthew Knies",
+     "tag": "",
+     "ast": [
+      "K. Johnson",
+      "Z. Werenski"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 10
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Nationwide Arena",
+   "finStats": [
+    {
+     "name": "K. Kakko",
+     "team": "SEA",
+     "opp": "CBJ",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 0,
+     "sog": 4,
+     "toi": "16:00"
+    },
+    {
+     "name": "M. Pyyhtiä",
+     "team": "CBJ",
+     "opp": "SEA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "11:23"
+    }
+   ],
+   "note": "Suomalaiset: Kakko 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Nationwide Arena",
+    "finStats": [
+     {
+      "name": "K. Kakko",
+      "team": "SEA",
+      "opp": "CBJ",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 0,
+      "sog": 4,
+      "toi": "16:00"
+     },
+     {
+      "name": "M. Pyyhtiä",
+      "team": "CBJ",
+      "opp": "SEA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "11:23"
+     }
+    ]
+   }
+  }
+ }
+}
