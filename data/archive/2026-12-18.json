@@ -1,0 +1,225 @@
+{
+ "gameDate": "2026-12-18",
+ "games": {
+  "2026020560": {
+   "id": 2026020560,
+   "away": "CHI",
+   "home": "OTT",
+   "awayScore": 5,
+   "homeScore": 1,
+   "start": "2026-12-18T18:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "15:56",
+     "team": "CHI",
+     "who": "Tyler Bertuzzi",
+     "tag": "",
+     "ast": [
+      "A. Frondell",
+      "S. Rinzel"
+     ],
+     "fin": false,
+     "clip": "6409898903112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "01:30",
+     "team": "CHI",
+     "who": "Oliver Moore",
+     "tag": "",
+     "ast": [
+      "F. Nazar",
+      "W. Kaiser"
+     ],
+     "fin": false,
+     "clip": "6409904234112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "11:33",
+     "team": "CHI",
+     "who": "Artyom Levshunov",
+     "tag": "",
+     "ast": [
+      "C. Smith",
+      "T. Teräväinen"
+     ],
+     "fin": false,
+     "clip": "6409903863112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "12:43",
+     "team": "OTT",
+     "who": "Andre Burakovsky",
+     "tag": "",
+     "ast": [
+      "M. Amadio",
+      "A. Zub"
+     ],
+     "fin": false,
+     "clip": "6409903869112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "17:16",
+     "team": "CHI",
+     "who": "Oliver Moore",
+     "tag": "TM",
+     "ast": [
+      "F. Nazar",
+      "A. Levshunov"
+     ],
+     "fin": false,
+     "clip": "6409903657112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "19:59",
+     "team": "CHI",
+     "who": "Teuvo Teräväinen",
+     "tag": "YV",
+     "ast": [
+      "I. Cole",
+      "R. Greene"
+     ],
+     "fin": true,
+     "clip": "6409904175112",
+     "gtd": 6
+    }
+   ],
+   "goalies": "D. Commesso (CHI) 22 torjuntaa · L. Ullmark (OTT) 25 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "O. Moore",
+     "team": "CHI",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "D. Commesso",
+     "team": "CHI",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.957
+    },
+    {
+     "star": 3,
+     "name": "A. Burakovsky",
+     "team": "OTT",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "PSD Bank Dome",
+   "finStats": [
+    {
+     "name": "T. Teräväinen",
+     "team": "CHI",
+     "opp": "OTT",
+     "pos": "H",
+     "g": 1,
+     "a": 1,
+     "p": 2,
+     "pm": 1,
+     "sog": 3,
+     "toi": "16:04"
+    },
+    {
+     "name": "N. Matinpalo",
+     "team": "OTT",
+     "opp": "CHI",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 0,
+     "toi": "16:15"
+    }
+   ],
+   "note": "Suomalaiset: Teräväinen 1+0",
+   "recapUrl": "https://www.nhl.com/video/chi-at-ott-recap-6409904181112",
+   "videoId": "",
+   "details": {
+    "goalies": "D. Commesso (CHI) 22 torjuntaa · L. Ullmark (OTT) 25 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "O. Moore",
+      "team": "CHI",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "D. Commesso",
+      "team": "CHI",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.957
+     },
+     {
+      "star": 3,
+      "name": "A. Burakovsky",
+      "team": "OTT",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "PSD Bank Dome",
+    "finStats": [
+     {
+      "name": "T. Teräväinen",
+      "team": "CHI",
+      "opp": "OTT",
+      "pos": "H",
+      "g": 1,
+      "a": 1,
+      "p": 2,
+      "pm": 1,
+      "sog": 3,
+      "toi": "16:04"
+     },
+     {
+      "name": "N. Matinpalo",
+      "team": "OTT",
+      "opp": "CHI",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 0,
+      "toi": "16:15"
+     }
+    ]
+   }
+  }
+ }
+}

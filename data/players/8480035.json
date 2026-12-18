@@ -1,0 +1,634 @@
+{
+ "playerId": 8480035,
+ "firstName": {
+  "default": "Henri"
+ },
+ "lastName": {
+  "default": "Jokiharju"
+ },
+ "currentTeamAbbrev": "BOS",
+ "position": "D",
+ "sweaterNumber": 20,
+ "birthDate": "1999-06-17",
+ "birthCity": {
+  "default": "Oulu",
+  "sv": "Uleåborg"
+ },
+ "birthStateProvince": null,
+ "birthCountry": "FIN",
+ "heightInCentimeters": 183,
+ "weightInKilograms": 88,
+ "shootsCatches": "R",
+ "draftDetails": {
+  "year": 2017,
+  "teamAbbrev": "CHI",
+  "round": 1,
+  "pickInRound": 29,
+  "overallPick": 29
+ },
+ "featuredStats": {
+  "season": 20252026,
+  "regularSeason": {
+   "subSeason": {
+    "assists": 13,
+    "gameWinningGoals": 1,
+    "gamesPlayed": 41,
+    "goals": 2,
+    "otGoals": 0,
+    "pim": 14,
+    "plusMinus": 2,
+    "points": 15,
+    "powerPlayGoals": 0,
+    "powerPlayPoints": 2,
+    "shootingPctg": 0.05,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 0,
+    "shots": 40
+   },
+   "career": {
+    "assists": 91,
+    "gameWinningGoals": 4,
+    "gamesPlayed": 448,
+    "goals": 21,
+    "otGoals": 1,
+    "pim": 154,
+    "plusMinus": -15,
+    "points": 112,
+    "powerPlayGoals": 1,
+    "powerPlayPoints": 9,
+    "shootingPctg": 0.0392,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 1,
+    "shots": 535
+   }
+  },
+  "playoffs": {
+   "subSeason": {
+    "assists": 0,
+    "gameWinningGoals": 0,
+    "gamesPlayed": 2,
+    "goals": 0,
+    "otGoals": 0,
+    "pim": 0,
+    "plusMinus": 1,
+    "points": 0,
+    "powerPlayGoals": 0,
+    "powerPlayPoints": 0,
+    "shootingPctg": 0.0,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 0,
+    "shots": 4
+   },
+   "career": {
+    "assists": 0,
+    "gameWinningGoals": 0,
+    "gamesPlayed": 2,
+    "goals": 0,
+    "otGoals": 0,
+    "pim": 0,
+    "plusMinus": 1,
+    "points": 0,
+    "powerPlayGoals": 0,
+    "powerPlayPoints": 0,
+    "shootingPctg": 0.0,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 0,
+    "shots": 4
+   }
+  }
+ },
+ "careerTotals": {
+  "regularSeason": {
+   "assists": 91,
+   "avgToi": "19:03",
+   "gameWinningGoals": 4,
+   "gamesPlayed": 448,
+   "goals": 21,
+   "otGoals": 1,
+   "pim": 154,
+   "plusMinus": -15,
+   "points": 112,
+   "powerPlayGoals": 1,
+   "powerPlayPoints": 9,
+   "shootingPctg": 0.0392,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 1,
+   "shots": 535
+  },
+  "playoffs": {
+   "assists": 0,
+   "avgToi": "15:50",
+   "gameWinningGoals": 0,
+   "gamesPlayed": 2,
+   "goals": 0,
+   "otGoals": 0,
+   "pim": 0,
+   "plusMinus": 1,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "shootingPctg": 0.0,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 4
+  }
+ },
+ "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-05-01",
+   "gameId": 2025030116,
+   "gameTypeId": 3,
+   "goals": 0,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "BUF",
+   "pim": 0,
+   "plusMinus": 1,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 23,
+   "shorthandedGoals": 0,
+   "shots": 2,
+   "teamAbbrev": "BOS",
+   "toi": "14:12"
+  },
+  {
+   "assists": 0,
+   "gameDate": "2026-04-28",
+   "gameId": 2025030115,
+   "gameTypeId": 3,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "BUF",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 22,
+   "shorthandedGoals": 0,
+   "shots": 2,
+   "teamAbbrev": "BOS",
+   "toi": "17:27"
+  },
+  {
+   "assists": 1,
+   "gameDate": "2026-04-12",
+   "gameId": 2025021278,
+   "gameTypeId": 2,
+   "goals": 1,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "CBJ",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 2,
+   "powerPlayGoals": 0,
+   "shifts": 24,
+   "shorthandedGoals": 0,
+   "shots": 2,
+   "teamAbbrev": "BOS",
+   "toi": "19:57"
+  },
+  {
+   "assists": 0,
+   "gameDate": "2026-04-02",
+   "gameId": 2025021193,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "FLA",
+   "pim": 0,
+   "plusMinus": -2,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 24,
+   "shorthandedGoals": 0,
+   "shots": 3,
+   "teamAbbrev": "BOS",
+   "toi": "15:14"
+  },
+  {
+   "assists": 1,
+   "gameDate": "2026-03-31",
+   "gameId": 2025021178,
+   "gameTypeId": 2,
+   "goals": 1,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "DAL",
+   "pim": 0,
+   "plusMinus": 2,
+   "points": 2,
+   "powerPlayGoals": 0,
+   "shifts": 22,
+   "shorthandedGoals": 0,
+   "shots": 2,
+   "teamAbbrev": "BOS",
+   "toi": "16:47"
+  }
+ ],
+ "isActive": true,
+ "seasonTotals": [
+  {
+   "assists": 12,
+   "avgToi": "18:59",
+   "faceoffWinningPctg": 0.0,
+   "gameTypeId": 2,
+   "gameWinningGoals": 0,
+   "gamesPlayed": 38,
+   "goals": 0,
+   "leagueAbbrev": "NHL",
+   "otGoals": 0,
+   "pim": 16,
+   "plusMinus": -7,
+   "points": 12,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 1,
+   "season": 20182019,
+   "sequence": 1,
+   "shootingPctg": 0.0,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 62,
+   "teamCommonName": {
+    "default": "Blackhawks"
+   },
+   "teamName": {
+    "default": "Chicago Blackhawks",
+    "fr": "Blackhawks de Chicago"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Chicago",
+    "fr": "de Chicago"
+   }
+  },
+  {
+   "assists": 11,
+   "avgToi": "17:13",
+   "faceoffWinningPctg": 0.0,
+   "gameTypeId": 2,
+   "gameWinningGoals": 0,
+   "gamesPlayed": 69,
+   "goals": 4,
+   "leagueAbbrev": "NHL",
+   "otGoals": 0,
+   "pim": 32,
+   "plusMinus": -6,
+   "points": 15,
+   "powerPlayGoals": 1,
+   "powerPlayPoints": 2,
+   "season": 20192020,
+   "sequence": 1,
+   "shootingPctg": 0.051,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 78,
+   "teamCommonName": {
+    "default": "Sabres"
+   },
+   "teamName": {
+    "default": "Buffalo Sabres",
+    "fr": "Sabres de Buffalo"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Buffalo",
+    "fr": "de Buffalo"
+   }
+  },
+  {
+   "assists": 5,
+   "avgToi": "18:23",
+   "faceoffWinningPctg": 0.0,
+   "gameTypeId": 2,
+   "gameWinningGoals": 0,
+   "gamesPlayed": 46,
+   "goals": 3,
+   "leagueAbbrev": "NHL",
+   "otGoals": 0,
+   "pim": 4,
+   "plusMinus": -11,
+   "points": 8,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "season": 20202021,
+   "sequence": 1,
+   "shootingPctg": 0.06,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 50,
+   "teamCommonName": {
+    "default": "Sabres"
+   },
+   "teamName": {
+    "default": "Buffalo Sabres",
+    "fr": "Sabres de Buffalo"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Buffalo",
+    "fr": "de Buffalo"
+   }
+  },
+  {
+   "assists": 16,
+   "avgToi": "21:53",
+   "faceoffWinningPctg": 0.0,
+   "gameTypeId": 2,
+   "gameWinningGoals": 0,
+   "gamesPlayed": 60,
+   "goals": 3,
+   "leagueAbbrev": "NHL",
+   "otGoals": 0,
+   "pim": 20,
+   "plusMinus": -8,
+   "points": 19,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 4,
+   "season": 20212022,
+   "sequence": 1,
+   "shootingPctg": 0.036,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 83,
+   "teamCommonName": {
+    "default": "Sabres"
+   },
+   "teamName": {
+    "default": "Buffalo Sabres",
+    "fr": "Sabres de Buffalo"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Buffalo",
+    "fr": "de Buffalo"
+   }
+  },
+  {
+   "assists": 10,
+   "avgToi": "21:01",
+   "faceoffWinningPctg": 0.0,
+   "gameTypeId": 2,
+   "gameWinningGoals": 0,
+   "gamesPlayed": 60,
+   "goals": 3,
+   "leagueAbbrev": "NHL",
+   "otGoals": 0,
+   "pim": 30,
+   "plusMinus": -12,
+   "points": 13,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "season": 20222023,
+   "sequence": 1,
+   "shootingPctg": 0.037975,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 79,
+   "teamCommonName": {
+    "default": "Sabres"
+   },
+   "teamName": {
+    "default": "Buffalo Sabres",
+    "fr": "Sabres de Buffalo"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Buffalo",
+    "fr": "de Buffalo"
+   }
+  },
+  {
+   "assists": 17,
+   "avgToi": "18:59",
+   "faceoffWinningPctg": 0.0,
+   "gameTypeId": 2,
+   "gameWinningGoals": 1,
+   "gamesPlayed": 74,
+   "goals": 3,
+   "leagueAbbrev": "NHL",
+   "otGoals": 1,
+   "pim": 24,
+   "plusMinus": 14,
+   "points": 20,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "season": 20232024,
+   "sequence": 1,
+   "shootingPctg": 0.035714,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 1,
+   "shots": 84,
+   "teamCommonName": {
+    "default": "Sabres"
+   },
+   "teamName": {
+    "default": "Buffalo Sabres",
+    "fr": "Sabres de Buffalo"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Buffalo",
+    "fr": "de Buffalo"
+   }
+  },
+  {
+   "assists": 3,
+   "avgToi": "16:18",
+   "faceoffWinningPctg": 0.0,
+   "gameTypeId": 2,
+   "gameWinningGoals": 2,
+   "gamesPlayed": 42,
+   "goals": 3,
+   "leagueAbbrev": "NHL",
+   "otGoals": 0,
+   "pim": 12,
+   "plusMinus": 6,
+   "points": 6,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "season": 20242025,
+   "sequence": 1,
+   "shootingPctg": 0.068182,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 44,
+   "teamCommonName": {
+    "default": "Sabres"
+   },
+   "teamName": {
+    "default": "Buffalo Sabres",
+    "fr": "Sabres de Buffalo"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Buffalo",
+    "fr": "de Buffalo"
+   }
+  },
+  {
+   "assists": 4,
+   "avgToi": "21:22",
+   "faceoffWinningPctg": 0.0,
+   "gameTypeId": 2,
+   "gameWinningGoals": 0,
+   "gamesPlayed": 18,
+   "goals": 0,
+   "leagueAbbrev": "NHL",
+   "otGoals": 0,
+   "pim": 2,
+   "plusMinus": 7,
+   "points": 4,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "season": 20242025,
+   "sequence": 2,
+   "shootingPctg": 0.0,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 15,
+   "teamCommonName": {
+    "default": "Bruins"
+   },
+   "teamName": {
+    "default": "Boston Bruins",
+    "fr": "Bruins de Boston"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Boston",
+    "fr": "de Boston"
+   }
+  },
+  {
+   "assists": 13,
+   "avgToi": "17:48",
+   "faceoffWinningPctg": 0.0,
+   "gameTypeId": 2,
+   "gameWinningGoals": 1,
+   "gamesPlayed": 41,
+   "goals": 2,
+   "leagueAbbrev": "NHL",
+   "otGoals": 0,
+   "pim": 14,
+   "plusMinus": 2,
+   "points": 15,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 2,
+   "season": 20252026,
+   "sequence": 1,
+   "shootingPctg": 0.05,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 40,
+   "teamCommonName": {
+    "default": "Bruins"
+   },
+   "teamName": {
+    "default": "Boston Bruins",
+    "fr": "Bruins de Boston"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Boston",
+    "fr": "de Boston"
+   }
+  },
+  {
+   "assists": 0,
+   "avgToi": "15:50",
+   "faceoffWinningPctg": 0.0,
+   "gameTypeId": 3,
+   "gameWinningGoals": 0,
+   "gamesPlayed": 2,
+   "goals": 0,
+   "leagueAbbrev": "NHL",
+   "otGoals": 0,
+   "pim": 0,
+   "plusMinus": 1,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "season": 20252026,
+   "sequence": 1,
+   "shootingPctg": 0.0,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 4,
+   "teamCommonName": {
+    "default": "Bruins"
+   },
+   "teamName": {
+    "default": "Boston Bruins",
+    "fr": "Bruins de Boston"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Boston",
+    "fr": "de Boston"
+   }
+  }
+ ],
+ "preNhl": [
+  {
+   "s": 20132014,
+   "lg": "Jr. C SM-sarja",
+   "team": "Jokerit U16",
+   "gp": 32,
+   "g": 6,
+   "a": 17,
+   "p": 23,
+   "sv": null
+  },
+  {
+   "s": 20142015,
+   "lg": "Jr. B SM-sarja",
+   "team": "Jokerit U18",
+   "gp": 37,
+   "g": 8,
+   "a": 22,
+   "p": 30,
+   "sv": null
+  },
+  {
+   "s": 20152016,
+   "lg": "U20 SM-liiga",
+   "team": "Tappara U20",
+   "gp": 47,
+   "g": 9,
+   "a": 20,
+   "p": 29,
+   "sv": null
+  },
+  {
+   "s": 20162017,
+   "lg": "WHL",
+   "team": "Portland Winterhawks",
+   "gp": 71,
+   "g": 9,
+   "a": 39,
+   "p": 48,
+   "sv": null
+  },
+  {
+   "s": 20172018,
+   "lg": "WHL",
+   "team": "Portland Winterhawks",
+   "gp": 63,
+   "g": 12,
+   "a": 59,
+   "p": 71,
+   "sv": null
+  },
+  {
+   "s": 20182019,
+   "lg": "AHL",
+   "team": "Rockford IceHogs",
+   "gp": 30,
+   "g": 2,
+   "a": 15,
+   "p": 17,
+   "sv": null
+  },
+  {
+   "s": 20262027,
+   "lg": "AHL",
+   "team": "Providence Bruins",
+   "gp": 17,
+   "g": 3,
+   "a": 4,
+   "p": 7,
+   "sv": null
+  }
+ ],
+ "_fetched": "2026-12-19"
+}
