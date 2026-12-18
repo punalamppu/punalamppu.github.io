@@ -169,7 +169,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/stl-at-bos-recap-6409872346112",
    "videoId": "",
    "details": {
     "goalies": "J. Hofer (STL) 28 torjuntaa · J. Swayman (BOS) 9 torjuntaa",
@@ -304,7 +304,7 @@
    "venue": "Capital One Arena",
    "finStats": [],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/det-at-wsh-recap-6409871556112",
    "videoId": "",
    "details": {
     "goalies": "",
@@ -412,7 +412,7 @@
       "Z. Werenski"
      ],
      "fin": false,
-     "clip": "",
+     "clip": "6409873505112",
      "gtd": 10
     }
    ],
@@ -479,6 +479,417 @@
      }
     ]
    }
+  },
+  "2026020552": {
+   "id": 2026020552,
+   "away": "CGY",
+   "home": "TBL",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-18T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "17:52",
+     "team": "TBL",
+     "who": "Jake Guentzel",
+     "tag": "",
+     "ast": [
+      "M. Crozier",
+      "A. Cirelli"
+     ],
+     "fin": false,
+     "clip": "6409866117112",
+     "gtd": 17
+    },
+    {
+     "p": "2",
+     "t": "03:29",
+     "team": "CGY",
+     "who": "Mikael Backlund",
+     "tag": "",
+     "ast": [
+      "A. Klapka",
+      "A. Suniev"
+     ],
+     "fin": false,
+     "clip": "6409866510112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "08:17",
+     "team": "CGY",
+     "who": "Martin Pospisil",
+     "tag": "",
+     "ast": [
+      "J. Huberdeau",
+      "M. Gridin"
+     ],
+     "fin": false,
+     "clip": "6409867832112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "18:46",
+     "team": "CGY",
+     "who": "Joel Farabee",
+     "tag": "",
+     "ast": [
+      "M. Coronato"
+     ],
+     "fin": false,
+     "clip": "6409869729112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "11:53",
+     "team": "TBL",
+     "who": "Sam O'Reilly",
+     "tag": "",
+     "ast": [
+      "C. D'Astous",
+      "M. Crozier"
+     ],
+     "fin": false,
+     "clip": "6409872697112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "19:04",
+     "team": "TBL",
+     "who": "Anthony Cirelli",
+     "tag": "",
+     "ast": [
+      "B. Point",
+      "N. Kucherov"
+     ],
+     "fin": false,
+     "clip": "6409871353112",
+     "gtd": 8
+    },
+    {
+     "p": "JA",
+     "t": "03:38",
+     "team": "TBL",
+     "who": "Zemgus Girgensons",
+     "tag": "",
+     "ast": [
+      "J. Moser"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 2
+    }
+   ],
+   "goalies": "D. Wolf (CGY) 38 torjuntaa · D. Hildeby (TBL) 24 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Z. Girgensons",
+     "team": "TBL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "A. Cirelli",
+     "team": "TBL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "D. Wolf",
+     "team": "CGY",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.905
+    }
+   ],
+   "venue": "Benchmark International Arena",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "D. Wolf (CGY) 38 torjuntaa · D. Hildeby (TBL) 24 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Z. Girgensons",
+      "team": "TBL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "A. Cirelli",
+      "team": "TBL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "D. Wolf",
+      "team": "CGY",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.905
+     }
+    ],
+    "venue": "Benchmark International Arena",
+    "finStats": []
+   }
+  },
+  "2026020554": {
+   "id": 2026020554,
+   "away": "LAK",
+   "home": "PIT",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-12-18T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "05:04",
+     "team": "PIT",
+     "who": "Atley Calvert",
+     "tag": "",
+     "ast": [
+      "N. Robertson"
+     ],
+     "fin": false,
+     "clip": "6409865747112",
+     "gtd": 3
+    },
+    {
+     "p": "1",
+     "t": "12:08",
+     "team": "LAK",
+     "who": "Adrian Kempe",
+     "tag": "",
+     "ast": [
+      "A. Panarin",
+      "B. Clarke"
+     ],
+     "fin": false,
+     "clip": "6409865995112",
+     "gtd": 10
+    },
+    {
+     "p": "1",
+     "t": "14:13",
+     "team": "PIT",
+     "who": "Sidney Crosby",
+     "tag": "",
+     "ast": [
+      "B. Rust",
+      "R. Rakell"
+     ],
+     "fin": false,
+     "clip": "6409867576112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "12:59",
+     "team": "LAK",
+     "who": "Kevin Fiala",
+     "tag": "",
+     "ast": [
+      "B. Dumoulin",
+      "M. Anderson"
+     ],
+     "fin": false,
+     "clip": "6409870858112",
+     "gtd": 3
+    },
+    {
+     "p": "JA",
+     "t": "04:45",
+     "team": "LAK",
+     "who": "Erik Haula",
+     "tag": "",
+     "ast": [
+      "E. Gustafsson"
+     ],
+     "fin": true,
+     "clip": "",
+     "gtd": 6
+    }
+   ],
+   "goalies": "A. Forsberg (LAK) 6 torjuntaa · S. Murashov (PIT) 41 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "S. Murashov",
+     "team": "PIT",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.932
+    },
+    {
+     "star": 2,
+     "name": "E. Haula",
+     "team": "LAK",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "A. Kempe",
+     "team": "LAK",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "PPG Paints Arena",
+   "finStats": [
+    {
+     "name": "J. Armia",
+     "team": "LAK",
+     "opp": "PIT",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "11:48"
+    },
+    {
+     "name": "E. Haula",
+     "team": "LAK",
+     "opp": "PIT",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 0,
+     "sog": 4,
+     "toi": "15:44"
+    },
+    {
+     "name": "V. Koivunen",
+     "team": "PIT",
+     "opp": "LAK",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "11:40"
+    }
+   ],
+   "note": "Suomalaiset: Haula 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Forsberg (LAK) 6 torjuntaa · S. Murashov (PIT) 41 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "S. Murashov",
+      "team": "PIT",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.932
+     },
+     {
+      "star": 2,
+      "name": "E. Haula",
+      "team": "LAK",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "A. Kempe",
+      "team": "LAK",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "PPG Paints Arena",
+    "finStats": [
+     {
+      "name": "J. Armia",
+      "team": "LAK",
+      "opp": "PIT",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "11:48"
+     },
+     {
+      "name": "E. Haula",
+      "team": "LAK",
+      "opp": "PIT",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 0,
+      "sog": 4,
+      "toi": "15:44"
+     },
+     {
+      "name": "V. Koivunen",
+      "team": "PIT",
+      "opp": "LAK",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "11:40"
+     }
+    ]
+   }
   }
- }
+ },
+ "clipTries": 1
 }
