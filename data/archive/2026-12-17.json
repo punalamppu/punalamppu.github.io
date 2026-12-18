@@ -740,7 +740,7 @@
      "gtd": 6
     }
    ],
-   "goalies": "A. Forsberg (LAK) 6 torjuntaa · S. Murashov (PIT) 42 torjuntaa",
+   "goalies": "A. Forsberg (LAK) 6 torjuntaa · S. Murashov (PIT) 44 torjuntaa",
    "threeStars": [
     {
      "star": 1,
@@ -750,7 +750,7 @@
      "goals": null,
      "assists": null,
      "points": null,
-     "svp": 0.933
+     "svp": 0.936
     },
     {
      "star": 2,
@@ -796,7 +796,7 @@
      "a": 0,
      "p": 1,
      "pm": 0,
-     "sog": 4,
+     "sog": 6,
      "toi": "15:46"
     },
     {
@@ -816,7 +816,7 @@
    "recapUrl": "https://www.nhl.com/video/lak-at-pit-recap-6409871877112",
    "videoId": "",
    "details": {
-    "goalies": "A. Forsberg (LAK) 6 torjuntaa · S. Murashov (PIT) 42 torjuntaa",
+    "goalies": "A. Forsberg (LAK) 6 torjuntaa · S. Murashov (PIT) 44 torjuntaa",
     "threeStars": [
      {
       "star": 1,
@@ -826,7 +826,7 @@
       "goals": null,
       "assists": null,
       "points": null,
-      "svp": 0.933
+      "svp": 0.936
      },
      {
       "star": 2,
@@ -872,7 +872,7 @@
       "a": 0,
       "p": 1,
       "pm": 0,
-      "sog": 4,
+      "sog": 6,
       "toi": "15:46"
      },
      {
@@ -942,7 +942,7 @@
      "gtd": 7
     }
    ],
-   "goalies": "A. Stolarz (TOR) 19 torjuntaa · C. Hellebuyck (NJD) 19 torjuntaa",
+   "goalies": "A. Stolarz (TOR) 19 torjuntaa · C. Hellebuyck (NJD) 20 torjuntaa",
    "threeStars": [
     {
      "star": 1,
@@ -952,7 +952,7 @@
      "goals": null,
      "assists": null,
      "points": null,
-     "svp": 0.95
+     "svp": 0.952
     },
     {
      "star": 2,
@@ -994,7 +994,7 @@
    "recapUrl": "https://www.nhl.com/video/tor-at-njd-recap-6409872759112",
    "videoId": "",
    "details": {
-    "goalies": "A. Stolarz (TOR) 19 torjuntaa · C. Hellebuyck (NJD) 19 torjuntaa",
+    "goalies": "A. Stolarz (TOR) 19 torjuntaa · C. Hellebuyck (NJD) 20 torjuntaa",
     "threeStars": [
      {
       "star": 1,
@@ -1004,7 +1004,7 @@
       "goals": null,
       "assists": null,
       "points": null,
-      "svp": 0.95
+      "svp": 0.952
      },
      {
       "star": 2,
