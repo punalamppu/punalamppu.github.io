@@ -1495,6 +1495,123 @@
      }
     ]
    }
+  },
+  "2026020566": {
+   "id": 2026020566,
+   "away": "NYI",
+   "home": "VGK",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-12-19T03:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "11:03",
+     "team": "NYI",
+     "who": "Emil Heineman",
+     "tag": "YV",
+     "ast": [
+      "Q. Finley",
+      "M. Schaefer"
+     ],
+     "fin": false,
+     "clip": "6409921257112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "00:22",
+     "team": "VGK",
+     "who": "Tomas Hertl",
+     "tag": "YV",
+     "ast": [
+      "M. Marner",
+      "J. Eichel"
+     ],
+     "fin": false,
+     "clip": "6409925133112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "10:51",
+     "team": "NYI",
+     "who": "Quinn Finley",
+     "tag": "YV",
+     "ast": [
+      "M. Schaefer",
+      "V. Eklund"
+     ],
+     "fin": false,
+     "clip": "6409925149112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "14:19",
+     "team": "VGK",
+     "who": "Mitchell Marner",
+     "tag": "",
+     "ast": [
+      "T. Connelly",
+      "W. Karlsson"
+     ],
+     "fin": false,
+     "clip": "6409925154112",
+     "gtd": 7
+    },
+    {
+     "p": "JA",
+     "t": "02:41",
+     "team": "NYI",
+     "who": "Mathew Barzal",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "",
+     "gtd": 4
+    }
+   ],
+   "goalies": "I. Sorokin (NYI) 36 torjuntaa · C. Hart (VGK) 27 torjuntaa",
+   "threeStars": [],
+   "venue": "T-Mobile Arena",
+   "finStats": [
+    {
+     "name": "M. Maccelli",
+     "team": "NYI",
+     "opp": "VGK",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "14:08"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "I. Sorokin (NYI) 36 torjuntaa · C. Hart (VGK) 27 torjuntaa",
+    "threeStars": [],
+    "venue": "T-Mobile Arena",
+    "finStats": [
+     {
+      "name": "M. Maccelli",
+      "team": "NYI",
+      "opp": "VGK",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "14:08"
+     }
+    ]
+   }
   }
  }
 }
