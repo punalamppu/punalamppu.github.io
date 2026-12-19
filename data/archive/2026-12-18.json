@@ -325,7 +325,7 @@
      "gtd": 7
     }
    ],
-   "goalies": "J. Gibson (DET) 15 torjuntaa · J. Woll (PHI) 28 torjuntaa",
+   "goalies": "J. Gibson (DET) 16 torjuntaa · J. Woll (PHI) 28 torjuntaa",
    "threeStars": [
     {
      "star": 1,
@@ -377,7 +377,7 @@
    "recapUrl": "",
    "videoId": "",
    "details": {
-    "goalies": "J. Gibson (DET) 15 torjuntaa · J. Woll (PHI) 28 torjuntaa",
+    "goalies": "J. Gibson (DET) 16 torjuntaa · J. Woll (PHI) 28 torjuntaa",
     "threeStars": [
      {
       "star": 1,
@@ -423,6 +423,476 @@
       "pm": 2,
       "sog": 0,
       "toi": "19:57"
+     }
+    ]
+   }
+  },
+  "2026020561": {
+   "id": 2026020561,
+   "away": "NSH",
+   "home": "NYR",
+   "awayScore": 5,
+   "homeScore": 1,
+   "start": "2026-12-19T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "06:02",
+     "team": "NSH",
+     "who": "Adam Wilsby",
+     "tag": "",
+     "ast": [
+      "F. Forsberg",
+      "B. Skjei"
+     ],
+     "fin": false,
+     "clip": "6409916253112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "11:16",
+     "team": "NYR",
+     "who": "Mika Zibanejad",
+     "tag": "",
+     "ast": [
+      "V. Gavrikov",
+      "A. Lafrenière"
+     ],
+     "fin": false,
+     "clip": "6409917432112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "18:10",
+     "team": "NSH",
+     "who": "Filip Forsberg",
+     "tag": "YV",
+     "ast": [
+      "R. Josi",
+      "R. O'Reilly"
+     ],
+     "fin": false,
+     "clip": "6409917756112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "00:27",
+     "team": "NSH",
+     "who": "Jack Drury",
+     "tag": "",
+     "ast": [
+      "A. Edstrom",
+      "R. Colton"
+     ],
+     "fin": false,
+     "clip": "6409917801112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "10:05",
+     "team": "NSH",
+     "who": "Mavrik Bourque",
+     "tag": "AV",
+     "ast": [
+      "A. Kerfoot"
+     ],
+     "fin": false,
+     "clip": "6409917305112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "17:10",
+     "team": "NSH",
+     "who": "Steven Stamkos",
+     "tag": "TM",
+     "ast": [
+      "A. Kerfoot",
+      "M. Bourque"
+     ],
+     "fin": false,
+     "clip": "6409920964112",
+     "gtd": 19
+    }
+   ],
+   "goalies": "J. Saros (NSH) 18 torjuntaa · J. Korpisalo (NYR) 18 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "F. Forsberg",
+     "team": "NSH",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "A. Wilsby",
+     "team": "NSH",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Drury",
+     "team": "NSH",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Madison Square Garden",
+   "finStats": [
+    {
+     "name": "J. Saros",
+     "team": "NSH",
+     "opp": "NYR",
+     "pos": "MV",
+     "saves": 18,
+     "shots": 19,
+     "dec": "W",
+     "toi": "59:35"
+    },
+    {
+     "name": "J. Korpisalo",
+     "team": "NYR",
+     "opp": "NSH",
+     "pos": "MV",
+     "saves": 18,
+     "shots": 22,
+     "dec": "L",
+     "toi": "58:13"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Saros (NSH) 18 torjuntaa · J. Korpisalo (NYR) 18 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "F. Forsberg",
+      "team": "NSH",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "A. Wilsby",
+      "team": "NSH",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Drury",
+      "team": "NSH",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Madison Square Garden",
+    "finStats": [
+     {
+      "name": "J. Saros",
+      "team": "NSH",
+      "opp": "NYR",
+      "pos": "MV",
+      "saves": 18,
+      "shots": 19,
+      "dec": "W",
+      "toi": "59:35"
+     },
+     {
+      "name": "J. Korpisalo",
+      "team": "NYR",
+      "opp": "NSH",
+      "pos": "MV",
+      "saves": 18,
+      "shots": 22,
+      "dec": "L",
+      "toi": "58:13"
+     }
+    ]
+   }
+  },
+  "2026020563": {
+   "id": 2026020563,
+   "away": "SEA",
+   "home": "PIT",
+   "awayScore": 4,
+   "homeScore": 5,
+   "start": "2026-12-19T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "02:41",
+     "team": "PIT",
+     "who": "Hendrix Lapierre",
+     "tag": "",
+     "ast": [
+      "E. Soderblom",
+      "N. Robertson"
+     ],
+     "fin": false,
+     "clip": "6409911830112",
+     "gtd": 6
+    },
+    {
+     "p": "1",
+     "t": "11:03",
+     "team": "SEA",
+     "who": "Jordan Eberle",
+     "tag": "",
+     "ast": [
+      "K. Kakko",
+      "M. Beniers"
+     ],
+     "fin": false,
+     "clip": "6409915319112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "14:00",
+     "team": "PIT",
+     "who": "Tommy Novak",
+     "tag": "",
+     "ast": [
+      "K. Letang",
+      "S. Girard"
+     ],
+     "fin": false,
+     "clip": "6409913774112",
+     "gtd": 13
+    },
+    {
+     "p": "2",
+     "t": "07:23",
+     "team": "SEA",
+     "who": "Jordan Eberle",
+     "tag": "YV",
+     "ast": [
+      "M. Beniers",
+      "V. Dunn"
+     ],
+     "fin": false,
+     "clip": "6409915478112",
+     "gtd": 14
+    },
+    {
+     "p": "2",
+     "t": "16:46",
+     "team": "SEA",
+     "who": "Matty Beniers",
+     "tag": "",
+     "ast": [
+      "J. Eberle",
+      "K. Kakko"
+     ],
+     "fin": false,
+     "clip": "6409916958112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "18:36",
+     "team": "PIT",
+     "who": "Rutger McGroarty",
+     "tag": "",
+     "ast": [
+      "B. Kindel",
+      "E. Karlsson"
+     ],
+     "fin": false,
+     "clip": "6409916205112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "02:57",
+     "team": "SEA",
+     "who": "Jacob Melanson",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409918574112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "05:07",
+     "team": "PIT",
+     "who": "Erik Karlsson",
+     "tag": "",
+     "ast": [
+      "R. McGroarty",
+      "B. Kindel"
+     ],
+     "fin": false,
+     "clip": "6409918581112",
+     "gtd": 5
+    },
+    {
+     "p": "JA",
+     "t": "01:52",
+     "team": "PIT",
+     "who": "Erik Karlsson",
+     "tag": "",
+     "ast": [
+      "V. Koivunen",
+      "T. Novak"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 6
+    }
+   ],
+   "goalies": "J. Daccord (SEA) 35 torjuntaa · A. Silovs (PIT) 30 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "E. Karlsson",
+     "team": "PIT",
+     "pos": "D",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "R. McGroarty",
+     "team": "PIT",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Eberle",
+     "team": "SEA",
+     "pos": "R",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    }
+   ],
+   "venue": "PPG Paints Arena",
+   "finStats": [
+    {
+     "name": "K. Kakko",
+     "team": "SEA",
+     "opp": "PIT",
+     "pos": "H",
+     "g": 0,
+     "a": 2,
+     "p": 2,
+     "pm": 2,
+     "sog": 0,
+     "toi": "16:40"
+    },
+    {
+     "name": "V. Koivunen",
+     "team": "PIT",
+     "opp": "SEA",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 3,
+     "sog": 4,
+     "toi": "16:10"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Daccord (SEA) 35 torjuntaa · A. Silovs (PIT) 30 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "E. Karlsson",
+      "team": "PIT",
+      "pos": "D",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "R. McGroarty",
+      "team": "PIT",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Eberle",
+      "team": "SEA",
+      "pos": "R",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     }
+    ],
+    "venue": "PPG Paints Arena",
+    "finStats": [
+     {
+      "name": "K. Kakko",
+      "team": "SEA",
+      "opp": "PIT",
+      "pos": "H",
+      "g": 0,
+      "a": 2,
+      "p": 2,
+      "pm": 2,
+      "sog": 0,
+      "toi": "16:40"
+     },
+     {
+      "name": "V. Koivunen",
+      "team": "PIT",
+      "opp": "SEA",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 3,
+      "sog": 4,
+      "toi": "16:10"
      }
     ]
    }
