@@ -1569,12 +1569,43 @@
      "tag": "",
      "ast": [],
      "fin": false,
-     "clip": "",
+     "clip": "6409925454112",
      "gtd": 4
     }
    ],
    "goalies": "I. Sorokin (NYI) 36 torjuntaa · C. Hart (VGK) 27 torjuntaa",
-   "threeStars": [],
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "M. Barzal",
+     "team": "NYI",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "M. Marner",
+     "team": "VGK",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Q. Finley",
+     "team": "NYI",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
    "venue": "T-Mobile Arena",
    "finStats": [
     {
@@ -1591,11 +1622,42 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/nyi-at-vgk-recap-6409925258112",
    "videoId": "",
    "details": {
     "goalies": "I. Sorokin (NYI) 36 torjuntaa · C. Hart (VGK) 27 torjuntaa",
-    "threeStars": [],
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "M. Barzal",
+      "team": "NYI",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "M. Marner",
+      "team": "VGK",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Q. Finley",
+      "team": "NYI",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
     "venue": "T-Mobile Arena",
     "finStats": [
      {
