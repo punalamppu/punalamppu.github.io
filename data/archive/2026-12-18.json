@@ -1266,6 +1266,235 @@
      }
     ]
    }
+  },
+  "2026020565": {
+   "id": 2026020565,
+   "away": "CAR",
+   "home": "COL",
+   "awayScore": 4,
+   "homeScore": 3,
+   "start": "2026-12-19T02:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "2",
+     "t": "01:19",
+     "team": "COL",
+     "who": "Devon Toews",
+     "tag": "",
+     "ast": [
+      "B. Nelson",
+      "T. Hughes"
+     ],
+     "fin": false,
+     "clip": "6409921605112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "10:34",
+     "team": "CAR",
+     "who": "Jordan Staal",
+     "tag": "",
+     "ast": [
+      "N. Ehlers",
+      "J. Chatfield"
+     ],
+     "fin": false,
+     "clip": "6409922903112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "16:13",
+     "team": "COL",
+     "who": "T.J. Hughes",
+     "tag": "",
+     "ast": [
+      "A. Lehkonen",
+      "J. Schwartz"
+     ],
+     "fin": false,
+     "clip": "6409923801112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "00:52",
+     "team": "CAR",
+     "who": "Sean Walker",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409924401112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "03:15",
+     "team": "CAR",
+     "who": "Sebastian Aho",
+     "tag": "",
+     "ast": [
+      "A. Svechnikov"
+     ],
+     "fin": true,
+     "clip": "6409922755112",
+     "gtd": 19
+    },
+    {
+     "p": "3",
+     "t": "19:43",
+     "team": "COL",
+     "who": "Cale Makar",
+     "tag": "YV",
+     "ast": [
+      "G. Landeskog"
+     ],
+     "fin": false,
+     "clip": "6409923956112",
+     "gtd": 8
+    },
+    {
+     "p": "JA",
+     "t": "04:47",
+     "team": "CAR",
+     "who": "Shayne Gostisbehere",
+     "tag": "",
+     "ast": [
+      "S. Jarvis",
+      "S. Aho"
+     ],
+     "fin": false,
+     "clip": "6409925330112",
+     "gtd": 5
+    }
+   ],
+   "goalies": "P. Kochetkov (CAR) 32 torjuntaa · S. Wedgewood (COL) 30 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "S. Gostisbehere",
+     "team": "CAR",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "S. Aho",
+     "team": "CAR",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "T. Hughes",
+     "team": "COL",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Ball Arena",
+   "finStats": [
+    {
+     "name": "S. Aho",
+     "team": "CAR",
+     "opp": "COL",
+     "pos": "H",
+     "g": 1,
+     "a": 1,
+     "p": 2,
+     "pm": 1,
+     "sog": 1,
+     "toi": "22:57"
+    },
+    {
+     "name": "A. Lehkonen",
+     "team": "COL",
+     "opp": "CAR",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 0,
+     "sog": 4,
+     "toi": "22:40"
+    }
+   ],
+   "note": "Suomalaiset: Aho 1+0",
+   "recapUrl": "https://www.nhl.com/video/car-at-col-recap-6409924655112",
+   "videoId": "",
+   "details": {
+    "goalies": "P. Kochetkov (CAR) 32 torjuntaa · S. Wedgewood (COL) 30 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "S. Gostisbehere",
+      "team": "CAR",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "S. Aho",
+      "team": "CAR",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "T. Hughes",
+      "team": "COL",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Ball Arena",
+    "finStats": [
+     {
+      "name": "S. Aho",
+      "team": "CAR",
+      "opp": "COL",
+      "pos": "H",
+      "g": 1,
+      "a": 1,
+      "p": 2,
+      "pm": 1,
+      "sog": 1,
+      "toi": "22:57"
+     },
+     {
+      "name": "A. Lehkonen",
+      "team": "COL",
+      "opp": "CAR",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 0,
+      "sog": 4,
+      "toi": "22:40"
+     }
+    ]
+   }
   }
  }
 }
