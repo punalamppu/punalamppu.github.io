@@ -896,6 +896,153 @@
      }
     ]
    }
+  },
+  "2026020559": {
+   "id": 2026020559,
+   "away": "MTL",
+   "home": "BUF",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-19T00:30:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "2",
+     "t": "01:08",
+     "team": "MTL",
+     "who": "Nick Suzuki",
+     "tag": "",
+     "ast": [
+      "L. Hutson",
+      "D. Reinbacher"
+     ],
+     "fin": false,
+     "clip": "6409915793112",
+     "gtd": 13
+    },
+    {
+     "p": "2",
+     "t": "04:24",
+     "team": "MTL",
+     "who": "Cole Caufield",
+     "tag": "",
+     "ast": [
+      "J. Slafkovský",
+      "N. Suzuki"
+     ],
+     "fin": false,
+     "clip": "6409917777112",
+     "gtd": 14
+    },
+    {
+     "p": "2",
+     "t": "17:40",
+     "team": "BUF",
+     "who": "Jack Quinn",
+     "tag": "YV",
+     "ast": [
+      "R. Dahlin",
+      "J. Doan"
+     ],
+     "fin": false,
+     "clip": "6409919173112",
+     "gtd": 18
+    },
+    {
+     "p": "3",
+     "t": "08:01",
+     "team": "MTL",
+     "who": "Oliver Kapanen",
+     "tag": "",
+     "ast": [
+      "D. Larkin",
+      "A. Newhook"
+     ],
+     "fin": false,
+     "clip": "6409919131112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "10:29",
+     "team": "BUF",
+     "who": "Zach Metsa",
+     "tag": "",
+     "ast": [
+      "Z. Benson",
+      "T. Thompson"
+     ],
+     "fin": false,
+     "clip": "6409918841112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "19:00",
+     "team": "BUF",
+     "who": "Tage Thompson",
+     "tag": "",
+     "ast": [
+      "R. Dahlin"
+     ],
+     "fin": false,
+     "clip": "6409920235112",
+     "gtd": 21
+    },
+    {
+     "p": "JA",
+     "t": "00:13",
+     "team": "BUF",
+     "who": "Zach Benson",
+     "tag": "",
+     "ast": [
+      "R. Dahlin",
+      "T. Thompson"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 10
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "KeyBank Center",
+   "finStats": [
+    {
+     "name": "K. Helenius",
+     "team": "BUF",
+     "opp": "MTL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "14:59"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "KeyBank Center",
+    "finStats": [
+     {
+      "name": "K. Helenius",
+      "team": "BUF",
+      "opp": "MTL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "14:59"
+     }
+    ]
+   }
   }
  }
 }
