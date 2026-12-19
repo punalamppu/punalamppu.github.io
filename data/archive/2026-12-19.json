@@ -1,0 +1,464 @@
+{
+ "gameDate": "2026-12-19",
+ "games": {
+  "2026020567": {
+   "id": 2026020567,
+   "away": "BOS",
+   "home": "NJD",
+   "awayScore": 2,
+   "homeScore": 5,
+   "start": "2026-12-19T17:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "04:24",
+     "team": "BOS",
+     "who": "JJ Peterka",
+     "tag": "YV",
+     "ast": [
+      "M. Geekie",
+      "C. McAvoy"
+     ],
+     "fin": false,
+     "clip": "6409934883112",
+     "gtd": 11
+    },
+    {
+     "p": "1",
+     "t": "09:20",
+     "team": "NJD",
+     "who": "Arseny Gritsyuk",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409936545112",
+     "gtd": 15
+    },
+    {
+     "p": "1",
+     "t": "12:35",
+     "team": "NJD",
+     "who": "Nico Hischier",
+     "tag": "YV",
+     "ast": [
+      "L. Hughes"
+     ],
+     "fin": false,
+     "clip": "6409935303112",
+     "gtd": 19
+    },
+    {
+     "p": "2",
+     "t": "07:24",
+     "team": "NJD",
+     "who": "Anthony Mantha",
+     "tag": "YV",
+     "ast": [
+      "T. Meier",
+      "A. Gritsyuk"
+     ],
+     "fin": false,
+     "clip": "6409936206112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "16:42",
+     "team": "NJD",
+     "who": "Luke Hughes",
+     "tag": "",
+     "ast": [
+      "J. Siegenthaler",
+      "A. Gritsyuk"
+     ],
+     "fin": false,
+     "clip": "6409937107112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "16:39",
+     "team": "BOS",
+     "who": "Jonathan Aspirot",
+     "tag": "",
+     "ast": [
+      "D. Pastrnak",
+      "C. Mittelstadt"
+     ],
+     "fin": false,
+     "clip": "6409938904112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "19:51",
+     "team": "NJD",
+     "who": "Jack Hughes",
+     "tag": "TM",
+     "ast": [
+      "T. Meier",
+      "C. Brown"
+     ],
+     "fin": false,
+     "clip": "6409938124112",
+     "gtd": 17
+    }
+   ],
+   "goalies": "M. DiPietro (BOS) 34 torjuntaa · J. Allen (NJD) 27 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "L. Hughes",
+     "team": "NJD",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "A. Gritsyuk",
+     "team": "NJD",
+     "pos": "R",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Allen",
+     "team": "NJD",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.931
+    }
+   ],
+   "venue": "Prudential Center",
+   "finStats": [
+    {
+     "name": "H. Jokiharju",
+     "team": "BOS",
+     "opp": "NJD",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "18:57"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/bos-at-njd-recap-6409940086112",
+   "videoId": "",
+   "details": {
+    "goalies": "M. DiPietro (BOS) 34 torjuntaa · J. Allen (NJD) 27 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "L. Hughes",
+      "team": "NJD",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "A. Gritsyuk",
+      "team": "NJD",
+      "pos": "R",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Allen",
+      "team": "NJD",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.931
+     }
+    ],
+    "venue": "Prudential Center",
+    "finStats": [
+     {
+      "name": "H. Jokiharju",
+      "team": "BOS",
+      "opp": "NJD",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "18:57"
+     }
+    ]
+   }
+  },
+  "2026020568": {
+   "id": 2026020568,
+   "away": "CGY",
+   "home": "FLA",
+   "awayScore": 1,
+   "homeScore": 4,
+   "start": "2026-12-19T18:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "04:18",
+     "team": "FLA",
+     "who": "Matthew Tkachuk",
+     "tag": "",
+     "ast": [
+      "S. Jones",
+      "S. Bennett"
+     ],
+     "fin": false,
+     "clip": "6409937296112",
+     "gtd": 9
+    },
+    {
+     "p": "1",
+     "t": "15:21",
+     "team": "FLA",
+     "who": "Carter Verhaeghe",
+     "tag": "",
+     "ast": [
+      "M. Tkachuk"
+     ],
+     "fin": false,
+     "clip": "6409937788112",
+     "gtd": 14
+    },
+    {
+     "p": "1",
+     "t": "17:13",
+     "team": "FLA",
+     "who": "Sam Reinhart",
+     "tag": "",
+     "ast": [
+      "B. Tkachuk",
+      "G. Forsling"
+     ],
+     "fin": false,
+     "clip": "6409938292112",
+     "gtd": 16
+    },
+    {
+     "p": "2",
+     "t": "01:59",
+     "team": "CGY",
+     "who": "Matvei Gridin",
+     "tag": "",
+     "ast": [
+      "J. Huberdeau",
+      "M. Pospisil"
+     ],
+     "fin": false,
+     "clip": "6409939261112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "13:17",
+     "team": "FLA",
+     "who": "Seth Jones",
+     "tag": "",
+     "ast": [
+      "A. Barkov",
+      "S. Reinhart"
+     ],
+     "fin": false,
+     "clip": "6409938599112",
+     "gtd": 7
+    }
+   ],
+   "goalies": "D. Cooley (CGY) 9 torjuntaa · J. Markstrom (FLA) 30 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "S. Jones",
+     "team": "FLA",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Markstrom",
+     "team": "FLA",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.968
+    },
+    {
+     "star": 3,
+     "name": "M. Tkachuk",
+     "team": "FLA",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Amerant Bank Arena",
+   "finStats": [
+    {
+     "name": "A. Lundell",
+     "team": "FLA",
+     "opp": "CGY",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "11:22"
+    },
+    {
+     "name": "A. Barkov",
+     "team": "FLA",
+     "opp": "CGY",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 2,
+     "sog": 4,
+     "toi": "17:31"
+    },
+    {
+     "name": "E. Luostarinen",
+     "team": "FLA",
+     "opp": "CGY",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "12:38"
+    },
+    {
+     "name": "N. Mikkola",
+     "team": "FLA",
+     "opp": "CGY",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 2,
+     "sog": 0,
+     "toi": "22:28"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/cgy-at-fla-recap-6409940116112",
+   "videoId": "",
+   "details": {
+    "goalies": "D. Cooley (CGY) 9 torjuntaa · J. Markstrom (FLA) 30 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "S. Jones",
+      "team": "FLA",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Markstrom",
+      "team": "FLA",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.968
+     },
+     {
+      "star": 3,
+      "name": "M. Tkachuk",
+      "team": "FLA",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Amerant Bank Arena",
+    "finStats": [
+     {
+      "name": "A. Lundell",
+      "team": "FLA",
+      "opp": "CGY",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "11:22"
+     },
+     {
+      "name": "A. Barkov",
+      "team": "FLA",
+      "opp": "CGY",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 2,
+      "sog": 4,
+      "toi": "17:31"
+     },
+     {
+      "name": "E. Luostarinen",
+      "team": "FLA",
+      "opp": "CGY",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "12:38"
+     },
+     {
+      "name": "N. Mikkola",
+      "team": "FLA",
+      "opp": "CGY",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 2,
+      "sog": 0,
+      "toi": "22:28"
+     }
+    ]
+   }
+  }
+ }
+}
