@@ -1043,6 +1043,229 @@
      }
     ]
    }
+  },
+  "2026020564": {
+   "id": 2026020564,
+   "away": "ANA",
+   "home": "MIN",
+   "awayScore": 2,
+   "homeScore": 3,
+   "start": "2026-12-19T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "09:16",
+     "team": "ANA",
+     "who": "Leo Carlsson",
+     "tag": "YV",
+     "ast": [
+      "J. LaCombe",
+      "B. Sennecke"
+     ],
+     "fin": false,
+     "clip": "6409916573112",
+     "gtd": 10
+    },
+    {
+     "p": "1",
+     "t": "16:36",
+     "team": "MIN",
+     "who": "Ryan Hartman",
+     "tag": "YV",
+     "ast": [
+      "M. Shabanov",
+      "M. Boldy"
+     ],
+     "fin": false,
+     "clip": "6409918166112",
+     "gtd": 7
+    },
+    {
+     "p": "1",
+     "t": "19:22",
+     "team": "ANA",
+     "who": "Nico Myatovic",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409918545112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "10:32",
+     "team": "MIN",
+     "who": "Matt Boldy",
+     "tag": "YV",
+     "ast": [
+      "Q. Hughes",
+      "M. Shabanov"
+     ],
+     "fin": false,
+     "clip": "6409920359112",
+     "gtd": 17
+    },
+    {
+     "p": "3",
+     "t": "02:56",
+     "team": "MIN",
+     "who": "Joel Eriksson Ek",
+     "tag": "YV",
+     "ast": [
+      "R. Hartman",
+      "M. Shabanov"
+     ],
+     "fin": false,
+     "clip": "6409921890112",
+     "gtd": 14
+    }
+   ],
+   "goalies": "V. Husso (ANA) 22 torjuntaa · F. Gustavsson (MIN) 20 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "R. Hartman",
+     "team": "MIN",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "M. Boldy",
+     "team": "MIN",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "M. Shabanov",
+     "team": "MIN",
+     "pos": "R",
+     "goals": 0,
+     "assists": 3,
+     "points": 3,
+     "svp": null
+    }
+   ],
+   "venue": "Grand Casino Arena",
+   "finStats": [
+    {
+     "name": "M. Granlund",
+     "team": "ANA",
+     "opp": "MIN",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "19:35"
+    },
+    {
+     "name": "V. Husso",
+     "team": "ANA",
+     "opp": "MIN",
+     "pos": "MV",
+     "saves": 22,
+     "shots": 25,
+     "dec": "L",
+     "toi": "57:28"
+    },
+    {
+     "name": "O. Määttä",
+     "team": "MIN",
+     "opp": "ANA",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "13:18"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "V. Husso (ANA) 22 torjuntaa · F. Gustavsson (MIN) 20 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "R. Hartman",
+      "team": "MIN",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "M. Boldy",
+      "team": "MIN",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "M. Shabanov",
+      "team": "MIN",
+      "pos": "R",
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "svp": null
+     }
+    ],
+    "venue": "Grand Casino Arena",
+    "finStats": [
+     {
+      "name": "M. Granlund",
+      "team": "ANA",
+      "opp": "MIN",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "19:35"
+     },
+     {
+      "name": "V. Husso",
+      "team": "ANA",
+      "opp": "MIN",
+      "pos": "MV",
+      "saves": 22,
+      "shots": 25,
+      "dec": "L",
+      "toi": "57:28"
+     },
+     {
+      "name": "O. Määttä",
+      "team": "MIN",
+      "opp": "ANA",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "13:18"
+     }
+    ]
+   }
   }
  }
 }
