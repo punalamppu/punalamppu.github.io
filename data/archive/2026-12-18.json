@@ -220,6 +220,212 @@
      }
     ]
    }
+  },
+  "2026020562": {
+   "id": 2026020562,
+   "away": "DET",
+   "home": "PHI",
+   "awayScore": 2,
+   "homeScore": 5,
+   "start": "2026-12-19T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:57",
+     "team": "DET",
+     "who": "J.T. Compher",
+     "tag": "",
+     "ast": [
+      "K. Kolesar",
+      "K. Dach"
+     ],
+     "fin": false,
+     "clip": "6409913305112",
+     "gtd": 7
+    },
+    {
+     "p": "1",
+     "t": "17:14",
+     "team": "PHI",
+     "who": "Christian Dvorak",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409915523112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "03:22",
+     "team": "PHI",
+     "who": "Denver Barkey",
+     "tag": "",
+     "ast": [
+      "C. Knuble",
+      "J. Drysdale"
+     ],
+     "fin": false,
+     "clip": "6409915563112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "11:52",
+     "team": "PHI",
+     "who": "Denver Barkey",
+     "tag": "",
+     "ast": [
+      "S. Benoit"
+     ],
+     "fin": false,
+     "clip": "6409916476112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "14:58",
+     "team": "DET",
+     "who": "Keegan Kolesar",
+     "tag": "",
+     "ast": [
+      "J. Compher",
+      "K. Dach"
+     ],
+     "fin": false,
+     "clip": "6409917943112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "00:25",
+     "team": "PHI",
+     "who": "Tyson Foerster",
+     "tag": "",
+     "ast": [
+      "D. Barkey",
+      "C. Knuble"
+     ],
+     "fin": false,
+     "clip": "6409918659112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "15:55",
+     "team": "PHI",
+     "who": "Trevor Zegras",
+     "tag": "",
+     "ast": [
+      "C. Knuble",
+      "C. Dvorak"
+     ],
+     "fin": false,
+     "clip": "6409918700112",
+     "gtd": 7
+    }
+   ],
+   "goalies": "J. Gibson (DET) 15 torjuntaa · J. Woll (PHI) 28 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "D. Barkey",
+     "team": "PHI",
+     "pos": "C",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Woll",
+     "team": "PHI",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.933
+    },
+    {
+     "star": 3,
+     "name": "J. Compher",
+     "team": "DET",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Xfinity Mobile Arena",
+   "finStats": [
+    {
+     "name": "R. Ristolainen",
+     "team": "PHI",
+     "opp": "DET",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 2,
+     "sog": 0,
+     "toi": "19:57"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Gibson (DET) 15 torjuntaa · J. Woll (PHI) 28 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "D. Barkey",
+      "team": "PHI",
+      "pos": "C",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Woll",
+      "team": "PHI",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.933
+     },
+     {
+      "star": 3,
+      "name": "J. Compher",
+      "team": "DET",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Xfinity Mobile Arena",
+    "finStats": [
+     {
+      "name": "R. Ristolainen",
+      "team": "PHI",
+      "opp": "DET",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 2,
+      "sog": 0,
+      "toi": "19:57"
+     }
+    ]
+   }
   }
  }
 }
