@@ -931,7 +931,7 @@
      "tag": "TM",
      "ast": [],
      "fin": false,
-     "clip": "",
+     "clip": "6409949650112",
      "gtd": 12
     }
    ],
@@ -1113,7 +1113,7 @@
       "M. Matheson"
      ],
      "fin": false,
-     "clip": "",
+     "clip": "6409948951112",
      "gtd": 7
     }
    ],
@@ -1137,6 +1137,16 @@
      "goals": 2,
      "assists": 0,
      "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "D. Larkin",
+     "team": "MTL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
      "svp": null
     }
    ],
@@ -1179,6 +1189,16 @@
       "goals": 2,
       "assists": 0,
       "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "D. Larkin",
+      "team": "MTL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
       "svp": null
      }
     ],
