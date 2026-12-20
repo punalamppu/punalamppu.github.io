@@ -1532,6 +1532,300 @@
      }
     ]
    }
+  },
+  "2026020572": {
+   "id": 2026020572,
+   "away": "LAK",
+   "home": "CBJ",
+   "awayScore": 5,
+   "homeScore": 6,
+   "start": "2026-12-20T00:00:00Z",
+   "final": "VL",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:28",
+     "team": "LAK",
+     "who": "Alex Laferriere",
+     "tag": "",
+     "ast": [
+      "A. Panarin",
+      "A. Kempe"
+     ],
+     "fin": false,
+     "clip": "6409944303112",
+     "gtd": 12
+    },
+    {
+     "p": "1",
+     "t": "10:03",
+     "team": "LAK",
+     "who": "Alex Laferriere",
+     "tag": "YV",
+     "ast": [
+      "A. Panarin",
+      "B. Clarke"
+     ],
+     "fin": false,
+     "clip": "6409942947112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "19:57",
+     "team": "CBJ",
+     "who": "Denton Mateychuk",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409943180112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "16:14",
+     "team": "LAK",
+     "who": "Alex Laferriere",
+     "tag": "",
+     "ast": [
+      "A. Panarin",
+      "E. Gustafsson"
+     ],
+     "fin": false,
+     "clip": "6409945375112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "01:46",
+     "team": "CBJ",
+     "who": "Adam Fantilli",
+     "tag": "",
+     "ast": [
+      "S. Monahan",
+      "V. Nichushkin"
+     ],
+     "fin": false,
+     "clip": "6409946369112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "03:05",
+     "team": "LAK",
+     "who": "Alex Turcotte",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409947729112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "03:46",
+     "team": "CBJ",
+     "who": "Damon Severson",
+     "tag": "",
+     "ast": [
+      "V. Nichushkin",
+      "Z. Werenski"
+     ],
+     "fin": false,
+     "clip": "6409947731112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "09:08",
+     "team": "CBJ",
+     "who": "Charlie Coyle",
+     "tag": "",
+     "ast": [
+      "V. Nichushkin",
+      "Z. Werenski"
+     ],
+     "fin": false,
+     "clip": "6409948063112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "13:01",
+     "team": "LAK",
+     "who": "Michael Anderson",
+     "tag": "",
+     "ast": [
+      "A. Kempe",
+      "A. Panarin"
+     ],
+     "fin": false,
+     "clip": "6409946992112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "15:01",
+     "team": "CBJ",
+     "who": "Cole Sillinger",
+     "tag": "",
+     "ast": [
+      "D. Mateychuk",
+      "V. Nichushkin"
+     ],
+     "fin": false,
+     "clip": "6409948646112",
+     "gtd": 7
+    }
+   ],
+   "goalies": "A. Forsberg (LAK) 27 torjuntaa · J. Greaves (CBJ) 32 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "V. Nichushkin",
+     "team": "CBJ",
+     "pos": "R",
+     "goals": 0,
+     "assists": 4,
+     "points": 4,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "A. Laferriere",
+     "team": "LAK",
+     "pos": "R",
+     "goals": 3,
+     "assists": 0,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "D. Mateychuk",
+     "team": "CBJ",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Nationwide Arena",
+   "finStats": [
+    {
+     "name": "J. Armia",
+     "team": "LAK",
+     "opp": "CBJ",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "12:09"
+    },
+    {
+     "name": "E. Haula",
+     "team": "LAK",
+     "opp": "CBJ",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "15:44"
+    },
+    {
+     "name": "M. Pyyhtiä",
+     "team": "CBJ",
+     "opp": "LAK",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "07:08"
+    }
+   ],
+   "note": "Alex Laferriere hattutemppu",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Forsberg (LAK) 27 torjuntaa · J. Greaves (CBJ) 32 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "V. Nichushkin",
+      "team": "CBJ",
+      "pos": "R",
+      "goals": 0,
+      "assists": 4,
+      "points": 4,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "A. Laferriere",
+      "team": "LAK",
+      "pos": "R",
+      "goals": 3,
+      "assists": 0,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "D. Mateychuk",
+      "team": "CBJ",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Nationwide Arena",
+    "finStats": [
+     {
+      "name": "J. Armia",
+      "team": "LAK",
+      "opp": "CBJ",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "12:09"
+     },
+     {
+      "name": "E. Haula",
+      "team": "LAK",
+      "opp": "CBJ",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "15:44"
+     },
+     {
+      "name": "M. Pyyhtiä",
+      "team": "CBJ",
+      "opp": "LAK",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "07:08"
+     }
+    ]
+   }
   }
  }
 }
