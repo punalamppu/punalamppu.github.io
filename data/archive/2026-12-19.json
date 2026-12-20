@@ -935,16 +935,16 @@
      "gtd": 12
     }
    ],
-   "goalies": "D. Hildeby (TBL) 33 torjuntaa · A. Stolarz (TOR) 27 torjuntaa",
+   "goalies": "",
    "threeStars": [
     {
      "star": 1,
      "name": "V. Hedman",
      "team": "TBL",
      "pos": "D",
-     "goals": 2,
-     "assists": 0,
-     "points": 2,
+     "goals": null,
+     "assists": null,
+     "points": null,
      "svp": null
     },
     {
@@ -952,9 +952,9 @@
      "name": "N. Kucherov",
      "team": "TBL",
      "pos": "R",
-     "goals": 2,
-     "assists": 1,
-     "points": 3,
+     "goals": null,
+     "assists": null,
+     "points": null,
      "svp": null
     },
     {
@@ -965,7 +965,7 @@
      "goals": null,
      "assists": null,
      "points": null,
-     "svp": 0.971
+     "svp": null
     }
    ],
    "venue": "Scotiabank Arena",
@@ -974,16 +974,16 @@
    "recapUrl": "https://www.nhl.com/video/tbl-at-tor-recap-6409948570112",
    "videoId": "",
    "details": {
-    "goalies": "D. Hildeby (TBL) 33 torjuntaa · A. Stolarz (TOR) 27 torjuntaa",
+    "goalies": "",
     "threeStars": [
      {
       "star": 1,
       "name": "V. Hedman",
       "team": "TBL",
       "pos": "D",
-      "goals": 2,
-      "assists": 0,
-      "points": 2,
+      "goals": null,
+      "assists": null,
+      "points": null,
       "svp": null
      },
      {
@@ -991,9 +991,9 @@
       "name": "N. Kucherov",
       "team": "TBL",
       "pos": "R",
-      "goals": 2,
-      "assists": 1,
-      "points": 3,
+      "goals": null,
+      "assists": null,
+      "points": null,
       "svp": null
      },
      {
@@ -1004,7 +1004,7 @@
       "goals": null,
       "assists": null,
       "points": null,
-      "svp": 0.971
+      "svp": null
      }
     ],
     "venue": "Scotiabank Arena",
