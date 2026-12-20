@@ -792,7 +792,7 @@
     }
    ],
    "note": "Suomalaiset: Kaskimäki 1+0",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/stl-at-wsh-recap-6409948277112",
    "videoId": "",
    "details": {
     "goalies": "J. Hofer (STL) 28 torjuntaa · L. Thompson (WSH) 20 torjuntaa",
@@ -841,6 +841,674 @@
       "pm": 1,
       "sog": 2,
       "toi": "14:25"
+     }
+    ]
+   }
+  },
+  "2026020570": {
+   "id": 2026020570,
+   "away": "TBL",
+   "home": "TOR",
+   "awayScore": 5,
+   "homeScore": 1,
+   "start": "2026-12-20T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "14:07",
+     "team": "TBL",
+     "who": "Victor Hedman",
+     "tag": "",
+     "ast": [
+      "I. Mikheyev",
+      "E. Cernak"
+     ],
+     "fin": false,
+     "clip": "6409943069112",
+     "gtd": 5
+    },
+    {
+     "p": "1",
+     "t": "18:53",
+     "team": "TBL",
+     "who": "Jake Guentzel",
+     "tag": "YV",
+     "ast": [
+      "N. Kucherov",
+      "J. Carlson"
+     ],
+     "fin": false,
+     "clip": "6409944923112",
+     "gtd": 18
+    },
+    {
+     "p": "2",
+     "t": "08:10",
+     "team": "TOR",
+     "who": "Darren Raddysh",
+     "tag": "",
+     "ast": [
+      "J. Tavares"
+     ],
+     "fin": false,
+     "clip": "6409945451112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "18:32",
+     "team": "TBL",
+     "who": "Nikita Kutšerov",
+     "tag": "YV",
+     "ast": [
+      "B. Point",
+      "J. Carlson"
+     ],
+     "fin": false,
+     "clip": "6409946059112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "17:12",
+     "team": "TBL",
+     "who": "Victor Hedman",
+     "tag": "",
+     "ast": [
+      "R. McDonagh",
+      "Z. Girgensons"
+     ],
+     "fin": false,
+     "clip": "6409949245112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "17:57",
+     "team": "TBL",
+     "who": "Nikita Kutšerov",
+     "tag": "TM",
+     "ast": [],
+     "fin": false,
+     "clip": "",
+     "gtd": 12
+    }
+   ],
+   "goalies": "D. Hildeby (TBL) 33 torjuntaa · A. Stolarz (TOR) 26 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "V. Hedman",
+     "team": "TBL",
+     "pos": "D",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "N. Kucherov",
+     "team": "TBL",
+     "pos": "R",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "D. Hildeby",
+     "team": "TBL",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.971
+    }
+   ],
+   "venue": "Scotiabank Arena",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "D. Hildeby (TBL) 33 torjuntaa · A. Stolarz (TOR) 26 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "V. Hedman",
+      "team": "TBL",
+      "pos": "D",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "N. Kucherov",
+      "team": "TBL",
+      "pos": "R",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "D. Hildeby",
+      "team": "TBL",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.971
+     }
+    ],
+    "venue": "Scotiabank Arena",
+    "finStats": []
+   }
+  },
+  "2026020573": {
+   "id": 2026020573,
+   "away": "MTL",
+   "home": "MIN",
+   "awayScore": 4,
+   "homeScore": 3,
+   "start": "2026-12-20T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "05:24",
+     "team": "MTL",
+     "who": "Cole Caufield",
+     "tag": "",
+     "ast": [
+      "N. Suzuki",
+      "J. Slafkovský"
+     ],
+     "fin": false,
+     "clip": "6409943825112",
+     "gtd": 15
+    },
+    {
+     "p": "1",
+     "t": "13:06",
+     "team": "MTL",
+     "who": "Nick Suzuki",
+     "tag": "",
+     "ast": [
+      "C. Caufield",
+      "L. Hutson"
+     ],
+     "fin": false,
+     "clip": "6409943533112",
+     "gtd": 14
+    },
+    {
+     "p": "2",
+     "t": "16:40",
+     "team": "MIN",
+     "who": "Kirill Kaprizov",
+     "tag": "YV",
+     "ast": [
+      "M. Boldy",
+      "Q. Hughes"
+     ],
+     "fin": false,
+     "clip": "6409946050112",
+     "gtd": 22
+    },
+    {
+     "p": "3",
+     "t": "05:11",
+     "team": "MIN",
+     "who": "Bobby Brink",
+     "tag": "",
+     "ast": [
+      "B. Coleman"
+     ],
+     "fin": false,
+     "clip": "6409945668112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "06:33",
+     "team": "MTL",
+     "who": "Alex Newhook",
+     "tag": "",
+     "ast": [
+      "O. Kapanen",
+      "A. Carrier"
+     ],
+     "fin": false,
+     "clip": "6409946189112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "08:25",
+     "team": "MIN",
+     "who": "Kirill Kaprizov",
+     "tag": "YV",
+     "ast": [
+      "Q. Hughes",
+      "M. Boldy"
+     ],
+     "fin": false,
+     "clip": "6409948247112",
+     "gtd": 23
+    },
+    {
+     "p": "JA",
+     "t": "00:36",
+     "team": "MTL",
+     "who": "Dylan Larkin",
+     "tag": "",
+     "ast": [
+      "M. Matheson"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 7
+    }
+   ],
+   "goalies": "J. Fowler (MTL) 42 torjuntaa · J. Wallstedt (MIN) 16 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Fowler",
+     "team": "MTL",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.933
+    },
+    {
+     "star": 2,
+     "name": "K. Kaprizov",
+     "team": "MIN",
+     "pos": "L",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Grand Casino Arena",
+   "finStats": [
+    {
+     "name": "O. Määttä",
+     "team": "MIN",
+     "opp": "MTL",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "13:04"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Fowler (MTL) 42 torjuntaa · J. Wallstedt (MIN) 16 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Fowler",
+      "team": "MTL",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.933
+     },
+     {
+      "star": 2,
+      "name": "K. Kaprizov",
+      "team": "MIN",
+      "pos": "L",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Grand Casino Arena",
+    "finStats": [
+     {
+      "name": "O. Määttä",
+      "team": "MIN",
+      "opp": "MTL",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "13:04"
+     }
+    ]
+   }
+  },
+  "2026020574": {
+   "id": 2026020574,
+   "away": "DAL",
+   "home": "WPG",
+   "awayScore": 2,
+   "homeScore": 4,
+   "start": "2026-12-20T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "06:04",
+     "team": "DAL",
+     "who": "Wyatt Johnston",
+     "tag": "YV",
+     "ast": [
+      "R. Hintz"
+     ],
+     "fin": false,
+     "clip": "6409944320112",
+     "gtd": 14
+    },
+    {
+     "p": "1",
+     "t": "12:17",
+     "team": "WPG",
+     "who": "Morgan Barron",
+     "tag": "",
+     "ast": [
+      "M. Ferraro",
+      "A. Iafallo"
+     ],
+     "fin": false,
+     "clip": "6409943657112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "09:20",
+     "team": "WPG",
+     "who": "Kyle Connor",
+     "tag": "",
+     "ast": [
+      "J. Morrissey",
+      "V. Björck"
+     ],
+     "fin": false,
+     "clip": "6409944773112",
+     "gtd": 26
+    },
+    {
+     "p": "2",
+     "t": "10:11",
+     "team": "WPG",
+     "who": "Alex Iafallo",
+     "tag": "",
+     "ast": [
+      "D. Samberg",
+      "D. Mercer"
+     ],
+     "fin": false,
+     "clip": "6409944781112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "06:41",
+     "team": "DAL",
+     "who": "Wyatt Johnston",
+     "tag": "YV",
+     "ast": [
+      "J. Benn",
+      "J. Robertson"
+     ],
+     "fin": false,
+     "clip": "6409947253112",
+     "gtd": 15
+    },
+    {
+     "p": "3",
+     "t": "18:26",
+     "team": "WPG",
+     "who": "Gabriel Vilardi",
+     "tag": "TM",
+     "ast": [
+      "D. Samberg"
+     ],
+     "fin": false,
+     "clip": "6409949043112",
+     "gtd": 8
+    }
+   ],
+   "goalies": "J. Oettinger (DAL) 24 torjuntaa · S. Skinner (WPG) 19 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "M. Barron",
+     "team": "WPG",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "K. Connor",
+     "team": "WPG",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "A. Iafallo",
+     "team": "WPG",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Canada Life Centre",
+   "finStats": [
+    {
+     "name": "J. Kiviranta",
+     "team": "DAL",
+     "opp": "WPG",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "10:57"
+    },
+    {
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "WPG",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": -3,
+     "sog": 2,
+     "toi": "19:44"
+    },
+    {
+     "name": "A. Hyry",
+     "team": "DAL",
+     "opp": "WPG",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 0,
+     "toi": "15:56"
+    },
+    {
+     "name": "M. Rantanen",
+     "team": "DAL",
+     "opp": "WPG",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "09:36"
+    },
+    {
+     "name": "M. Heiskanen",
+     "team": "DAL",
+     "opp": "WPG",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 5,
+     "toi": "29:29"
+    },
+    {
+     "name": "E. Lindell",
+     "team": "DAL",
+     "opp": "WPG",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 4,
+     "toi": "25:30"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Oettinger (DAL) 24 torjuntaa · S. Skinner (WPG) 19 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "M. Barron",
+      "team": "WPG",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "K. Connor",
+      "team": "WPG",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "A. Iafallo",
+      "team": "WPG",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Canada Life Centre",
+    "finStats": [
+     {
+      "name": "J. Kiviranta",
+      "team": "DAL",
+      "opp": "WPG",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "10:57"
+     },
+     {
+      "name": "R. Hintz",
+      "team": "DAL",
+      "opp": "WPG",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": -3,
+      "sog": 2,
+      "toi": "19:44"
+     },
+     {
+      "name": "A. Hyry",
+      "team": "DAL",
+      "opp": "WPG",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 0,
+      "toi": "15:56"
+     },
+     {
+      "name": "M. Rantanen",
+      "team": "DAL",
+      "opp": "WPG",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "09:36"
+     },
+     {
+      "name": "M. Heiskanen",
+      "team": "DAL",
+      "opp": "WPG",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 5,
+      "toi": "29:29"
+     },
+     {
+      "name": "E. Lindell",
+      "team": "DAL",
+      "opp": "WPG",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 4,
+      "toi": "25:30"
      }
     ]
    }
