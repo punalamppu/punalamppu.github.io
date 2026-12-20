@@ -638,6 +638,212 @@
      }
     ]
    }
+  },
+  "2026020571": {
+   "id": 2026020571,
+   "away": "STL",
+   "home": "WSH",
+   "awayScore": 5,
+   "homeScore": 2,
+   "start": "2026-12-20T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "02:29",
+     "team": "STL",
+     "who": "Connor McMichael",
+     "tag": "",
+     "ast": [
+      "M. McTavish",
+      "J. Barron"
+     ],
+     "fin": false,
+     "clip": "6409944089112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "06:59",
+     "team": "WSH",
+     "who": "Dylan Strome",
+     "tag": "YV",
+     "ast": [
+      "C. Hutson",
+      "J. Kyrou"
+     ],
+     "fin": false,
+     "clip": "6409944171112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "00:49",
+     "team": "STL",
+     "who": "Robert Thomas",
+     "tag": "YV",
+     "ast": [
+      "J. Neighbours",
+      "P. Broberg"
+     ],
+     "fin": false,
+     "clip": "6409945584112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "13:08",
+     "team": "WSH",
+     "who": "Ryan Leonard",
+     "tag": "",
+     "ast": [
+      "M. Roy",
+      "I. Protas"
+     ],
+     "fin": false,
+     "clip": "6409947649112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "16:50",
+     "team": "STL",
+     "who": "Dylan Holloway",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409947467112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "18:24",
+     "team": "STL",
+     "who": "Aleksanteri Kaskimäki",
+     "tag": "TM",
+     "ast": [
+      "R. Thomas",
+      "O. Stenberg"
+     ],
+     "fin": true,
+     "clip": "6409946502112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "18:58",
+     "team": "STL",
+     "who": "Aleksei Toroptšenko",
+     "tag": "TM",
+     "ast": [
+      "P. Suter"
+     ],
+     "fin": false,
+     "clip": "6409946805112",
+     "gtd": 2
+    }
+   ],
+   "goalies": "J. Hofer (STL) 28 torjuntaa · L. Thompson (WSH) 20 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "R. Thomas",
+     "team": "STL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "D. Holloway",
+     "team": "STL",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "R. Leonard",
+     "team": "WSH",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Capital One Arena",
+   "finStats": [
+    {
+     "name": "A. Kaskimäki",
+     "team": "STL",
+     "opp": "WSH",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 1,
+     "sog": 2,
+     "toi": "14:25"
+    }
+   ],
+   "note": "Suomalaiset: Kaskimäki 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Hofer (STL) 28 torjuntaa · L. Thompson (WSH) 20 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "R. Thomas",
+      "team": "STL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "D. Holloway",
+      "team": "STL",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "R. Leonard",
+      "team": "WSH",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Capital One Arena",
+    "finStats": [
+     {
+      "name": "A. Kaskimäki",
+      "team": "STL",
+      "opp": "WSH",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 1,
+      "sog": 2,
+      "toi": "14:25"
+     }
+    ]
+   }
   }
  }
 }
