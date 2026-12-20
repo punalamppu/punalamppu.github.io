@@ -1,0 +1,238 @@
+{
+ "gameDate": "2026-12-20",
+ "games": {
+  "2026020577": {
+   "id": 2026020577,
+   "away": "OTT",
+   "home": "CHI",
+   "awayScore": 5,
+   "homeScore": 2,
+   "start": "2026-12-20T13:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "05:18",
+     "team": "OTT",
+     "who": "Jordan Spence",
+     "tag": "",
+     "ast": [
+      "D. Batherson",
+      "T. Chabot"
+     ],
+     "fin": false,
+     "clip": "6409956925112",
+     "gtd": 2
+    },
+    {
+     "p": "1",
+     "t": "07:14",
+     "team": "OTT",
+     "who": "Drake Batherson",
+     "tag": "YV",
+     "ast": [
+      "T. Stützle",
+      "J. Sanderson"
+     ],
+     "fin": false,
+     "clip": "6409955096112",
+     "gtd": 14
+    },
+    {
+     "p": "2",
+     "t": "18:15",
+     "team": "OTT",
+     "who": "Michael Amadio",
+     "tag": "",
+     "ast": [
+      "F. Zetterlund",
+      "R. Greig"
+     ],
+     "fin": false,
+     "clip": "6409958849112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "05:39",
+     "team": "OTT",
+     "who": "Drake Batherson",
+     "tag": "",
+     "ast": [
+      "T. Kleven"
+     ],
+     "fin": false,
+     "clip": "6409956408112",
+     "gtd": 15
+    },
+    {
+     "p": "3",
+     "t": "07:57",
+     "team": "CHI",
+     "who": "Sam Rinzel",
+     "tag": "",
+     "ast": [
+      "J. Greenway",
+      "R. Greene"
+     ],
+     "fin": false,
+     "clip": "6409958591112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "17:55",
+     "team": "CHI",
+     "who": "Oliver Moore",
+     "tag": "",
+     "ast": [
+      "R. Donato",
+      "T. Teräväinen"
+     ],
+     "fin": false,
+     "clip": "6409959663112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "18:53",
+     "team": "OTT",
+     "who": "Tim Stützle",
+     "tag": "TM",
+     "ast": [
+      "C. Giroux",
+      "T. Kleven"
+     ],
+     "fin": false,
+     "clip": "6409959967112",
+     "gtd": 20
+    }
+   ],
+   "goalies": "L. Ullmark (OTT) 27 torjuntaa · D. Commesso (CHI) 23 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "T. Stützle",
+     "team": "OTT",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "D. Batherson",
+     "team": "OTT",
+     "pos": "R",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Sanderson",
+     "team": "OTT",
+     "pos": "D",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "PSD Bank Dome",
+   "finStats": [
+    {
+     "name": "N. Matinpalo",
+     "team": "OTT",
+     "opp": "CHI",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "12:06"
+    },
+    {
+     "name": "T. Teräväinen",
+     "team": "CHI",
+     "opp": "OTT",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 2,
+     "sog": 1,
+     "toi": "13:01"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/ott-at-chi-recap-6409959878112",
+   "videoId": "",
+   "details": {
+    "goalies": "L. Ullmark (OTT) 27 torjuntaa · D. Commesso (CHI) 23 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "T. Stützle",
+      "team": "OTT",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "D. Batherson",
+      "team": "OTT",
+      "pos": "R",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Sanderson",
+      "team": "OTT",
+      "pos": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "PSD Bank Dome",
+    "finStats": [
+     {
+      "name": "N. Matinpalo",
+      "team": "OTT",
+      "opp": "CHI",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "12:06"
+     },
+     {
+      "name": "T. Teräväinen",
+      "team": "CHI",
+      "opp": "OTT",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 2,
+      "sog": 1,
+      "toi": "13:01"
+     }
+    ]
+   }
+  }
+ }
+}
