@@ -1826,6 +1826,155 @@
      }
     ]
    }
+  },
+  "2026020575": {
+   "id": 2026020575,
+   "away": "SJS",
+   "home": "VAN",
+   "awayScore": 2,
+   "homeScore": 1,
+   "start": "2026-12-20T03:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "09:59",
+     "team": "SJS",
+     "who": "Ivar Stenberg",
+     "tag": "",
+     "ast": [
+      "W. Smith",
+      "M. Celebrini"
+     ],
+     "fin": false,
+     "clip": "6409948597112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "06:01",
+     "team": "VAN",
+     "who": "Brendan Gallagher",
+     "tag": "",
+     "ast": [
+      "J. Quillan"
+     ],
+     "fin": false,
+     "clip": "6409949116112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "19:03",
+     "team": "SJS",
+     "who": "Cam Lund",
+     "tag": "",
+     "ast": [
+      "D. Nurse",
+      "M. Kesselring"
+     ],
+     "fin": false,
+     "clip": "6409950588112",
+     "gtd": 1
+    }
+   ],
+   "goalies": "A. Nedeljkovic (SJS) 26 torjuntaa · L. Meriläinen (VAN) 19 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "M. Celebrini",
+     "team": "SJS",
+     "pos": "C",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "B. Gallagher",
+     "team": "VAN",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "I. Stenberg",
+     "team": "SJS",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Rogers Arena",
+   "finStats": [
+    {
+     "name": "L. Meriläinen",
+     "team": "VAN",
+     "opp": "SJS",
+     "pos": "MV",
+     "saves": 19,
+     "shots": 21,
+     "dec": "L",
+     "toi": "56:57"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Nedeljkovic (SJS) 26 torjuntaa · L. Meriläinen (VAN) 19 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "M. Celebrini",
+      "team": "SJS",
+      "pos": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "B. Gallagher",
+      "team": "VAN",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "I. Stenberg",
+      "team": "SJS",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Rogers Arena",
+    "finStats": [
+     {
+      "name": "L. Meriläinen",
+      "team": "VAN",
+      "opp": "SJS",
+      "pos": "MV",
+      "saves": 19,
+      "shots": 21,
+      "dec": "L",
+      "toi": "56:57"
+     }
+    ]
+   }
   }
  }
 }
