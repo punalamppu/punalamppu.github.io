@@ -233,6 +233,210 @@
      }
     ]
    }
+  },
+  "2026020576": {
+   "id": 2026020576,
+   "away": "PHI",
+   "home": "BOS",
+   "awayScore": 4,
+   "homeScore": 1,
+   "start": "2026-12-20T18:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "07:57",
+     "team": "PHI",
+     "who": "Noah Cates",
+     "tag": "",
+     "ast": [
+      "P. Martone",
+      "C. York"
+     ],
+     "fin": false,
+     "clip": "6409962501112",
+     "gtd": 6
+    },
+    {
+     "p": "1",
+     "t": "12:36",
+     "team": "PHI",
+     "who": "Noah Cates",
+     "tag": "",
+     "ast": [
+      "J. Drysdale"
+     ],
+     "fin": false,
+     "clip": "6409962206112",
+     "gtd": 7
+    },
+    {
+     "p": "1",
+     "t": "16:44",
+     "team": "BOS",
+     "who": "Charlie McAvoy",
+     "tag": "",
+     "ast": [
+      "C. Mittelstadt",
+      "I. Ivan"
+     ],
+     "fin": false,
+     "clip": "6409962310112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "14:37",
+     "team": "PHI",
+     "who": "Christian Dvorak",
+     "tag": "",
+     "ast": [
+      "T. Zegras",
+      "T. Sanheim"
+     ],
+     "fin": false,
+     "clip": "6409964010112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "15:54",
+     "team": "PHI",
+     "who": "Michael Bunting",
+     "tag": "TM",
+     "ast": [
+      "S. Couturier"
+     ],
+     "fin": false,
+     "clip": "6409964307112",
+     "gtd": 3
+    }
+   ],
+   "goalies": "A. Kolosov (PHI) 23 torjuntaa · J. Swayman (BOS) 26 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "N. Cates",
+     "team": "PHI",
+     "pos": "L",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "C. Dvorak",
+     "team": "PHI",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "A. Kolosov",
+     "team": "PHI",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.958
+    }
+   ],
+   "venue": "TD Garden",
+   "finStats": [
+    {
+     "name": "R. Ristolainen",
+     "team": "PHI",
+     "opp": "BOS",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 4,
+     "toi": "23:12"
+    },
+    {
+     "name": "H. Jokiharju",
+     "team": "BOS",
+     "opp": "PHI",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "20:37"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/phi-at-bos-recap-6409963061112",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Kolosov (PHI) 23 torjuntaa · J. Swayman (BOS) 26 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "N. Cates",
+      "team": "PHI",
+      "pos": "L",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "C. Dvorak",
+      "team": "PHI",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "A. Kolosov",
+      "team": "PHI",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.958
+     }
+    ],
+    "venue": "TD Garden",
+    "finStats": [
+     {
+      "name": "R. Ristolainen",
+      "team": "PHI",
+      "opp": "BOS",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 4,
+      "toi": "23:12"
+     },
+     {
+      "name": "H. Jokiharju",
+      "team": "BOS",
+      "opp": "PHI",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "20:37"
+     }
+    ]
+   }
   }
  }
 }
