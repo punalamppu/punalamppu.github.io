@@ -459,6 +459,185 @@
      }
     ]
    }
+  },
+  "2026020569": {
+   "id": 2026020569,
+   "away": "UTA",
+   "home": "EDM",
+   "awayScore": 2,
+   "homeScore": 3,
+   "start": "2026-12-19T20:30:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "08:25",
+     "team": "EDM",
+     "who": "Mathieu Joseph",
+     "tag": "",
+     "ast": [
+      "A. Formenton",
+      "J. Dickinson"
+     ],
+     "fin": false,
+     "clip": "6409940029112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "17:16",
+     "team": "EDM",
+     "who": "Evan Bouchard",
+     "tag": "YV",
+     "ast": [
+      "C. McDavid",
+      "L. Draisaitl"
+     ],
+     "fin": false,
+     "clip": "6409942296112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "04:20",
+     "team": "UTA",
+     "who": "John Marino",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409941252112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "12:36",
+     "team": "UTA",
+     "who": "John Marino",
+     "tag": "",
+     "ast": [
+      "N. Schmidt",
+      "J. McBain"
+     ],
+     "fin": false,
+     "clip": "6409942335112",
+     "gtd": 4
+    },
+    {
+     "p": "JA",
+     "t": "00:47",
+     "team": "EDM",
+     "who": "Connor McDavid",
+     "tag": "",
+     "ast": [
+      "L. Draisaitl",
+      "T. Jarry"
+     ],
+     "fin": false,
+     "clip": "6409941658112",
+     "gtd": 25
+    }
+   ],
+   "goalies": "K. Vejmelka (UTA) 24 torjuntaa · T. Jarry (EDM) 18 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "C. McDavid",
+     "team": "EDM",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Marino",
+     "team": "UTA",
+     "pos": "D",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "M. Joseph",
+     "team": "EDM",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Rogers Place",
+   "finStats": [
+    {
+     "name": "K. Kapanen",
+     "team": "EDM",
+     "opp": "UTA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 2,
+     "toi": "17:12"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/uta-at-edm-recap-6409942527112",
+   "videoId": "",
+   "details": {
+    "goalies": "K. Vejmelka (UTA) 24 torjuntaa · T. Jarry (EDM) 18 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "C. McDavid",
+      "team": "EDM",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Marino",
+      "team": "UTA",
+      "pos": "D",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "M. Joseph",
+      "team": "EDM",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Rogers Place",
+    "finStats": [
+     {
+      "name": "K. Kapanen",
+      "team": "EDM",
+      "opp": "UTA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 2,
+      "toi": "17:12"
+     }
+    ]
+   }
   }
  }
 }
