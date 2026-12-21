@@ -907,6 +907,394 @@
      }
     ]
    }
+  },
+  "2026020579": {
+   "id": 2026020579,
+   "away": "LAK",
+   "home": "BUF",
+   "awayScore": 2,
+   "homeScore": 5,
+   "start": "2026-12-20T23:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:43",
+     "team": "BUF",
+     "who": "Josh Doan",
+     "tag": "",
+     "ast": [
+      "Z. Benson",
+      "B. Schneider"
+     ],
+     "fin": false,
+     "clip": "6409966930112",
+     "gtd": 6
+    },
+    {
+     "p": "1",
+     "t": "08:17",
+     "team": "LAK",
+     "who": "Mats Zuccarello",
+     "tag": "YV",
+     "ast": [
+      "E. Haula",
+      "E. Gustafsson"
+     ],
+     "fin": false,
+     "clip": "6409967835112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "12:45",
+     "team": "BUF",
+     "who": "Rasmus Dahlin",
+     "tag": "",
+     "ast": [
+      "O. Power",
+      "J. Quinn"
+     ],
+     "fin": false,
+     "clip": "6409969360112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "05:17",
+     "team": "BUF",
+     "who": "Zach Benson",
+     "tag": "",
+     "ast": [
+      "T. Thompson"
+     ],
+     "fin": false,
+     "clip": "6409970819112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "05:34",
+     "team": "LAK",
+     "who": "Kevin Fiala",
+     "tag": "",
+     "ast": [
+      "M. Zuccarello"
+     ],
+     "fin": false,
+     "clip": "6409970720112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "18:55",
+     "team": "BUF",
+     "who": "Zach Benson",
+     "tag": "TM",
+     "ast": [
+      "J. Danforth",
+      "J. Norris"
+     ],
+     "fin": false,
+     "clip": "6409971560112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "19:44",
+     "team": "BUF",
+     "who": "Josh Doan",
+     "tag": "TM",
+     "ast": [
+      "B. Schneider"
+     ],
+     "fin": false,
+     "clip": "6409973226112",
+     "gtd": 7
+    }
+   ],
+   "goalies": "C. George (LAK) 26 torjuntaa · U. Luukkonen (BUF) 26 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Z. Benson",
+     "team": "BUF",
+     "pos": "L",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "U. Luukkonen",
+     "team": "BUF",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.929
+    },
+    {
+     "star": 3,
+     "name": "J. Doan",
+     "team": "BUF",
+     "pos": "R",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "KeyBank Center",
+   "finStats": [
+    {
+     "name": "J. Armia",
+     "team": "LAK",
+     "opp": "BUF",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 2,
+     "toi": "13:49"
+    },
+    {
+     "name": "E. Haula",
+     "team": "LAK",
+     "opp": "BUF",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": -1,
+     "sog": 5,
+     "toi": "14:10"
+    },
+    {
+     "name": "K. Helenius",
+     "team": "BUF",
+     "opp": "LAK",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "15:19"
+    },
+    {
+     "name": "U. Luukkonen",
+     "team": "BUF",
+     "opp": "LAK",
+     "pos": "MV",
+     "saves": 26,
+     "shots": 28,
+     "dec": "W",
+     "toi": "60:00"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/lak-at-buf-recap-6409972362112",
+   "videoId": "",
+   "details": {
+    "goalies": "C. George (LAK) 26 torjuntaa · U. Luukkonen (BUF) 26 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Z. Benson",
+      "team": "BUF",
+      "pos": "L",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "U. Luukkonen",
+      "team": "BUF",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.929
+     },
+     {
+      "star": 3,
+      "name": "J. Doan",
+      "team": "BUF",
+      "pos": "R",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "KeyBank Center",
+    "finStats": [
+     {
+      "name": "J. Armia",
+      "team": "LAK",
+      "opp": "BUF",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 2,
+      "toi": "13:49"
+     },
+     {
+      "name": "E. Haula",
+      "team": "LAK",
+      "opp": "BUF",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": -1,
+      "sog": 5,
+      "toi": "14:10"
+     },
+     {
+      "name": "K. Helenius",
+      "team": "BUF",
+      "opp": "LAK",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "15:19"
+     },
+     {
+      "name": "U. Luukkonen",
+      "team": "BUF",
+      "opp": "LAK",
+      "pos": "MV",
+      "saves": 26,
+      "shots": 28,
+      "dec": "W",
+      "toi": "60:00"
+     }
+    ]
+   }
+  },
+  "2026020581": {
+   "id": 2026020581,
+   "away": "NSH",
+   "home": "NJD",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-12-21T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "04:10",
+     "team": "NJD",
+     "who": "Timo Meier",
+     "tag": "",
+     "ast": [
+      "J. Hughes",
+      "D. Chisholm"
+     ],
+     "fin": false,
+     "clip": "6409969156112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "07:23",
+     "team": "NSH",
+     "who": "Adam Wilsby",
+     "tag": "",
+     "ast": [
+      "R. Josi",
+      "S. Stamkos"
+     ],
+     "fin": false,
+     "clip": "6409972399112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "11:06",
+     "team": "NJD",
+     "who": "Timo Meier",
+     "tag": "",
+     "ast": [
+      "A. Silaev"
+     ],
+     "fin": false,
+     "clip": "6409972028112",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "09:17",
+     "team": "NSH",
+     "who": "Nils Höglander",
+     "tag": "",
+     "ast": [
+      "F. Forsberg"
+     ],
+     "fin": false,
+     "clip": "6409975202112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "12:09",
+     "team": "NSH",
+     "who": "Shane Wright",
+     "tag": "",
+     "ast": [
+      "R. Josi"
+     ],
+     "fin": false,
+     "clip": "6409975224112",
+     "gtd": 6
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Prudential Center",
+   "finStats": [
+    {
+     "name": "J. Annunen",
+     "team": "NSH",
+     "opp": "NJD",
+     "pos": "MV",
+     "saves": 19,
+     "shots": 21,
+     "dec": "",
+     "toi": "59:15"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Prudential Center",
+    "finStats": [
+     {
+      "name": "J. Annunen",
+      "team": "NSH",
+      "opp": "NJD",
+      "pos": "MV",
+      "saves": 19,
+      "shots": 21,
+      "dec": "",
+      "toi": "59:15"
+     }
+    ]
+   }
   }
  }
 }
