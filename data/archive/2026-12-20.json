@@ -1295,6 +1295,296 @@
      }
     ]
    }
+  },
+  "2026020582": {
+   "id": 2026020582,
+   "away": "NYR",
+   "home": "NYI",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-21T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "04:11",
+     "team": "NYR",
+     "who": "Gabe Perreault",
+     "tag": "",
+     "ast": [
+      "M. Pettersson",
+      "S. Morrow"
+     ],
+     "fin": false,
+     "clip": "6409967715112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "03:53",
+     "team": "NYR",
+     "who": "Alexis Lafrenière",
+     "tag": "YV",
+     "ast": [
+      "G. Perreault",
+      "A. Fox"
+     ],
+     "fin": false,
+     "clip": "6409970238112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "06:06",
+     "team": "NYI",
+     "who": "Matthew Schaefer",
+     "tag": "",
+     "ast": [
+      "M. Barzal",
+      "V. Eklund"
+     ],
+     "fin": false,
+     "clip": "6409972677112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "09:24",
+     "team": "NYI",
+     "who": "Quinn Finley",
+     "tag": "",
+     "ast": [
+      "M. Barzal",
+      "O. Palat"
+     ],
+     "fin": false,
+     "clip": "6409971637112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "00:36",
+     "team": "NYI",
+     "who": "Jean-Gabriel Pageau",
+     "tag": "AV",
+     "ast": [
+      "C. Cizikas"
+     ],
+     "fin": false,
+     "clip": "6409973839112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "18:15",
+     "team": "NYR",
+     "who": "Alexis Lafrenière",
+     "tag": "",
+     "ast": [
+      "W. Cuylle",
+      "J. Miller"
+     ],
+     "fin": false,
+     "clip": "6409975246112",
+     "gtd": 16
+    },
+    {
+     "p": "JA",
+     "t": "01:47",
+     "team": "NYI",
+     "who": "Matthew Schaefer",
+     "tag": "",
+     "ast": [
+      "S. Holmstrom"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 11
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "UBS Arena",
+   "finStats": [
+    {
+     "name": "M. Maccelli",
+     "team": "NYI",
+     "opp": "NYR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "14:09"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "UBS Arena",
+    "finStats": [
+     {
+      "name": "M. Maccelli",
+      "team": "NYI",
+      "opp": "NYR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "14:09"
+     }
+    ]
+   }
+  },
+  "2026020583": {
+   "id": 2026020583,
+   "away": "ANA",
+   "home": "EDM",
+   "awayScore": 2,
+   "homeScore": 3,
+   "start": "2026-12-21T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "09:52",
+     "team": "EDM",
+     "who": "Leon Draisaitl",
+     "tag": "",
+     "ast": [
+      "C. McDavid",
+      "T. Emberson"
+     ],
+     "fin": false,
+     "clip": "6409970848112",
+     "gtd": 32
+    },
+    {
+     "p": "2",
+     "t": "14:10",
+     "team": "ANA",
+     "who": "Mikael Granlund",
+     "tag": "",
+     "ast": [
+      "B. Sennecke",
+      "D. Helleson"
+     ],
+     "fin": true,
+     "clip": "6409971763112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "03:50",
+     "team": "EDM",
+     "who": "Connor McDavid",
+     "tag": "",
+     "ast": [
+      "L. Draisaitl",
+      "E. Bouchard"
+     ],
+     "fin": false,
+     "clip": "6409974034112",
+     "gtd": 26
+    },
+    {
+     "p": "3",
+     "t": "11:34",
+     "team": "EDM",
+     "who": "Kasperi Kapanen",
+     "tag": "AV",
+     "ast": [
+      "M. Joseph",
+      "M. Ekholm"
+     ],
+     "fin": true,
+     "clip": "6409975020112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "19:18",
+     "team": "ANA",
+     "who": "Judd Caulfield",
+     "tag": "",
+     "ast": [
+      "L. Carlsson",
+      "J. LaCombe"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 8
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Rogers Place",
+   "finStats": [
+    {
+     "name": "M. Granlund",
+     "team": "ANA",
+     "opp": "EDM",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 1,
+     "sog": 3,
+     "toi": "25:45"
+    },
+    {
+     "name": "K. Kapanen",
+     "team": "EDM",
+     "opp": "ANA",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 0,
+     "sog": 1,
+     "toi": "18:50"
+    }
+   ],
+   "note": "Suomalaiset: Granlund 1+0, Kapanen 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Rogers Place",
+    "finStats": [
+     {
+      "name": "M. Granlund",
+      "team": "ANA",
+      "opp": "EDM",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 1,
+      "sog": 3,
+      "toi": "25:45"
+     },
+     {
+      "name": "K. Kapanen",
+      "team": "EDM",
+      "opp": "ANA",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 0,
+      "sog": 1,
+      "toi": "18:50"
+     }
+    ]
+   }
   }
  }
 }
