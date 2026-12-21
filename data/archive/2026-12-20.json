@@ -1585,6 +1585,262 @@
      }
     ]
    }
+  },
+  "2026020584": {
+   "id": 2026020584,
+   "away": "SEA",
+   "home": "COL",
+   "awayScore": 4,
+   "homeScore": 5,
+   "start": "2026-12-21T01:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "10:16",
+     "team": "COL",
+     "who": "Nathan MacKinnon",
+     "tag": "YV",
+     "ast": [
+      "T. Hughes",
+      "C. Makar"
+     ],
+     "fin": false,
+     "clip": "6409971928112",
+     "gtd": 11
+    },
+    {
+     "p": "1",
+     "t": "13:43",
+     "team": "SEA",
+     "who": "Matthew Wood",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409973144112",
+     "gtd": 7
+    },
+    {
+     "p": "1",
+     "t": "15:06",
+     "team": "SEA",
+     "who": "Brandon Montour",
+     "tag": "",
+     "ast": [
+      "J. Eberle",
+      "K. Kakko"
+     ],
+     "fin": false,
+     "clip": "6409974094112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "08:03",
+     "team": "COL",
+     "who": "Zachary L'Heureux",
+     "tag": "",
+     "ast": [
+      "N. Roy"
+     ],
+     "fin": false,
+     "clip": "6409975009112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "10:42",
+     "team": "COL",
+     "who": "Sam Malinski",
+     "tag": "",
+     "ast": [
+      "M. Reilly",
+      "T. Hughes"
+     ],
+     "fin": false,
+     "clip": "6409974139112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "00:23",
+     "team": "SEA",
+     "who": "Jared McCann",
+     "tag": "",
+     "ast": [
+      "F. Gaudreau",
+      "C. Stephenson"
+     ],
+     "fin": false,
+     "clip": "6409974961112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "06:27",
+     "team": "SEA",
+     "who": "Matty Beniers",
+     "tag": "",
+     "ast": [
+      "J. Mahura"
+     ],
+     "fin": false,
+     "clip": "6409977019112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "19:37",
+     "team": "COL",
+     "who": "Nathan MacKinnon",
+     "tag": "",
+     "ast": [
+      "B. Nelson",
+      "C. Makar"
+     ],
+     "fin": false,
+     "clip": "6409976945112",
+     "gtd": 12
+    },
+    {
+     "p": "JA",
+     "t": "02:03",
+     "team": "COL",
+     "who": "Nazem Kadri",
+     "tag": "",
+     "ast": [
+      "C. Makar"
+     ],
+     "fin": false,
+     "clip": "6409976740112",
+     "gtd": 10
+    }
+   ],
+   "goalies": "P. Grubauer (SEA) 28 torjuntaa · I. Nabokov (COL) 27 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "N. MacKinnon",
+     "team": "COL",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "N. Kadri",
+     "team": "COL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "C. Makar",
+     "team": "COL",
+     "pos": "D",
+     "goals": 0,
+     "assists": 3,
+     "points": 3,
+     "svp": null
+    }
+   ],
+   "venue": "Ball Arena",
+   "finStats": [
+    {
+     "name": "K. Kakko",
+     "team": "SEA",
+     "opp": "COL",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 0,
+     "sog": 1,
+     "toi": "14:40"
+    },
+    {
+     "name": "A. Lehkonen",
+     "team": "COL",
+     "opp": "SEA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "18:19"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "P. Grubauer (SEA) 28 torjuntaa · I. Nabokov (COL) 27 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "N. MacKinnon",
+      "team": "COL",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "N. Kadri",
+      "team": "COL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "C. Makar",
+      "team": "COL",
+      "pos": "D",
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "svp": null
+     }
+    ],
+    "venue": "Ball Arena",
+    "finStats": [
+     {
+      "name": "K. Kakko",
+      "team": "SEA",
+      "opp": "COL",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 0,
+      "sog": 1,
+      "toi": "14:40"
+     },
+     {
+      "name": "A. Lehkonen",
+      "team": "COL",
+      "opp": "SEA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "18:19"
+     }
+    ]
+   }
   }
  }
 }
