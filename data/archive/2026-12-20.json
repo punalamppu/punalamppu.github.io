@@ -437,6 +437,476 @@
      }
     ]
    }
+  },
+  "2026020578": {
+   "id": 2026020578,
+   "away": "TBL",
+   "home": "DET",
+   "awayScore": 1,
+   "homeScore": 4,
+   "start": "2026-12-20T22:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "09:41",
+     "team": "TBL",
+     "who": "Nikita Kutšerov",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6409965769112",
+     "gtd": 13
+    },
+    {
+     "p": "2",
+     "t": "11:42",
+     "team": "DET",
+     "who": "Justin Faulk",
+     "tag": "YV",
+     "ast": [
+      "A. Copp",
+      "K. Dach"
+     ],
+     "fin": false,
+     "clip": "6409966858112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "16:37",
+     "team": "DET",
+     "who": "Simon Edvinsson",
+     "tag": "",
+     "ast": [
+      "M. Seider",
+      "L. Raymond"
+     ],
+     "fin": false,
+     "clip": "6409966103112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "13:46",
+     "team": "DET",
+     "who": "J.T. Compher",
+     "tag": "YV",
+     "ast": [
+      "K. Dach",
+      "J. Faulk"
+     ],
+     "fin": false,
+     "clip": "6409969085112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "18:13",
+     "team": "DET",
+     "who": "Alex DeBrincat",
+     "tag": "TM",
+     "ast": [
+      "E. Finnie",
+      "A. Copp"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 13
+    }
+   ],
+   "goalies": "M. Sogaard (TBL) 24 torjuntaa · M. Postava (DET) 22 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Faulk",
+     "team": "DET",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "S. Edvinsson",
+     "team": "DET",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "K. Dach",
+     "team": "DET",
+     "pos": "C",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Little Caesars Arena",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "M. Sogaard (TBL) 24 torjuntaa · M. Postava (DET) 22 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Faulk",
+      "team": "DET",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "S. Edvinsson",
+      "team": "DET",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "K. Dach",
+      "team": "DET",
+      "pos": "C",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Little Caesars Arena",
+    "finStats": []
+   }
+  },
+  "2026020580": {
+   "id": 2026020580,
+   "away": "DAL",
+   "home": "WPG",
+   "awayScore": 5,
+   "homeScore": 3,
+   "start": "2026-12-20T22:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "09:54",
+     "team": "DAL",
+     "who": "Jamie Benn",
+     "tag": "",
+     "ast": [
+      "T. Harley",
+      "K. Capobianco"
+     ],
+     "fin": false,
+     "clip": "6409964861112",
+     "gtd": 7
+    },
+    {
+     "p": "1",
+     "t": "14:15",
+     "team": "DAL",
+     "who": "Sam Steel",
+     "tag": "",
+     "ast": [
+      "N. Lundkvist",
+      "C. Blackwell"
+     ],
+     "fin": false,
+     "clip": "6409966334112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "13:25",
+     "team": "DAL",
+     "who": "Colin Blackwell",
+     "tag": "",
+     "ast": [
+      "N. Lundkvist",
+      "O. Bäck"
+     ],
+     "fin": false,
+     "clip": "6409965790112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "17:31",
+     "team": "WPG",
+     "who": "Cole Perfetti",
+     "tag": "YV",
+     "ast": [
+      "K. Connor",
+      "M. Scheifele"
+     ],
+     "fin": false,
+     "clip": "6409966399112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "04:46",
+     "team": "DAL",
+     "who": "Jamie Benn",
+     "tag": "YV",
+     "ast": [
+      "W. Johnston",
+      "J. Robertson"
+     ],
+     "fin": false,
+     "clip": "6409968654112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "05:47",
+     "team": "WPG",
+     "who": "Viggo Björck",
+     "tag": "",
+     "ast": [
+      "M. Barron"
+     ],
+     "fin": false,
+     "clip": "6409967888112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "18:08",
+     "team": "DAL",
+     "who": "Wyatt Johnston",
+     "tag": "TM",
+     "ast": [
+      "J. Benn"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "19:09",
+     "team": "WPG",
+     "who": "Adam Lowry",
+     "tag": "",
+     "ast": [
+      "M. Ferraro"
+     ],
+     "fin": false,
+     "clip": "6409968116112",
+     "gtd": 8
+    }
+   ],
+   "goalies": "C. DeSmith (DAL) 23 torjuntaa · S. Skinner (WPG) 33 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Benn",
+     "team": "DAL",
+     "pos": "L",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "C. Blackwell",
+     "team": "DAL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "V. Björck",
+     "team": "WPG",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Canada Life Centre",
+   "finStats": [
+    {
+     "name": "J. Kiviranta",
+     "team": "DAL",
+     "opp": "WPG",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 2,
+     "toi": "12:28"
+    },
+    {
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "WPG",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 4,
+     "toi": "18:36"
+    },
+    {
+     "name": "A. Hyry",
+     "team": "DAL",
+     "opp": "WPG",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 2,
+     "toi": "18:27"
+    },
+    {
+     "name": "M. Heiskanen",
+     "team": "DAL",
+     "opp": "WPG",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 4,
+     "toi": "25:28"
+    },
+    {
+     "name": "E. Lindell",
+     "team": "DAL",
+     "opp": "WPG",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 3,
+     "sog": 1,
+     "toi": "19:48"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "C. DeSmith (DAL) 23 torjuntaa · S. Skinner (WPG) 33 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Benn",
+      "team": "DAL",
+      "pos": "L",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "C. Blackwell",
+      "team": "DAL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "V. Björck",
+      "team": "WPG",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Canada Life Centre",
+    "finStats": [
+     {
+      "name": "J. Kiviranta",
+      "team": "DAL",
+      "opp": "WPG",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 2,
+      "toi": "12:28"
+     },
+     {
+      "name": "R. Hintz",
+      "team": "DAL",
+      "opp": "WPG",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 4,
+      "toi": "18:36"
+     },
+     {
+      "name": "A. Hyry",
+      "team": "DAL",
+      "opp": "WPG",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 2,
+      "toi": "18:27"
+     },
+     {
+      "name": "M. Heiskanen",
+      "team": "DAL",
+      "opp": "WPG",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 4,
+      "toi": "25:28"
+     },
+     {
+      "name": "E. Lindell",
+      "team": "DAL",
+      "opp": "WPG",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 3,
+      "sog": 1,
+      "toi": "19:48"
+     }
+    ]
+   }
   }
  }
 }
