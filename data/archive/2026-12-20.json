@@ -511,7 +511,7 @@
       "A. Copp"
      ],
      "fin": false,
-     "clip": "",
+     "clip": "6409969482112",
      "gtd": 13
     }
    ],
@@ -551,7 +551,7 @@
    "venue": "Little Caesars Arena",
    "finStats": [],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/tbl-at-det-recap-6409969911112",
    "videoId": "",
    "details": {
     "goalies": "M. Sogaard (TBL) 24 torjuntaa · M. Postava (DET) 22 torjuntaa",
@@ -693,7 +693,7 @@
       "J. Benn"
      ],
      "fin": false,
-     "clip": "",
+     "clip": "6409970067112",
      "gtd": 16
     },
     {
@@ -706,7 +706,7 @@
       "M. Ferraro"
      ],
      "fin": false,
-     "clip": "6409968116112",
+     "clip": "6409970152112",
      "gtd": 8
     }
    ],
@@ -755,7 +755,7 @@
      "p": 0,
      "pm": -2,
      "sog": 2,
-     "toi": "12:28"
+     "toi": "12:27"
     },
     {
      "name": "R. Hintz",
@@ -779,7 +779,7 @@
      "p": 0,
      "pm": -1,
      "sog": 2,
-     "toi": "18:27"
+     "toi": "18:26"
     },
     {
      "name": "M. Heiskanen",
@@ -807,7 +807,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/dal-at-wpg-recap-6409970030112",
    "videoId": "",
    "details": {
     "goalies": "C. DeSmith (DAL) 23 torjuntaa · S. Skinner (WPG) 33 torjuntaa",
@@ -855,7 +855,7 @@
       "p": 0,
       "pm": -2,
       "sog": 2,
-      "toi": "12:28"
+      "toi": "12:27"
      },
      {
       "name": "R. Hintz",
@@ -879,7 +879,7 @@
       "p": 0,
       "pm": -1,
       "sog": 2,
-      "toi": "18:27"
+      "toi": "18:26"
      },
      {
       "name": "M. Heiskanen",
