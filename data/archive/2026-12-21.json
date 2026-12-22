@@ -734,6 +734,129 @@
      }
     ]
    }
+  },
+  "2026020588": {
+   "id": 2026020588,
+   "away": "UTA",
+   "home": "VAN",
+   "awayScore": 1,
+   "homeScore": 5,
+   "start": "2026-12-22T02:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "07:52",
+     "team": "VAN",
+     "who": "Jacob Quillan",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410017210112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "05:46",
+     "team": "VAN",
+     "who": "Brock Boeser",
+     "tag": "",
+     "ast": [
+      "T. Willander",
+      "L. Ohgren"
+     ],
+     "fin": false,
+     "clip": "6410021764112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "18:52",
+     "team": "VAN",
+     "who": "Linus Karlsson",
+     "tag": "",
+     "ast": [
+      "E. Pettersson"
+     ],
+     "fin": false,
+     "clip": "6410022493112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "04:25",
+     "team": "VAN",
+     "who": "Jonathan Lekkerimäki",
+     "tag": "YV",
+     "ast": [
+      "M. Rossi",
+      "L. Ohgren"
+     ],
+     "fin": false,
+     "clip": "6410022718112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "06:05",
+     "team": "UTA",
+     "who": "Dylan Guenther",
+     "tag": "",
+     "ast": [
+      "L. Cooley",
+      "J. Marino"
+     ],
+     "fin": false,
+     "clip": "6410023117112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "17:51",
+     "team": "VAN",
+     "who": "Marco Rossi",
+     "tag": "TM",
+     "ast": [],
+     "fin": false,
+     "clip": "",
+     "gtd": 9
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Rogers Arena",
+   "finStats": [
+    {
+     "name": "L. Meriläinen",
+     "team": "VAN",
+     "opp": "UTA",
+     "pos": "MV",
+     "saves": 31,
+     "shots": 32,
+     "dec": "",
+     "toi": "60:00"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Rogers Arena",
+    "finStats": [
+     {
+      "name": "L. Meriläinen",
+      "team": "VAN",
+      "opp": "UTA",
+      "pos": "MV",
+      "saves": 31,
+      "shots": 32,
+      "dec": "",
+      "toi": "60:00"
+     }
+    ]
+   }
   }
  }
 }
