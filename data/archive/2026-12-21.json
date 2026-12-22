@@ -304,7 +304,7 @@
      "gtd": 5
     }
    ],
-   "goalies": "J. Binnington (STL) 34 torjuntaa · J. Markstrom (FLA) 21 torjuntaa",
+   "goalies": "J. Binnington (STL) 34 torjuntaa · J. Markstrom (FLA) 22 torjuntaa",
    "threeStars": [
     {
      "star": 1,
@@ -348,7 +348,7 @@
      "a": 1,
      "p": 1,
      "pm": 2,
-     "sog": 0,
+     "sog": 1,
      "toi": "17:08"
     },
     {
@@ -404,7 +404,7 @@
    "recapUrl": "https://www.nhl.com/video/stl-at-fla-recap-6410018619112",
    "videoId": "",
    "details": {
-    "goalies": "J. Binnington (STL) 34 torjuntaa · J. Markstrom (FLA) 21 torjuntaa",
+    "goalies": "J. Binnington (STL) 34 torjuntaa · J. Markstrom (FLA) 22 torjuntaa",
     "threeStars": [
      {
       "star": 1,
@@ -448,7 +448,7 @@
       "a": 1,
       "p": 1,
       "pm": 2,
-      "sog": 0,
+      "sog": 1,
       "toi": "17:08"
      },
      {
