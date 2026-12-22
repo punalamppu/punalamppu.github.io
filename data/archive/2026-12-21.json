@@ -857,6 +857,187 @@
      }
     ]
    }
+  },
+  "2026020589": {
+   "id": 2026020589,
+   "away": "CAR",
+   "home": "VGK",
+   "awayScore": 1,
+   "homeScore": 4,
+   "start": "2026-12-22T03:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "02:06",
+     "team": "VGK",
+     "who": "Mitchell Marner",
+     "tag": "",
+     "ast": [
+      "T. Connelly",
+      "W. Karlsson"
+     ],
+     "fin": false,
+     "clip": "6410020882112",
+     "gtd": 8
+    },
+    {
+     "p": "1",
+     "t": "07:59",
+     "team": "VGK",
+     "who": "Mark Stone",
+     "tag": "",
+     "ast": [
+      "I. Barbashev",
+      "J. Eichel"
+     ],
+     "fin": false,
+     "clip": "6410021210112",
+     "gtd": 14
+    },
+    {
+     "p": "1",
+     "t": "09:53",
+     "team": "VGK",
+     "who": "Braeden Bowman",
+     "tag": "",
+     "ast": [
+      "R. Lavoie",
+      "N. Dowd"
+     ],
+     "fin": false,
+     "clip": "6410021983112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "11:06",
+     "team": "CAR",
+     "who": "Seth Jarvis",
+     "tag": "YV",
+     "ast": [
+      "J. Blake",
+      "S. Aho"
+     ],
+     "fin": false,
+     "clip": "6410024668112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "19:47",
+     "team": "VGK",
+     "who": "Mitchell Marner",
+     "tag": "TM",
+     "ast": [
+      "J. Rondbjerg"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 9
+    }
+   ],
+   "goalies": "B. Bussi (CAR) 21 torjuntaa · A. Hill (VGK) 34 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Hill",
+     "team": "VGK",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.971
+    },
+    {
+     "star": 2,
+     "name": "M. Stone",
+     "team": "VGK",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "M. Marner",
+     "team": "VGK",
+     "pos": "R",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "T-Mobile Arena",
+   "finStats": [
+    {
+     "name": "S. Aho",
+     "team": "CAR",
+     "opp": "VGK",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": -1,
+     "sog": 6,
+     "toi": "19:51"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "B. Bussi (CAR) 21 torjuntaa · A. Hill (VGK) 34 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Hill",
+      "team": "VGK",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.971
+     },
+     {
+      "star": 2,
+      "name": "M. Stone",
+      "team": "VGK",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "M. Marner",
+      "team": "VGK",
+      "pos": "R",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "T-Mobile Arena",
+    "finStats": [
+     {
+      "name": "S. Aho",
+      "team": "CAR",
+      "opp": "VGK",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": -1,
+      "sog": 6,
+      "toi": "19:51"
+     }
+    ]
+   }
   }
  }
 }
