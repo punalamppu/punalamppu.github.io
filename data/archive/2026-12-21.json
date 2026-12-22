@@ -1,0 +1,132 @@
+{
+ "gameDate": "2026-12-21",
+ "games": {
+  "2026020585": {
+   "id": 2026020585,
+   "away": "WSH",
+   "home": "TOR",
+   "awayScore": 3,
+   "homeScore": 0,
+   "start": "2026-12-21T19:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "07:31",
+     "team": "WSH",
+     "who": "Ryan Leonard",
+     "tag": "",
+     "ast": [
+      "V. Desharnais",
+      "M. Fehérváry"
+     ],
+     "fin": false,
+     "clip": "6410005545112",
+     "gtd": 14
+    },
+    {
+     "p": "2",
+     "t": "11:37",
+     "team": "WSH",
+     "who": "Justin Sourdif",
+     "tag": "",
+     "ast": [
+      "I. Miroshnichenko",
+      "V. Desharnais"
+     ],
+     "fin": false,
+     "clip": "6410006340112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "14:01",
+     "team": "WSH",
+     "who": "Ilya Protas",
+     "tag": "",
+     "ast": [
+      "A. Tuch"
+     ],
+     "fin": false,
+     "clip": "6410006785112",
+     "gtd": 6
+    }
+   ],
+   "goalies": "L. Thompson (WSH) 24 torjuntaa · S. Bobrovsky (TOR) 31 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "R. Leonard",
+     "team": "WSH",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "L. Thompson",
+     "team": "WSH",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 1.0
+    },
+    {
+     "star": 3,
+     "name": "V. Desharnais",
+     "team": "WSH",
+     "pos": "D",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Scotiabank Arena",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/wsh-at-tor-recap-6410008364112",
+   "videoId": "",
+   "details": {
+    "goalies": "L. Thompson (WSH) 24 torjuntaa · S. Bobrovsky (TOR) 31 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "R. Leonard",
+      "team": "WSH",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "L. Thompson",
+      "team": "WSH",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 1.0
+     },
+     {
+      "star": 3,
+      "name": "V. Desharnais",
+      "team": "WSH",
+      "pos": "D",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Scotiabank Arena",
+    "finStats": []
+   }
+  }
+ }
+}
