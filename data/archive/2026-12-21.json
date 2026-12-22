@@ -127,6 +127,613 @@
     "venue": "Scotiabank Arena",
     "finStats": []
    }
+  },
+  "2026020586": {
+   "id": 2026020586,
+   "away": "STL",
+   "home": "FLA",
+   "awayScore": 7,
+   "homeScore": 5,
+   "start": "2026-12-22T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "06:07",
+     "team": "STL",
+     "who": "Pavel Butšnevitš",
+     "tag": "",
+     "ast": [
+      "C. Parayko",
+      "D. Holloway"
+     ],
+     "fin": false,
+     "clip": "6410013629112",
+     "gtd": 8
+    },
+    {
+     "p": "1",
+     "t": "08:13",
+     "team": "FLA",
+     "who": "Matthew Tkachuk",
+     "tag": "",
+     "ast": [
+      "S. Bennett",
+      "D. Kulikov"
+     ],
+     "fin": false,
+     "clip": "6410014448112",
+     "gtd": 10
+    },
+    {
+     "p": "1",
+     "t": "16:37",
+     "team": "FLA",
+     "who": "Gustav Forsling",
+     "tag": "",
+     "ast": [
+      "A. Ekblad",
+      "S. Vilmanis"
+     ],
+     "fin": false,
+     "clip": "6410015335112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "18:05",
+     "team": "STL",
+     "who": "Dylan Holloway",
+     "tag": "",
+     "ast": [
+      "P. Buchnevich",
+      "A. Kaskimäki"
+     ],
+     "fin": false,
+     "clip": "6410015711112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "19:14",
+     "team": "STL",
+     "who": "Jake Neighbours",
+     "tag": "YV",
+     "ast": [
+      "J. Snuggerud",
+      "R. Thomas"
+     ],
+     "fin": false,
+     "clip": "6410016113112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "08:09",
+     "team": "STL",
+     "who": "Jimmy Snuggerud",
+     "tag": "YV",
+     "ast": [
+      "P. Buchnevich",
+      "P. Broberg"
+     ],
+     "fin": false,
+     "clip": "6410016465112",
+     "gtd": 21
+    },
+    {
+     "p": "2",
+     "t": "13:13",
+     "team": "FLA",
+     "who": "Sam Reinhart",
+     "tag": "YV",
+     "ast": [
+      "B. Tkachuk",
+      "M. Tkachuk"
+     ],
+     "fin": false,
+     "clip": "6410016687112",
+     "gtd": 17
+    },
+    {
+     "p": "2",
+     "t": "19:18",
+     "team": "FLA",
+     "who": "Aleksander Barkov",
+     "tag": "YV",
+     "ast": [
+      "S. Jones"
+     ],
+     "fin": true,
+     "clip": "6410017168112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "02:06",
+     "team": "FLA",
+     "who": "Carter Verhaeghe",
+     "tag": "YV",
+     "ast": [
+      "B. Marchand",
+      "S. Bennett"
+     ],
+     "fin": false,
+     "clip": "6410018673112",
+     "gtd": 15
+    },
+    {
+     "p": "3",
+     "t": "05:01",
+     "team": "STL",
+     "who": "Robert Thomas",
+     "tag": "YV",
+     "ast": [
+      "P. Broberg",
+      "J. Snuggerud"
+     ],
+     "fin": false,
+     "clip": "6410018760112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "15:52",
+     "team": "STL",
+     "who": "Connor McMichael",
+     "tag": "",
+     "ast": [
+      "J. Berggren",
+      "M. McTavish"
+     ],
+     "fin": false,
+     "clip": "6410019201112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "17:56",
+     "team": "STL",
+     "who": "Colton Parayko",
+     "tag": "TM",
+     "ast": [
+      "C. McMichael"
+     ],
+     "fin": false,
+     "clip": "6410019977112",
+     "gtd": 5
+    }
+   ],
+   "goalies": "J. Binnington (STL) 34 torjuntaa · J. Markstrom (FLA) 21 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "C. McMichael",
+     "team": "STL",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "P. Buchnevich",
+     "team": "STL",
+     "pos": "L",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "M. Tkachuk",
+     "team": "FLA",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Amerant Bank Arena",
+   "finStats": [
+    {
+     "name": "A. Kaskimäki",
+     "team": "STL",
+     "opp": "FLA",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 2,
+     "sog": 0,
+     "toi": "17:08"
+    },
+    {
+     "name": "A. Lundell",
+     "team": "FLA",
+     "opp": "STL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -3,
+     "sog": 2,
+     "toi": "15:53"
+    },
+    {
+     "name": "A. Barkov",
+     "team": "FLA",
+     "opp": "STL",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": -1,
+     "sog": 3,
+     "toi": "21:53"
+    },
+    {
+     "name": "E. Luostarinen",
+     "team": "FLA",
+     "opp": "STL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -3,
+     "sog": 0,
+     "toi": "12:58"
+    },
+    {
+     "name": "N. Mikkola",
+     "team": "FLA",
+     "opp": "STL",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 2,
+     "toi": "17:34"
+    }
+   ],
+   "note": "Suomalaiset: Barkov 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Binnington (STL) 34 torjuntaa · J. Markstrom (FLA) 21 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "C. McMichael",
+      "team": "STL",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "P. Buchnevich",
+      "team": "STL",
+      "pos": "L",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "M. Tkachuk",
+      "team": "FLA",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Amerant Bank Arena",
+    "finStats": [
+     {
+      "name": "A. Kaskimäki",
+      "team": "STL",
+      "opp": "FLA",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 2,
+      "sog": 0,
+      "toi": "17:08"
+     },
+     {
+      "name": "A. Lundell",
+      "team": "FLA",
+      "opp": "STL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -3,
+      "sog": 2,
+      "toi": "15:53"
+     },
+     {
+      "name": "A. Barkov",
+      "team": "FLA",
+      "opp": "STL",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": -1,
+      "sog": 3,
+      "toi": "21:53"
+     },
+     {
+      "name": "E. Luostarinen",
+      "team": "FLA",
+      "opp": "STL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -3,
+      "sog": 0,
+      "toi": "12:58"
+     },
+     {
+      "name": "N. Mikkola",
+      "team": "FLA",
+      "opp": "STL",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 2,
+      "toi": "17:34"
+     }
+    ]
+   }
+  },
+  "2026020587": {
+   "id": 2026020587,
+   "away": "CBJ",
+   "home": "PHI",
+   "awayScore": 4,
+   "homeScore": 3,
+   "start": "2026-12-22T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:53",
+     "team": "PHI",
+     "who": "Christian Dvorak",
+     "tag": "",
+     "ast": [
+      "T. Zegras",
+      "T. Konecny"
+     ],
+     "fin": false,
+     "clip": "6410012061112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "06:09",
+     "team": "PHI",
+     "who": "Cole Knuble",
+     "tag": "YV",
+     "ast": [
+      "P. Martone",
+      "C. Dvorak"
+     ],
+     "fin": false,
+     "clip": "6410016160112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "08:33",
+     "team": "CBJ",
+     "who": "Adam Fantilli",
+     "tag": "",
+     "ast": [
+      "D. Mateychuk",
+      "M. Knies"
+     ],
+     "fin": false,
+     "clip": "6410014987112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "18:12",
+     "team": "PHI",
+     "who": "Travis Konecny",
+     "tag": "",
+     "ast": [
+      "N. Cates"
+     ],
+     "fin": false,
+     "clip": "6410016003112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "08:38",
+     "team": "CBJ",
+     "who": "Kent Johnson",
+     "tag": "",
+     "ast": [
+      "D. Severson",
+      "L. Del Bel Belluz"
+     ],
+     "fin": false,
+     "clip": "6410018274112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "19:23",
+     "team": "CBJ",
+     "who": "Sean Monahan",
+     "tag": "",
+     "ast": [
+      "C. Garland",
+      "Z. Werenski"
+     ],
+     "fin": false,
+     "clip": "6410018892112",
+     "gtd": 2
+    },
+    {
+     "p": "JA",
+     "t": "02:18",
+     "team": "CBJ",
+     "who": "Adam Fantilli",
+     "tag": "",
+     "ast": [
+      "V. Nichushkin",
+      "D. Mateychuk"
+     ],
+     "fin": false,
+     "clip": "6410019294112",
+     "gtd": 12
+    }
+   ],
+   "goalies": "C. Talbot (CBJ) 17 torjuntaa · J. Woll (PHI) 25 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Fantilli",
+     "team": "CBJ",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "N. Cates",
+     "team": "PHI",
+     "pos": "L",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "C. Dvorak",
+     "team": "PHI",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Xfinity Mobile Arena",
+   "finStats": [
+    {
+     "name": "M. Pyyhtiä",
+     "team": "CBJ",
+     "opp": "PHI",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "11:52"
+    },
+    {
+     "name": "R. Ristolainen",
+     "team": "PHI",
+     "opp": "CBJ",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "21:17"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/cbj-at-phi-recap-6410020166112",
+   "videoId": "",
+   "details": {
+    "goalies": "C. Talbot (CBJ) 17 torjuntaa · J. Woll (PHI) 25 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Fantilli",
+      "team": "CBJ",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "N. Cates",
+      "team": "PHI",
+      "pos": "L",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "C. Dvorak",
+      "team": "PHI",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Xfinity Mobile Arena",
+    "finStats": [
+     {
+      "name": "M. Pyyhtiä",
+      "team": "CBJ",
+      "opp": "PHI",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "11:52"
+     },
+     {
+      "name": "R. Ristolainen",
+      "team": "PHI",
+      "opp": "CBJ",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "21:17"
+     }
+    ]
+   }
   }
  }
 }
