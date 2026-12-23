@@ -1799,6 +1799,190 @@
      }
     ]
    }
+  },
+  "2026020600": {
+   "id": 2026020600,
+   "away": "VGK",
+   "home": "ANA",
+   "awayScore": 1,
+   "homeScore": 3,
+   "start": "2026-12-23T02:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "08:11",
+     "team": "ANA",
+     "who": "Cutter Gauthier",
+     "tag": "",
+     "ast": [
+      "R. Poehling"
+     ],
+     "fin": false,
+     "clip": "6410074811112",
+     "gtd": 30
+    },
+    {
+     "p": "1",
+     "t": "15:54",
+     "team": "ANA",
+     "who": "Cutter Gauthier",
+     "tag": "",
+     "ast": [
+      "N. Nesterenko"
+     ],
+     "fin": false,
+     "clip": "6410073675112",
+     "gtd": 31
+    },
+    {
+     "p": "1",
+     "t": "16:54",
+     "team": "VGK",
+     "who": "Tomas Hertl",
+     "tag": "YV",
+     "ast": [
+      "M. Marner"
+     ],
+     "fin": false,
+     "clip": "6410074534112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "18:12",
+     "team": "ANA",
+     "who": "Leo Carlsson",
+     "tag": "TM",
+     "ast": [
+      "C. Gauthier"
+     ],
+     "fin": false,
+     "clip": "6410078847112",
+     "gtd": 11
+    }
+   ],
+   "goalies": "C. Hart (VGK) 27 torjuntaa · V. Husso (ANA) 23 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "C. Gauthier",
+     "team": "ANA",
+     "pos": "L",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "V. Husso",
+     "team": "ANA",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.958
+    },
+    {
+     "star": 3,
+     "name": "N. Nesterenko",
+     "team": "ANA",
+     "pos": "C",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Honda Center",
+   "finStats": [
+    {
+     "name": "M. Granlund",
+     "team": "ANA",
+     "opp": "VGK",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "17:29"
+    },
+    {
+     "name": "V. Husso",
+     "team": "ANA",
+     "opp": "VGK",
+     "pos": "MV",
+     "saves": 23,
+     "shots": 24,
+     "dec": "W",
+     "toi": "60:00"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "C. Hart (VGK) 27 torjuntaa · V. Husso (ANA) 23 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "C. Gauthier",
+      "team": "ANA",
+      "pos": "L",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "V. Husso",
+      "team": "ANA",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.958
+     },
+     {
+      "star": 3,
+      "name": "N. Nesterenko",
+      "team": "ANA",
+      "pos": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Honda Center",
+    "finStats": [
+     {
+      "name": "M. Granlund",
+      "team": "ANA",
+      "opp": "VGK",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "17:29"
+     },
+     {
+      "name": "V. Husso",
+      "team": "ANA",
+      "opp": "VGK",
+      "pos": "MV",
+      "saves": 23,
+      "shots": 24,
+      "dec": "W",
+      "toi": "60:00"
+     }
+    ]
+   }
   }
  }
 }
