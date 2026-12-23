@@ -246,7 +246,6 @@
      "who": "Simon Holmström",
      "tag": "",
      "ast": [
-      "J. Pageau",
       "B. Hutton"
      ],
      "fin": false,
@@ -284,7 +283,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "https://www.nhl.com/video/bos-at-nyi-recap-6410073528112",
+   "recapUrl": "https://www.nhl.com/video/bos-at-nyi-recap-6410072439112",
    "videoId": "",
    "details": {
     "goalies": "",
@@ -444,7 +443,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "https://www.nhl.com/video/njd-at-nyr-recap-6410073720112",
+   "recapUrl": "https://www.nhl.com/video/njd-at-nyr-recap-6410074594112",
    "videoId": "",
    "details": {
     "goalies": "C. Hellebuyck (NJD) 17 torjuntaa · J. Korpisalo (NYR) 24 torjuntaa",
@@ -663,7 +662,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "https://www.nhl.com/video/buf-at-pit-recap-6410074486112",
+   "recapUrl": "https://www.nhl.com/video/buf-at-pit-recap-6410073994112",
    "videoId": "",
    "details": {
     "goalies": "C. Ellis (BUF) 30 torjuntaa · S. Murashov (PIT) 17 torjuntaa",
@@ -882,7 +881,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "https://www.nhl.com/video/mtl-at-cbj-recap-6410074290112",
+   "recapUrl": "https://www.nhl.com/video/mtl-at-cbj-recap-6410072662112",
    "videoId": "",
    "details": {
     "goalies": "J. Fowler (MTL) 24 torjuntaa · J. Greaves (CBJ) 17 torjuntaa",
@@ -931,6 +930,146 @@
       "pm": 0,
       "sog": 1,
       "toi": "17:29"
+     }
+    ]
+   }
+  },
+  "2026020590": {
+   "id": 2026020590,
+   "away": "STL",
+   "home": "TBL",
+   "awayScore": 2,
+   "homeScore": 1,
+   "start": "2026-12-23T00:00:00Z",
+   "final": "VL",
+   "goals": [
+    {
+     "p": "1",
+     "t": "07:04",
+     "team": "STL",
+     "who": "Pius Suter",
+     "tag": "",
+     "ast": [
+      "A. Toropchenko",
+      "A. Kaskimäki"
+     ],
+     "fin": false,
+     "clip": "6410065730112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "19:09",
+     "team": "TBL",
+     "who": "Jake Guentzel",
+     "tag": "",
+     "ast": [
+      "N. Kucherov",
+      "J. Carlson"
+     ],
+     "fin": false,
+     "clip": "6410072757112",
+     "gtd": 19
+    }
+   ],
+   "goalies": "J. Hofer (STL) 29 torjuntaa · A. Vasilevskiy (TBL) 31 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Vasilevskiy",
+     "team": "TBL",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.969
+    },
+    {
+     "star": 2,
+     "name": "J. Hofer",
+     "team": "STL",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.967
+    },
+    {
+     "star": 3,
+     "name": "J. Guentzel",
+     "team": "TBL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Benchmark International Arena",
+   "finStats": [
+    {
+     "name": "A. Kaskimäki",
+     "team": "STL",
+     "opp": "TBL",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 1,
+     "toi": "13:06"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Hofer (STL) 29 torjuntaa · A. Vasilevskiy (TBL) 31 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Vasilevskiy",
+      "team": "TBL",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.969
+     },
+     {
+      "star": 2,
+      "name": "J. Hofer",
+      "team": "STL",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.967
+     },
+     {
+      "star": 3,
+      "name": "J. Guentzel",
+      "team": "TBL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Benchmark International Arena",
+    "finStats": [
+     {
+      "name": "A. Kaskimäki",
+      "team": "STL",
+      "opp": "TBL",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 1,
+      "toi": "13:06"
      }
     ]
    }
