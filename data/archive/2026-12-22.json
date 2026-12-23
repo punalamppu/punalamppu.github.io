@@ -1921,7 +1921,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/vgk-at-ana-recap-6410078358112",
    "videoId": "",
    "details": {
     "goalies": "C. Hart (VGK) 27 torjuntaa · V. Husso (ANA) 23 torjuntaa",
@@ -1980,6 +1980,210 @@
       "shots": 24,
       "dec": "W",
       "toi": "60:00"
+     }
+    ]
+   }
+  },
+  "2026020599": {
+   "id": 2026020599,
+   "away": "SJS",
+   "home": "SEA",
+   "awayScore": 5,
+   "homeScore": 2,
+   "start": "2026-12-23T02:40:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "07:12",
+     "team": "SEA",
+     "who": "Chandler Stephenson",
+     "tag": "",
+     "ast": [
+      "V. Dunn"
+     ],
+     "fin": false,
+     "clip": "6410075020112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "08:24",
+     "team": "SJS",
+     "who": "Jacob Trouba",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410075122112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "04:28",
+     "team": "SEA",
+     "who": "Jordan Eberle",
+     "tag": "YV",
+     "ast": [
+      "J. McCann",
+      "C. Stephenson"
+     ],
+     "fin": false,
+     "clip": "6410077333112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "07:58",
+     "team": "SJS",
+     "who": "Macklin Celebrini",
+     "tag": "YV",
+     "ast": [
+      "D. Orlov",
+      "W. Smith"
+     ],
+     "fin": false,
+     "clip": "6410077450112",
+     "gtd": 16
+    },
+    {
+     "p": "2",
+     "t": "18:45",
+     "team": "SJS",
+     "who": "Kiefer Sherwood",
+     "tag": "YV",
+     "ast": [
+      "D. Orlov",
+      "J. Trouba"
+     ],
+     "fin": false,
+     "clip": "6410076181112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "16:57",
+     "team": "SJS",
+     "who": "Will Smith",
+     "tag": "",
+     "ast": [
+      "M. Celebrini"
+     ],
+     "fin": false,
+     "clip": "6410079341112",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "19:30",
+     "team": "SJS",
+     "who": "Kiefer Sherwood",
+     "tag": "TM",
+     "ast": [
+      "D. Nurse"
+     ],
+     "fin": false,
+     "clip": "6410077001112",
+     "gtd": 7
+    }
+   ],
+   "goalies": "A. Nedeljkovic (SJS) 25 torjuntaa · P. Grubauer (SEA) 17 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "M. Celebrini",
+     "team": "SJS",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "W. Smith",
+     "team": "SJS",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "D. Orlov",
+     "team": "SJS",
+     "pos": "D",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Climate Pledge Arena",
+   "finStats": [
+    {
+     "name": "K. Kakko",
+     "team": "SEA",
+     "opp": "SJS",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 2,
+     "toi": "17:29"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Nedeljkovic (SJS) 25 torjuntaa · P. Grubauer (SEA) 17 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "M. Celebrini",
+      "team": "SJS",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "W. Smith",
+      "team": "SJS",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "D. Orlov",
+      "team": "SJS",
+      "pos": "D",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Climate Pledge Arena",
+    "finStats": [
+     {
+      "name": "K. Kakko",
+      "team": "SEA",
+      "opp": "SJS",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 2,
+      "toi": "17:29"
      }
     ]
    }
