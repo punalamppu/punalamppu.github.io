@@ -383,9 +383,19 @@
    "a": 14,
    "p": 17,
    "sv": null
+  },
+  {
+   "s": 20262027,
+   "lg": "AHL",
+   "team": "Coachella Valley Firebirds",
+   "gp": 5,
+   "g": 0,
+   "a": 1,
+   "p": 1,
+   "sv": null
   }
  ],
- "_fetched": "2026-12-12",
+ "_fetched": "2026-12-23",
  "gameLog": [
   [
    "2026-10-04",
