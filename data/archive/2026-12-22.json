@@ -1073,6 +1073,731 @@
      }
     ]
    }
+  },
+  "2026020596": {
+   "id": 2026020596,
+   "away": "WPG",
+   "home": "NSH",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-12-23T01:00:00Z",
+   "final": "VL",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:55",
+     "team": "WPG",
+     "who": "Kyle Connor",
+     "tag": "YV",
+     "ast": [
+      "J. Morrissey",
+      "M. Scheifele"
+     ],
+     "fin": false,
+     "clip": "6410068744112",
+     "gtd": 27
+    },
+    {
+     "p": "2",
+     "t": "18:32",
+     "team": "WPG",
+     "who": "Morgan Barron",
+     "tag": "",
+     "ast": [
+      "G. Vilardi",
+      "C. Perfetti"
+     ],
+     "fin": false,
+     "clip": "6410073206112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "19:31",
+     "team": "NSH",
+     "who": "Ryan O'Reilly",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410073121112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "03:35",
+     "team": "NSH",
+     "who": "Nino Niederreiter",
+     "tag": "",
+     "ast": [
+      "A. Kerfoot"
+     ],
+     "fin": false,
+     "clip": "6410075595112",
+     "gtd": 1
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Bridgestone Arena",
+   "finStats": [
+    {
+     "name": "J. Saros",
+     "team": "NSH",
+     "opp": "WPG",
+     "pos": "MV",
+     "saves": 37,
+     "shots": 39,
+     "dec": "",
+     "toi": "65:00"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Bridgestone Arena",
+    "finStats": [
+     {
+      "name": "J. Saros",
+      "team": "NSH",
+      "opp": "WPG",
+      "pos": "MV",
+      "saves": 37,
+      "shots": 39,
+      "dec": "",
+      "toi": "65:00"
+     }
+    ]
+   }
+  },
+  "2026020597": {
+   "id": 2026020597,
+   "away": "CGY",
+   "home": "DAL",
+   "awayScore": 2,
+   "homeScore": 5,
+   "start": "2026-12-23T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "07:47",
+     "team": "DAL",
+     "who": "Wyatt Johnston",
+     "tag": "",
+     "ast": [
+      "J. Hryckowian"
+     ],
+     "fin": false,
+     "clip": "6410068956112",
+     "gtd": 17
+    },
+    {
+     "p": "1",
+     "t": "14:36",
+     "team": "DAL",
+     "who": "Jason Robertson",
+     "tag": "",
+     "ast": [
+      "T. Harley",
+      "M. Heiskanen"
+     ],
+     "fin": false,
+     "clip": "6410070069112",
+     "gtd": 19
+    },
+    {
+     "p": "2",
+     "t": "09:51",
+     "team": "DAL",
+     "who": "Joel Kiviranta",
+     "tag": "",
+     "ast": [
+      "T. Myers",
+      "L. Bichsel"
+     ],
+     "fin": true,
+     "clip": "6410070831112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "13:59",
+     "team": "CGY",
+     "who": "Jacob Middleton",
+     "tag": "",
+     "ast": [
+      "M. Backlund",
+      "M. Coronato"
+     ],
+     "fin": false,
+     "clip": "6410073490112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "19:07",
+     "team": "DAL",
+     "who": "Jamie Benn",
+     "tag": "",
+     "ast": [
+      "W. Johnston",
+      "L. Bichsel"
+     ],
+     "fin": false,
+     "clip": "6410074192112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "02:12",
+     "team": "DAL",
+     "who": "Oskar Bäck",
+     "tag": "",
+     "ast": [
+      "T. Harley",
+      "N. Lundkvist"
+     ],
+     "fin": false,
+     "clip": "6410074044112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "08:51",
+     "team": "CGY",
+     "who": "Matvei Gridin",
+     "tag": "YV",
+     "ast": [
+      "M. Frost",
+      "A. Suniev"
+     ],
+     "fin": false,
+     "clip": "6410076015112",
+     "gtd": 8
+    }
+   ],
+   "goalies": "D. Wolf (CGY) 31 torjuntaa · J. Oettinger (DAL) 23 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "W. Johnston",
+     "team": "DAL",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Benn",
+     "team": "DAL",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "L. Bichsel",
+     "team": "DAL",
+     "pos": "D",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "American Airlines Center",
+   "finStats": [
+    {
+     "name": "J. Kiviranta",
+     "team": "DAL",
+     "opp": "CGY",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 2,
+     "sog": 3,
+     "toi": "12:54"
+    },
+    {
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "CGY",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 2,
+     "sog": 1,
+     "toi": "16:55"
+    },
+    {
+     "name": "A. Hyry",
+     "team": "DAL",
+     "opp": "CGY",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "17:46"
+    },
+    {
+     "name": "M. Heiskanen",
+     "team": "DAL",
+     "opp": "CGY",
+     "pos": "P",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 6,
+     "toi": "22:52"
+    },
+    {
+     "name": "E. Lindell",
+     "team": "DAL",
+     "opp": "CGY",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "19:32"
+    }
+   ],
+   "note": "Suomalaiset: Kiviranta 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "D. Wolf (CGY) 31 torjuntaa · J. Oettinger (DAL) 23 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "W. Johnston",
+      "team": "DAL",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Benn",
+      "team": "DAL",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "L. Bichsel",
+      "team": "DAL",
+      "pos": "D",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "American Airlines Center",
+    "finStats": [
+     {
+      "name": "J. Kiviranta",
+      "team": "DAL",
+      "opp": "CGY",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 2,
+      "sog": 3,
+      "toi": "12:54"
+     },
+     {
+      "name": "R. Hintz",
+      "team": "DAL",
+      "opp": "CGY",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 2,
+      "sog": 1,
+      "toi": "16:55"
+     },
+     {
+      "name": "A. Hyry",
+      "team": "DAL",
+      "opp": "CGY",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "17:46"
+     },
+     {
+      "name": "M. Heiskanen",
+      "team": "DAL",
+      "opp": "CGY",
+      "pos": "P",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 6,
+      "toi": "22:52"
+     },
+     {
+      "name": "E. Lindell",
+      "team": "DAL",
+      "opp": "CGY",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "19:32"
+     }
+    ]
+   }
+  },
+  "2026020598": {
+   "id": 2026020598,
+   "away": "LAK",
+   "home": "MIN",
+   "awayScore": 9,
+   "homeScore": 3,
+   "start": "2026-12-23T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "04:21",
+     "team": "LAK",
+     "who": "Adrian Kempe",
+     "tag": "",
+     "ast": [
+      "A. Laferriere"
+     ],
+     "fin": false,
+     "clip": "6410067586112",
+     "gtd": 11
+    },
+    {
+     "p": "1",
+     "t": "07:19",
+     "team": "MIN",
+     "who": "Quinn Hughes",
+     "tag": "",
+     "ast": [
+      "K. Kaprizov",
+      "J. Eriksson Ek"
+     ],
+     "fin": false,
+     "clip": "6410069742112",
+     "gtd": 9
+    },
+    {
+     "p": "1",
+     "t": "09:12",
+     "team": "LAK",
+     "who": "Andre Lee",
+     "tag": "",
+     "ast": [
+      "D. Doughty",
+      "S. Laughton"
+     ],
+     "fin": false,
+     "clip": "6410068982112",
+     "gtd": 5
+    },
+    {
+     "p": "1",
+     "t": "13:00",
+     "team": "LAK",
+     "who": "Joel Armia",
+     "tag": "",
+     "ast": [
+      "E. Haula"
+     ],
+     "fin": true,
+     "clip": "6410068313112",
+     "gtd": 5
+    },
+    {
+     "p": "1",
+     "t": "13:20",
+     "team": "MIN",
+     "who": "Marcus Foligno",
+     "tag": "",
+     "ast": [
+      "Z. Bogosian"
+     ],
+     "fin": false,
+     "clip": "6410068322112",
+     "gtd": 2
+    },
+    {
+     "p": "1",
+     "t": "17:14",
+     "team": "LAK",
+     "who": "Alex Laferriere",
+     "tag": "YV",
+     "ast": [
+      "A. Kempe",
+      "B. Clarke"
+     ],
+     "fin": false,
+     "clip": "6410069710112",
+     "gtd": 15
+    },
+    {
+     "p": "1",
+     "t": "17:24",
+     "team": "MIN",
+     "who": "Zach Bogosian",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410071353112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "00:34",
+     "team": "LAK",
+     "who": "Adrian Kempe",
+     "tag": "YV",
+     "ast": [
+      "A. Panarin",
+      "A. Laferriere"
+     ],
+     "fin": false,
+     "clip": "6410071382112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "06:11",
+     "team": "LAK",
+     "who": "Quinton Byfield",
+     "tag": "",
+     "ast": [
+      "M. Zuccarello",
+      "E. Gustafsson"
+     ],
+     "fin": false,
+     "clip": "6410072794112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "14:51",
+     "team": "LAK",
+     "who": "Corey Perry",
+     "tag": "YV",
+     "ast": [
+      "E. Haula",
+      "A. Panarin"
+     ],
+     "fin": false,
+     "clip": "6410074589112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "19:15",
+     "team": "LAK",
+     "who": "Artemi Panarin",
+     "tag": "",
+     "ast": [
+      "A. Laferriere",
+      "A. Kempe"
+     ],
+     "fin": false,
+     "clip": "6410073630112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "03:34",
+     "team": "LAK",
+     "who": "Adrian Kempe",
+     "tag": "",
+     "ast": [
+      "J. Edmundson",
+      "A. Panarin"
+     ],
+     "fin": false,
+     "clip": "6410074153112",
+     "gtd": 13
+    }
+   ],
+   "goalies": "A. Forsberg (LAK) 27 torjuntaa · F. Gustavsson (MIN) 4 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Kempe",
+     "team": "LAK",
+     "pos": "R",
+     "goals": 3,
+     "assists": 2,
+     "points": 5,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "A. Laferriere",
+     "team": "LAK",
+     "pos": "R",
+     "goals": 1,
+     "assists": 3,
+     "points": 4,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "M. Zuccarello",
+     "team": "LAK",
+     "pos": "R",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Grand Casino Arena",
+   "finStats": [
+    {
+     "name": "J. Armia",
+     "team": "LAK",
+     "opp": "MIN",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 0,
+     "sog": 1,
+     "toi": "13:48"
+    },
+    {
+     "name": "E. Haula",
+     "team": "LAK",
+     "opp": "MIN",
+     "pos": "H",
+     "g": 0,
+     "a": 2,
+     "p": 2,
+     "pm": -1,
+     "sog": 1,
+     "toi": "14:50"
+    },
+    {
+     "name": "O. Määttä",
+     "team": "MIN",
+     "opp": "LAK",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 1,
+     "toi": "16:16"
+    }
+   ],
+   "note": "Adrian Kempe hattutemppu · Suomalaiset: Armia 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Forsberg (LAK) 27 torjuntaa · F. Gustavsson (MIN) 4 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Kempe",
+      "team": "LAK",
+      "pos": "R",
+      "goals": 3,
+      "assists": 2,
+      "points": 5,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "A. Laferriere",
+      "team": "LAK",
+      "pos": "R",
+      "goals": 1,
+      "assists": 3,
+      "points": 4,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "M. Zuccarello",
+      "team": "LAK",
+      "pos": "R",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Grand Casino Arena",
+    "finStats": [
+     {
+      "name": "J. Armia",
+      "team": "LAK",
+      "opp": "MIN",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 0,
+      "sog": 1,
+      "toi": "13:48"
+     },
+     {
+      "name": "E. Haula",
+      "team": "LAK",
+      "opp": "MIN",
+      "pos": "H",
+      "g": 0,
+      "a": 2,
+      "p": 2,
+      "pm": -1,
+      "sog": 1,
+      "toi": "14:50"
+     },
+     {
+      "name": "O. Määttä",
+      "team": "MIN",
+      "opp": "LAK",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 1,
+      "toi": "16:16"
+     }
+    ]
+   }
   }
  }
 }
