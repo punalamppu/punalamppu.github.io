@@ -1418,6 +1418,192 @@
     "venue": "Centre Bell",
     "finStats": []
    }
+  },
+  "2026020605": {
+   "id": 2026020605,
+   "away": "CBJ",
+   "home": "WSH",
+   "awayScore": 4,
+   "homeScore": 6,
+   "start": "2026-12-27T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:41",
+     "team": "WSH",
+     "who": "Alex Tuch",
+     "tag": "",
+     "ast": [
+      "D. Strome",
+      "R. Sandin"
+     ],
+     "fin": false,
+     "clip": "6410208658112",
+     "gtd": 17
+    },
+    {
+     "p": "1",
+     "t": "02:39",
+     "team": "CBJ",
+     "who": "Damon Severson",
+     "tag": "",
+     "ast": [
+      "Z. Werenski",
+      "M. Knies"
+     ],
+     "fin": false,
+     "clip": "6410209263112",
+     "gtd": 6
+    },
+    {
+     "p": "1",
+     "t": "06:28",
+     "team": "CBJ",
+     "who": "Kent Johnson",
+     "tag": "",
+     "ast": [
+      "L. Del Bel Belluz",
+      "M. Knies"
+     ],
+     "fin": false,
+     "clip": "6410209645112",
+     "gtd": 12
+    },
+    {
+     "p": "1",
+     "t": "11:23",
+     "team": "CBJ",
+     "who": "Luca Del Bel Belluz",
+     "tag": "",
+     "ast": [
+      "C. Sillinger",
+      "V. Nichushkin"
+     ],
+     "fin": false,
+     "clip": "6410210750112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "06:04",
+     "team": "WSH",
+     "who": "Rasmus Sandin",
+     "tag": "",
+     "ast": [
+      "D. Strome",
+      "A. Ovechkin"
+     ],
+     "fin": false,
+     "clip": "6410210980112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "08:59",
+     "team": "WSH",
+     "who": "Alex Tuch",
+     "tag": "YV",
+     "ast": [
+      "P. Dubois",
+      "C. Hutson"
+     ],
+     "fin": false,
+     "clip": "6410210674112",
+     "gtd": 18
+    },
+    {
+     "p": "2",
+     "t": "12:17",
+     "team": "WSH",
+     "who": "Alex Tuch",
+     "tag": "",
+     "ast": [
+      "I. Protas",
+      "T. Liljegren"
+     ],
+     "fin": false,
+     "clip": "6410211886112",
+     "gtd": 19
+    },
+    {
+     "p": "2",
+     "t": "14:53",
+     "team": "WSH",
+     "who": "Aljaksei Protas",
+     "tag": "",
+     "ast": [
+      "P. Dubois"
+     ],
+     "fin": false,
+     "clip": "6410212580112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "13:09",
+     "team": "CBJ",
+     "who": "Kent Johnson",
+     "tag": "",
+     "ast": [
+      "M. Knies",
+      "D. Fabbro"
+     ],
+     "fin": false,
+     "clip": "6410212242112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "18:26",
+     "team": "WSH",
+     "who": "Rasmus Sandin",
+     "tag": "TM",
+     "ast": [],
+     "fin": false,
+     "clip": "6410214783112",
+     "gtd": 2
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Capital One Arena",
+   "finStats": [
+    {
+     "name": "M. Pyyhtiä",
+     "team": "CBJ",
+     "opp": "WSH",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "10:05"
+    }
+   ],
+   "note": "Alex Tuch hattutemppu",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Capital One Arena",
+    "finStats": [
+     {
+      "name": "M. Pyyhtiä",
+      "team": "CBJ",
+      "opp": "WSH",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "10:05"
+     }
+    ]
+   }
   }
  }
 }
