@@ -550,7 +550,7 @@
       "M. Poitras"
      ],
      "fin": false,
-     "clip": "6410211813112",
+     "clip": "6410212010112",
      "gtd": 3
     }
    ],
@@ -615,7 +615,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/nyi-at-bos-recap-6410212310112",
    "videoId": "",
    "details": {
     "goalies": "S. Varlamov (NYI) 15 torjuntaa · M. DiPietro (BOS) 23 torjuntaa",
@@ -884,7 +884,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/pit-at-car-recap-6410211624112",
    "videoId": "",
    "details": {
     "goalies": "A. Silovs (PIT) 22 torjuntaa · P. Kochetkov (CAR) 15 torjuntaa",
@@ -1009,7 +1009,7 @@
       "J. Drury"
      ],
      "fin": false,
-     "clip": "",
+     "clip": "6410211823112",
      "gtd": 10
     }
    ],
@@ -1060,7 +1060,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/det-at-nsh-recap-6410212601112",
    "videoId": "",
    "details": {
     "goalies": "M. Postava (DET) 36 torjuntaa · J. Saros (NSH) 17 torjuntaa",
@@ -1107,6 +1107,185 @@
       "shots": 18,
       "dec": "W",
       "toi": "60:00"
+     }
+    ]
+   }
+  },
+  "2026020608": {
+   "id": 2026020608,
+   "away": "WPG",
+   "home": "MIN",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-12-27T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "02:23",
+     "team": "WPG",
+     "who": "Noah Gregor",
+     "tag": "",
+     "ast": [
+      "M. Ferraro",
+      "S. Skinner"
+     ],
+     "fin": false,
+     "clip": "6410205779112",
+     "gtd": 1
+    },
+    {
+     "p": "1",
+     "t": "03:43",
+     "team": "WPG",
+     "who": "Dawson Mercer",
+     "tag": "",
+     "ast": [
+      "D. Samberg",
+      "C. Perfetti"
+     ],
+     "fin": false,
+     "clip": "6410206472112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "15:30",
+     "team": "MIN",
+     "who": "Quinn Hughes",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410210650112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "19:44",
+     "team": "MIN",
+     "who": "Matt Boldy",
+     "tag": "",
+     "ast": [
+      "K. Kaprizov",
+      "B. Faber"
+     ],
+     "fin": false,
+     "clip": "6410209215112",
+     "gtd": 18
+    },
+    {
+     "p": "3",
+     "t": "15:41",
+     "team": "WPG",
+     "who": "Morgan Barron",
+     "tag": "AV",
+     "ast": [
+      "K. Connor",
+      "N. Pionk"
+     ],
+     "fin": false,
+     "clip": "6410210730112",
+     "gtd": 12
+    }
+   ],
+   "goalies": "S. Skinner (WPG) 29 torjuntaa · J. Wallstedt (MIN) 27 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "M. Barron",
+     "team": "WPG",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Q. Hughes",
+     "team": "MIN",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "S. Skinner",
+     "team": "WPG",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.935
+    }
+   ],
+   "venue": "Grand Casino Arena",
+   "finStats": [
+    {
+     "name": "O. Määttä",
+     "team": "MIN",
+     "opp": "WPG",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "14:36"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "S. Skinner (WPG) 29 torjuntaa · J. Wallstedt (MIN) 27 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "M. Barron",
+      "team": "WPG",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Q. Hughes",
+      "team": "MIN",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "S. Skinner",
+      "team": "WPG",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.935
+     }
+    ],
+    "venue": "Grand Casino Arena",
+    "finStats": [
+     {
+      "name": "O. Määttä",
+      "team": "MIN",
+      "opp": "WPG",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "14:36"
      }
     ]
    }
