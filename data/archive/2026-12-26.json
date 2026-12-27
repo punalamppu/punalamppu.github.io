@@ -395,7 +395,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/njd-at-buf-recap-6410212205112",
    "videoId": "",
    "details": {
     "goalies": "C. Hellebuyck (NJD) 22 torjuntaa · C. Ellis (BUF) 25 torjuntaa",
@@ -444,6 +444,669 @@
       "pm": -1,
       "sog": 1,
       "toi": "16:41"
+     }
+    ]
+   }
+  },
+  "2026020602": {
+   "id": 2026020602,
+   "away": "NYI",
+   "home": "BOS",
+   "awayScore": 2,
+   "homeScore": 5,
+   "start": "2026-12-27T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:35",
+     "team": "BOS",
+     "who": "Pavel Zacha",
+     "tag": "",
+     "ast": [
+      "D. Pastrnak",
+      "F. Brunet"
+     ],
+     "fin": false,
+     "clip": "6410205457112",
+     "gtd": 9
+    },
+    {
+     "p": "1",
+     "t": "11:30",
+     "team": "NYI",
+     "who": "Simon Holmström",
+     "tag": "YV",
+     "ast": [
+      "M. Schaefer",
+      "M. Barzal"
+     ],
+     "fin": false,
+     "clip": "6410207467112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "13:17",
+     "team": "BOS",
+     "who": "James Hagens",
+     "tag": "",
+     "ast": [
+      "C. Mittelstadt",
+      "J. Aspirot"
+     ],
+     "fin": false,
+     "clip": "6410207951112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "08:27",
+     "team": "BOS",
+     "who": "Pavel Zacha",
+     "tag": "YV",
+     "ast": [
+      "M. Geekie",
+      "D. Pastrnak"
+     ],
+     "fin": false,
+     "clip": "6410209469112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "03:07",
+     "team": "BOS",
+     "who": "Fraser Minten",
+     "tag": "",
+     "ast": [
+      "M. Kastelic"
+     ],
+     "fin": false,
+     "clip": "6410209810112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "16:27",
+     "team": "NYI",
+     "who": "Adam Pelech",
+     "tag": "",
+     "ast": [
+      "S. Mayfield",
+      "Q. Finley"
+     ],
+     "fin": false,
+     "clip": "6410212962112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "16:49",
+     "team": "BOS",
+     "who": "Jonathan Aspirot",
+     "tag": "",
+     "ast": [
+      "M. Poitras"
+     ],
+     "fin": false,
+     "clip": "6410211813112",
+     "gtd": 3
+    }
+   ],
+   "goalies": "S. Varlamov (NYI) 15 torjuntaa · M. DiPietro (BOS) 23 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "P. Zacha",
+     "team": "BOS",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "M. DiPietro",
+     "team": "BOS",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.92
+    },
+    {
+     "star": 3,
+     "name": "M. Kastelic",
+     "team": "BOS",
+     "pos": "C",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "TD Garden",
+   "finStats": [
+    {
+     "name": "M. Maccelli",
+     "team": "NYI",
+     "opp": "BOS",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 3,
+     "toi": "14:27"
+    },
+    {
+     "name": "H. Jokiharju",
+     "team": "BOS",
+     "opp": "NYI",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "19:53"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "S. Varlamov (NYI) 15 torjuntaa · M. DiPietro (BOS) 23 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "P. Zacha",
+      "team": "BOS",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "M. DiPietro",
+      "team": "BOS",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.92
+     },
+     {
+      "star": 3,
+      "name": "M. Kastelic",
+      "team": "BOS",
+      "pos": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "TD Garden",
+    "finStats": [
+     {
+      "name": "M. Maccelli",
+      "team": "NYI",
+      "opp": "BOS",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 3,
+      "toi": "14:27"
+     },
+     {
+      "name": "H. Jokiharju",
+      "team": "BOS",
+      "opp": "NYI",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "19:53"
+     }
+    ]
+   }
+  },
+  "2026020606": {
+   "id": 2026020606,
+   "away": "PIT",
+   "home": "CAR",
+   "awayScore": 2,
+   "homeScore": 8,
+   "start": "2026-12-27T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "13:38",
+     "team": "PIT",
+     "who": "Elmer Soderblom",
+     "tag": "",
+     "ast": [
+      "N. Robertson",
+      "N. Blankenburg"
+     ],
+     "fin": false,
+     "clip": "6410207922112",
+     "gtd": 2
+    },
+    {
+     "p": "1",
+     "t": "17:54",
+     "team": "CAR",
+     "who": "Nikolaj Ehlers",
+     "tag": "",
+     "ast": [
+      "K. Miller",
+      "J. Staal"
+     ],
+     "fin": false,
+     "clip": "6410208234112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "10:58",
+     "team": "CAR",
+     "who": "Andrei Svetšnikov",
+     "tag": "YV",
+     "ast": [
+      "S. Aho",
+      "S. Gostisbehere"
+     ],
+     "fin": false,
+     "clip": "6410209372112",
+     "gtd": 16
+    },
+    {
+     "p": "2",
+     "t": "12:59",
+     "team": "PIT",
+     "who": "Rutger McGroarty",
+     "tag": "YV",
+     "ast": [
+      "K. Letang",
+      "V. Koivunen"
+     ],
+     "fin": false,
+     "clip": "6410208597112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "16:38",
+     "team": "CAR",
+     "who": "Eric Robinson",
+     "tag": "",
+     "ast": [
+      "J. Slavin",
+      "J. Martinook"
+     ],
+     "fin": false,
+     "clip": "6410209589112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "07:16",
+     "team": "CAR",
+     "who": "Logan Stankoven",
+     "tag": "YV",
+     "ast": [
+      "T. Hall",
+      "N. Ehlers"
+     ],
+     "fin": false,
+     "clip": "6410211757112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "07:36",
+     "team": "CAR",
+     "who": "Jordan Martinook",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410211464112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "12:38",
+     "team": "CAR",
+     "who": "Seth Jarvis",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410211083112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "15:48",
+     "team": "CAR",
+     "who": "Shayne Gostisbehere",
+     "tag": "",
+     "ast": [
+      "S. Jarvis",
+      "K. Miller"
+     ],
+     "fin": false,
+     "clip": "6410212278112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "18:29",
+     "team": "CAR",
+     "who": "Jackson Blake",
+     "tag": "",
+     "ast": [
+      "T. Hall"
+     ],
+     "fin": false,
+     "clip": "6410210913112",
+     "gtd": 15
+    }
+   ],
+   "goalies": "A. Silovs (PIT) 22 torjuntaa · P. Kochetkov (CAR) 15 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "N. Ehlers",
+     "team": "CAR",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Martinook",
+     "team": "CAR",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "S. Gostisbehere",
+     "team": "CAR",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Lenovo Center",
+   "finStats": [
+    {
+     "name": "V. Koivunen",
+     "team": "PIT",
+     "opp": "CAR",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": -3,
+     "sog": 0,
+     "toi": "14:16"
+    },
+    {
+     "name": "S. Aho",
+     "team": "CAR",
+     "opp": "PIT",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 0,
+     "sog": 3,
+     "toi": "19:29"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Silovs (PIT) 22 torjuntaa · P. Kochetkov (CAR) 15 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "N. Ehlers",
+      "team": "CAR",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Martinook",
+      "team": "CAR",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "S. Gostisbehere",
+      "team": "CAR",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Lenovo Center",
+    "finStats": [
+     {
+      "name": "V. Koivunen",
+      "team": "PIT",
+      "opp": "CAR",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": -3,
+      "sog": 0,
+      "toi": "14:16"
+     },
+     {
+      "name": "S. Aho",
+      "team": "CAR",
+      "opp": "PIT",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 0,
+      "sog": 3,
+      "toi": "19:29"
+     }
+    ]
+   }
+  },
+  "2026020607": {
+   "id": 2026020607,
+   "away": "DET",
+   "home": "NSH",
+   "awayScore": 1,
+   "homeScore": 3,
+   "start": "2026-12-27T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "3",
+     "t": "10:38",
+     "team": "NSH",
+     "who": "Mavrik Bourque",
+     "tag": "YV",
+     "ast": [
+      "B. Skjei",
+      "A. Kerfoot"
+     ],
+     "fin": false,
+     "clip": "6410212060112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "11:31",
+     "team": "DET",
+     "who": "Albert Johansson",
+     "tag": "",
+     "ast": [
+      "A. DeBrincat",
+      "K. Dach"
+     ],
+     "fin": false,
+     "clip": "6410209920112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "12:26",
+     "team": "NSH",
+     "who": "Filip Forsberg",
+     "tag": "",
+     "ast": [
+      "S. Wright"
+     ],
+     "fin": false,
+     "clip": "6410210898112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "18:52",
+     "team": "NSH",
+     "who": "Ross Colton",
+     "tag": "TM",
+     "ast": [
+      "J. Drury"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 10
+    }
+   ],
+   "goalies": "M. Postava (DET) 36 torjuntaa · J. Saros (NSH) 17 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "F. Forsberg",
+     "team": "NSH",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "M. Bourque",
+     "team": "NSH",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Saros",
+     "team": "NSH",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.944
+    }
+   ],
+   "venue": "Bridgestone Arena",
+   "finStats": [
+    {
+     "name": "J. Saros",
+     "team": "NSH",
+     "opp": "DET",
+     "pos": "MV",
+     "saves": 17,
+     "shots": 18,
+     "dec": "W",
+     "toi": "60:00"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "M. Postava (DET) 36 torjuntaa · J. Saros (NSH) 17 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "F. Forsberg",
+      "team": "NSH",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "M. Bourque",
+      "team": "NSH",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Saros",
+      "team": "NSH",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.944
+     }
+    ],
+    "venue": "Bridgestone Arena",
+    "finStats": [
+     {
+      "name": "J. Saros",
+      "team": "NSH",
+      "opp": "DET",
+      "pos": "MV",
+      "saves": 17,
+      "shots": 18,
+      "dec": "W",
+      "toi": "60:00"
      }
     ]
    }
