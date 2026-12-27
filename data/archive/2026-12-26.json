@@ -1604,6 +1604,284 @@
      }
     ]
    }
+  },
+  "2026020609": {
+   "id": 2026020609,
+   "away": "VAN",
+   "home": "CGY",
+   "awayScore": 1,
+   "homeScore": 2,
+   "start": "2026-12-27T03:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "11:19",
+     "team": "VAN",
+     "who": "Brock Boeser",
+     "tag": "",
+     "ast": [
+      "M. Rossi"
+     ],
+     "fin": false,
+     "clip": "6410215688112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "16:22",
+     "team": "CGY",
+     "who": "Simon Nemec",
+     "tag": "YV",
+     "ast": [
+      "M. Coronato",
+      "M. Gridin"
+     ],
+     "fin": false,
+     "clip": "6410215317112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "13:35",
+     "team": "CGY",
+     "who": "Jacob Middleton",
+     "tag": "",
+     "ast": [
+      "M. Frost",
+      "S. Nemec"
+     ],
+     "fin": false,
+     "clip": "6410215157112",
+     "gtd": 5
+    }
+   ],
+   "goalies": "L. Meriläinen (VAN) 24 torjuntaa · D. Wolf (CGY) 23 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "D. Wolf",
+     "team": "CGY",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.958
+    },
+    {
+     "star": 2,
+     "name": "S. Nemec",
+     "team": "CGY",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Middleton",
+     "team": "CGY",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Scotiabank Saddledome",
+   "finStats": [
+    {
+     "name": "L. Meriläinen",
+     "team": "VAN",
+     "opp": "CGY",
+     "pos": "MV",
+     "saves": 24,
+     "shots": 26,
+     "dec": "L",
+     "toi": "57:26"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "L. Meriläinen (VAN) 24 torjuntaa · D. Wolf (CGY) 23 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "D. Wolf",
+      "team": "CGY",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.958
+     },
+     {
+      "star": 2,
+      "name": "S. Nemec",
+      "team": "CGY",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Middleton",
+      "team": "CGY",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Scotiabank Saddledome",
+    "finStats": [
+     {
+      "name": "L. Meriläinen",
+      "team": "VAN",
+      "opp": "CGY",
+      "pos": "MV",
+      "saves": 24,
+      "shots": 26,
+      "dec": "L",
+      "toi": "57:26"
+     }
+    ]
+   }
+  },
+  "2026020610": {
+   "id": 2026020610,
+   "away": "UTA",
+   "home": "LAK",
+   "awayScore": 0,
+   "homeScore": 4,
+   "start": "2026-12-27T03:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "19:04",
+     "team": "LAK",
+     "who": "Kevin Fiala",
+     "tag": "",
+     "ast": [
+      "E. Gustafsson",
+      "Q. Byfield"
+     ],
+     "fin": false,
+     "clip": "6410214397112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "15:56",
+     "team": "LAK",
+     "who": "Kevin Fiala",
+     "tag": "",
+     "ast": [
+      "A. Forsberg"
+     ],
+     "fin": false,
+     "clip": "6410215894112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "07:54",
+     "team": "LAK",
+     "who": "Adrian Kempe",
+     "tag": "YV",
+     "ast": [
+      "A. Laferriere",
+      "A. Panarin"
+     ],
+     "fin": false,
+     "clip": "6410215148112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "16:28",
+     "team": "LAK",
+     "who": "Adrian Kempe",
+     "tag": "TM",
+     "ast": [
+      "A. Panarin",
+      "B. Dumoulin"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 15
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Crypto.com Arena",
+   "finStats": [
+    {
+     "name": "J. Armia",
+     "team": "LAK",
+     "opp": "UTA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "15:27"
+    },
+    {
+     "name": "E. Haula",
+     "team": "LAK",
+     "opp": "UTA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 3,
+     "toi": "16:54"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Crypto.com Arena",
+    "finStats": [
+     {
+      "name": "J. Armia",
+      "team": "LAK",
+      "opp": "UTA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "15:27"
+     },
+     {
+      "name": "E. Haula",
+      "team": "LAK",
+      "opp": "UTA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 3,
+      "toi": "16:54"
+     }
+    ]
+   }
   }
  }
 }
