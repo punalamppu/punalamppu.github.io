@@ -1188,16 +1188,16 @@
      "gtd": 12
     }
    ],
-   "goalies": "S. Skinner (WPG) 30 torjuntaa · J. Wallstedt (MIN) 26 torjuntaa",
+   "goalies": "",
    "threeStars": [
     {
      "star": 1,
      "name": "M. Barron",
      "team": "WPG",
      "pos": "C",
-     "goals": 1,
-     "assists": 0,
-     "points": 1,
+     "goals": null,
+     "assists": null,
+     "points": null,
      "svp": null
     },
     {
@@ -1205,9 +1205,9 @@
      "name": "Q. Hughes",
      "team": "MIN",
      "pos": "D",
-     "goals": 1,
-     "assists": 0,
-     "points": 1,
+     "goals": null,
+     "assists": null,
+     "points": null,
      "svp": null
     },
     {
@@ -1218,38 +1218,25 @@
      "goals": null,
      "assists": null,
      "points": null,
-     "svp": 0.938
+     "svp": null
     }
    ],
    "venue": "Grand Casino Arena",
-   "finStats": [
-    {
-     "name": "O. Määttä",
-     "team": "MIN",
-     "opp": "WPG",
-     "pos": "P",
-     "g": 0,
-     "a": 0,
-     "p": 0,
-     "pm": 0,
-     "sog": 0,
-     "toi": "14:34"
-    }
-   ],
+   "finStats": [],
    "note": "",
    "recapUrl": "https://www.nhl.com/video/wpg-at-min-recap-6410211434112",
    "videoId": "",
    "details": {
-    "goalies": "S. Skinner (WPG) 30 torjuntaa · J. Wallstedt (MIN) 26 torjuntaa",
+    "goalies": "",
     "threeStars": [
      {
       "star": 1,
       "name": "M. Barron",
       "team": "WPG",
       "pos": "C",
-      "goals": 1,
-      "assists": 0,
-      "points": 1,
+      "goals": null,
+      "assists": null,
+      "points": null,
       "svp": null
      },
      {
@@ -1257,9 +1244,9 @@
       "name": "Q. Hughes",
       "team": "MIN",
       "pos": "D",
-      "goals": 1,
-      "assists": 0,
-      "points": 1,
+      "goals": null,
+      "assists": null,
+      "points": null,
       "svp": null
      },
      {
@@ -1270,24 +1257,11 @@
       "goals": null,
       "assists": null,
       "points": null,
-      "svp": 0.938
+      "svp": null
      }
     ],
     "venue": "Grand Casino Arena",
-    "finStats": [
-     {
-      "name": "O. Määttä",
-      "team": "MIN",
-      "opp": "WPG",
-      "pos": "P",
-      "g": 0,
-      "a": 0,
-      "p": 0,
-      "pm": 0,
-      "sog": 0,
-      "toi": "14:34"
-     }
-    ]
+    "finStats": []
    }
   },
   "2026020604": {
