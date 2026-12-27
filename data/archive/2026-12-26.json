@@ -1703,7 +1703,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/van-at-cgy-recap-6410215853112",
    "videoId": "",
    "details": {
     "goalies": "L. Meriläinen (VAN) 24 torjuntaa · D. Wolf (CGY) 23 torjuntaa",
@@ -1815,7 +1815,7 @@
       "B. Dumoulin"
      ],
      "fin": false,
-     "clip": "",
+     "clip": "6410217116112",
      "gtd": 15
     }
    ],
@@ -1881,6 +1881,176 @@
       "toi": "16:54"
      }
     ]
+   }
+  },
+  "2026020611": {
+   "id": 2026020611,
+   "away": "VGK",
+   "home": "SJS",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-27T03:00:00Z",
+   "final": "VL",
+   "goals": [
+    {
+     "p": "1",
+     "t": "00:32",
+     "team": "VGK",
+     "who": "William Karlsson",
+     "tag": "",
+     "ast": [
+      "T. Connelly",
+      "M. Marner"
+     ],
+     "fin": false,
+     "clip": "6410213784112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "17:55",
+     "team": "VGK",
+     "who": "Jack Eichel",
+     "tag": "",
+     "ast": [
+      "I. Barbashev",
+      "S. Theodore"
+     ],
+     "fin": false,
+     "clip": "6410213225112",
+     "gtd": 14
+    },
+    {
+     "p": "2",
+     "t": "01:42",
+     "team": "SJS",
+     "who": "Jacob Trouba",
+     "tag": "",
+     "ast": [
+      "A. Wennberg",
+      "I. Stenberg"
+     ],
+     "fin": false,
+     "clip": "6410214989112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "08:00",
+     "team": "SJS",
+     "who": "Will Smith",
+     "tag": "",
+     "ast": [
+      "L. Cagnoni",
+      "M. Celebrini"
+     ],
+     "fin": false,
+     "clip": "6410214521112",
+     "gtd": 17
+    },
+    {
+     "p": "2",
+     "t": "10:28",
+     "team": "VGK",
+     "who": "Shea Theodore",
+     "tag": "",
+     "ast": [
+      "T. Hertl",
+      "B. Bowman"
+     ],
+     "fin": false,
+     "clip": "6410215102112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "13:07",
+     "team": "SJS",
+     "who": "Tyler Toffoli",
+     "tag": "",
+     "ast": [
+      "D. Nurse",
+      "A. Wennberg"
+     ],
+     "fin": false,
+     "clip": "6410215050112",
+     "gtd": 11
+    }
+   ],
+   "goalies": "A. Hill (VGK) 20 torjuntaa · A. Nedeljkovic (SJS) 24 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Wennberg",
+     "team": "SJS",
+     "pos": "C",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Trouba",
+     "team": "SJS",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "T. Toffoli",
+     "team": "SJS",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "SAP Center at San Jose",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Hill (VGK) 20 torjuntaa · A. Nedeljkovic (SJS) 24 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Wennberg",
+      "team": "SJS",
+      "pos": "C",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Trouba",
+      "team": "SJS",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "T. Toffoli",
+      "team": "SJS",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "SAP Center at San Jose",
+    "finStats": []
    }
   }
  }
