@@ -254,6 +254,199 @@
      }
     ]
    }
+  },
+  "2026020603": {
+   "id": 2026020603,
+   "away": "NJD",
+   "home": "BUF",
+   "awayScore": 1,
+   "homeScore": 5,
+   "start": "2026-12-27T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "15:19",
+     "team": "BUF",
+     "who": "Tage Thompson",
+     "tag": "",
+     "ast": [
+      "Z. Benson"
+     ],
+     "fin": false,
+     "clip": "6410207738112",
+     "gtd": 22
+    },
+    {
+     "p": "1",
+     "t": "15:30",
+     "team": "BUF",
+     "who": "Josh Doan",
+     "tag": "",
+     "ast": [
+      "T. Thompson",
+      "O. Zellweger"
+     ],
+     "fin": false,
+     "clip": "6410206967112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "05:19",
+     "team": "NJD",
+     "who": "Arseny Gritsyuk",
+     "tag": "",
+     "ast": [
+      "J. Bratt"
+     ],
+     "fin": false,
+     "clip": "6410208363112",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "02:57",
+     "team": "BUF",
+     "who": "Josh Doan",
+     "tag": "",
+     "ast": [
+      "T. Thompson",
+      "O. Zellweger"
+     ],
+     "fin": false,
+     "clip": "6410211247112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "12:41",
+     "team": "BUF",
+     "who": "Beck Malenstyn",
+     "tag": "",
+     "ast": [
+      "S. Carrick"
+     ],
+     "fin": false,
+     "clip": "6410209914112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "14:53",
+     "team": "BUF",
+     "who": "Tage Thompson",
+     "tag": "",
+     "ast": [
+      "R. Dahlin",
+      "J. Doan"
+     ],
+     "fin": false,
+     "clip": "6410211982112",
+     "gtd": 23
+    }
+   ],
+   "goalies": "C. Hellebuyck (NJD) 22 torjuntaa · C. Ellis (BUF) 25 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "T. Thompson",
+     "team": "BUF",
+     "pos": "C",
+     "goals": 2,
+     "assists": 2,
+     "points": 4,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "J. Doan",
+     "team": "BUF",
+     "pos": "R",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "C. Ellis",
+     "team": "BUF",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.962
+    }
+   ],
+   "venue": "KeyBank Center",
+   "finStats": [
+    {
+     "name": "K. Helenius",
+     "team": "BUF",
+     "opp": "NJD",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "16:41"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "C. Hellebuyck (NJD) 22 torjuntaa · C. Ellis (BUF) 25 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "T. Thompson",
+      "team": "BUF",
+      "pos": "C",
+      "goals": 2,
+      "assists": 2,
+      "points": 4,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "J. Doan",
+      "team": "BUF",
+      "pos": "R",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "C. Ellis",
+      "team": "BUF",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.962
+     }
+    ],
+    "venue": "KeyBank Center",
+    "finStats": [
+     {
+      "name": "K. Helenius",
+      "team": "BUF",
+      "opp": "NJD",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "16:41"
+     }
+    ]
+   }
   }
  }
 }
