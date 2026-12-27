@@ -594,11 +594,11 @@
      "team": "NYI",
      "opp": "BOS",
      "pos": "H",
-     "g": 0,
+     "g": 1,
      "a": 0,
-     "p": 0,
+     "p": 1,
      "pm": 0,
-     "sog": 3,
+     "sog": 4,
      "toi": "14:27"
     },
     {
@@ -658,11 +658,11 @@
       "team": "NYI",
       "opp": "BOS",
       "pos": "H",
-      "g": 0,
+      "g": 1,
       "a": 0,
-      "p": 0,
+      "p": 1,
       "pm": 0,
-      "sog": 3,
+      "sog": 4,
       "toi": "14:27"
      },
      {
@@ -1849,7 +1849,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "https://www.nhl.com/video/uta-at-lak-recap-6410217423112",
+   "recapUrl": "https://www.nhl.com/video/uta-at-lak-recap-6410216347112",
    "videoId": "",
    "details": {
     "goalies": "",
