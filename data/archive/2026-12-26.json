@@ -530,15 +530,15 @@
      "p": "3",
      "t": "16:27",
      "team": "NYI",
-     "who": "Adam Pelech",
+     "who": "Matias Maccelli",
      "tag": "",
      "ast": [
-      "S. Mayfield",
-      "Q. Finley"
+      "A. Pelech",
+      "S. Mayfield"
      ],
-     "fin": false,
+     "fin": true,
      "clip": "6410212962112",
-     "gtd": 3
+     "gtd": 5
     },
     {
      "p": "3",
@@ -614,7 +614,7 @@
      "toi": "19:53"
     }
    ],
-   "note": "",
+   "note": "Suomalaiset: Maccelli 1+0",
    "recapUrl": "https://www.nhl.com/video/nyi-at-bos-recap-6410213668112",
    "videoId": "",
    "details": {
@@ -1849,7 +1849,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/uta-at-lak-recap-6410217423112",
    "videoId": "",
    "details": {
     "goalies": "",
@@ -2013,7 +2013,7 @@
    "venue": "SAP Center at San Jose",
    "finStats": [],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/vgk-at-sjs-recap-6410215170112",
    "videoId": "",
    "details": {
     "goalies": "A. Hill (VGK) 20 torjuntaa · A. Nedeljkovic (SJS) 24 torjuntaa",
