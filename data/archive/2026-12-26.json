@@ -1,0 +1,259 @@
+{
+ "gameDate": "2026-12-26",
+ "games": {
+  "2026020601": {
+   "id": 2026020601,
+   "away": "TBL",
+   "home": "FLA",
+   "awayScore": 1,
+   "homeScore": 4,
+   "start": "2026-12-26T23:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "18:18",
+     "team": "FLA",
+     "who": "Sam Reinhart",
+     "tag": "YV",
+     "ast": [
+      "M. Tkachuk",
+      "S. Jones"
+     ],
+     "fin": false,
+     "clip": "6410205434112",
+     "gtd": 18
+    },
+    {
+     "p": "2",
+     "t": "00:37",
+     "team": "FLA",
+     "who": "Brady Tkachuk",
+     "tag": "YV",
+     "ast": [
+      "A. Barkov",
+      "M. Tkachuk"
+     ],
+     "fin": false,
+     "clip": "6410205451112",
+     "gtd": 18
+    },
+    {
+     "p": "2",
+     "t": "11:40",
+     "team": "FLA",
+     "who": "Carter Verhaeghe",
+     "tag": "",
+     "ast": [
+      "M. Tkachuk",
+      "D. Kulikov"
+     ],
+     "fin": false,
+     "clip": "6410206858112",
+     "gtd": 16
+    },
+    {
+     "p": "2",
+     "t": "17:52",
+     "team": "TBL",
+     "who": "John Carlson",
+     "tag": "YV",
+     "ast": [
+      "N. Kucherov",
+      "J. Guentzel"
+     ],
+     "fin": false,
+     "clip": "6410209426112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "05:41",
+     "team": "FLA",
+     "who": "Brad Marchand",
+     "tag": "YV",
+     "ast": [
+      "C. Verhaeghe",
+      "A. Ekblad"
+     ],
+     "fin": false,
+     "clip": "6410208273112",
+     "gtd": 3
+    }
+   ],
+   "goalies": "A. Vasilevskiy (TBL) 38 torjuntaa · J. Markstrom (FLA) 15 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "M. Tkachuk",
+     "team": "FLA",
+     "pos": "L",
+     "goals": 0,
+     "assists": 3,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "C. Verhaeghe",
+     "team": "FLA",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Markstrom",
+     "team": "FLA",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.938
+    }
+   ],
+   "venue": "Amerant Bank Arena",
+   "finStats": [
+    {
+     "name": "A. Lundell",
+     "team": "FLA",
+     "opp": "TBL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 3,
+     "toi": "17:36"
+    },
+    {
+     "name": "A. Barkov",
+     "team": "FLA",
+     "opp": "TBL",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 0,
+     "sog": 3,
+     "toi": "22:25"
+    },
+    {
+     "name": "E. Luostarinen",
+     "team": "FLA",
+     "opp": "TBL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "12:51"
+    },
+    {
+     "name": "N. Mikkola",
+     "team": "FLA",
+     "opp": "TBL",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "17:11"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Vasilevskiy (TBL) 38 torjuntaa · J. Markstrom (FLA) 15 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "M. Tkachuk",
+      "team": "FLA",
+      "pos": "L",
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "C. Verhaeghe",
+      "team": "FLA",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Markstrom",
+      "team": "FLA",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.938
+     }
+    ],
+    "venue": "Amerant Bank Arena",
+    "finStats": [
+     {
+      "name": "A. Lundell",
+      "team": "FLA",
+      "opp": "TBL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 3,
+      "toi": "17:36"
+     },
+     {
+      "name": "A. Barkov",
+      "team": "FLA",
+      "opp": "TBL",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 0,
+      "sog": 3,
+      "toi": "22:25"
+     },
+     {
+      "name": "E. Luostarinen",
+      "team": "FLA",
+      "opp": "TBL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "12:51"
+     },
+     {
+      "name": "N. Mikkola",
+      "team": "FLA",
+      "opp": "TBL",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "17:11"
+     }
+    ]
+   }
+  }
+ }
+}
