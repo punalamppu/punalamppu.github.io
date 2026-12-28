@@ -637,6 +637,579 @@
      }
     ]
    }
+  },
+  "2026020615": {
+   "id": 2026020615,
+   "away": "DAL",
+   "home": "MTL",
+   "awayScore": 2,
+   "homeScore": 3,
+   "start": "2026-12-28T00:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "05:28",
+     "team": "DAL",
+     "who": "Wyatt Johnston",
+     "tag": "",
+     "ast": [
+      "S. Steel",
+      "K. Capobianco"
+     ],
+     "fin": false,
+     "clip": "6410229732112",
+     "gtd": 18
+    },
+    {
+     "p": "1",
+     "t": "07:23",
+     "team": "MTL",
+     "who": "Mike Matheson",
+     "tag": "",
+     "ast": [
+      "C. Caufield",
+      "Z. Bolduc"
+     ],
+     "fin": false,
+     "clip": "6410229451112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "09:16",
+     "team": "DAL",
+     "who": "Wyatt Johnston",
+     "tag": "",
+     "ast": [
+      "S. Steel",
+      "K. Capobianco"
+     ],
+     "fin": false,
+     "clip": "6410230778112",
+     "gtd": 19
+    },
+    {
+     "p": "3",
+     "t": "06:02",
+     "team": "MTL",
+     "who": "Josh Anderson",
+     "tag": "",
+     "ast": [
+      "A. Carrier",
+      "P. Danault"
+     ],
+     "fin": false,
+     "clip": "6410232691112",
+     "gtd": 9
+    },
+    {
+     "p": "JA",
+     "t": "04:51",
+     "team": "MTL",
+     "who": "Zachary Bolduc",
+     "tag": "",
+     "ast": [
+      "O. Kapanen",
+      "L. Hutson"
+     ],
+     "fin": false,
+     "clip": "6410233600112",
+     "gtd": 11
+    }
+   ],
+   "goalies": "J. Oettinger (DAL) 28 torjuntaa · J. Fowler (MTL) 17 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Anderson",
+     "team": "MTL",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Z. Bolduc",
+     "team": "MTL",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "W. Johnston",
+     "team": "DAL",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Centre Bell",
+   "finStats": [
+    {
+     "name": "J. Kiviranta",
+     "team": "DAL",
+     "opp": "MTL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "16:10"
+    },
+    {
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "MTL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "17:22"
+    },
+    {
+     "name": "A. Hyry",
+     "team": "DAL",
+     "opp": "MTL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 3,
+     "toi": "20:48"
+    },
+    {
+     "name": "M. Heiskanen",
+     "team": "DAL",
+     "opp": "MTL",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "27:15"
+    },
+    {
+     "name": "E. Lindell",
+     "team": "DAL",
+     "opp": "MTL",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "18:44"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Oettinger (DAL) 28 torjuntaa · J. Fowler (MTL) 17 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Anderson",
+      "team": "MTL",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Z. Bolduc",
+      "team": "MTL",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "W. Johnston",
+      "team": "DAL",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Centre Bell",
+    "finStats": [
+     {
+      "name": "J. Kiviranta",
+      "team": "DAL",
+      "opp": "MTL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "16:10"
+     },
+     {
+      "name": "R. Hintz",
+      "team": "DAL",
+      "opp": "MTL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "17:22"
+     },
+     {
+      "name": "A. Hyry",
+      "team": "DAL",
+      "opp": "MTL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 3,
+      "toi": "20:48"
+     },
+     {
+      "name": "M. Heiskanen",
+      "team": "DAL",
+      "opp": "MTL",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "27:15"
+     },
+     {
+      "name": "E. Lindell",
+      "team": "DAL",
+      "opp": "MTL",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "18:44"
+     }
+    ]
+   }
+  },
+  "2026020616": {
+   "id": 2026020616,
+   "away": "BOS",
+   "home": "NJD",
+   "awayScore": 4,
+   "homeScore": 1,
+   "start": "2026-12-28T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:50",
+     "team": "BOS",
+     "who": "Fraser Minten",
+     "tag": "",
+     "ast": [
+      "J. Hagens"
+     ],
+     "fin": false,
+     "clip": "6410227780112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "16:14",
+     "team": "NJD",
+     "who": "Dougie Hamilton",
+     "tag": "YV",
+     "ast": [
+      "L. Evangelista",
+      "A. Gritsyuk"
+     ],
+     "fin": false,
+     "clip": "6410229176112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "06:38",
+     "team": "BOS",
+     "who": "Marat Husnutdinov",
+     "tag": "",
+     "ast": [
+      "M. Poitras"
+     ],
+     "fin": false,
+     "clip": "6410229312112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "11:27",
+     "team": "BOS",
+     "who": "Matthew Poitras",
+     "tag": "",
+     "ast": [
+      "M. Khusnutdinov",
+      "J. Peterka"
+     ],
+     "fin": false,
+     "clip": "6410230822112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "19:31",
+     "team": "BOS",
+     "who": "David Pastrnak",
+     "tag": "YV",
+     "ast": [
+      "C. McAvoy",
+      "P. Zacha"
+     ],
+     "fin": false,
+     "clip": "6410230418112",
+     "gtd": 12
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Prudential Center",
+   "finStats": [
+    {
+     "name": "H. Jokiharju",
+     "team": "BOS",
+     "opp": "NJD",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 2,
+     "sog": 0,
+     "toi": "18:16"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Prudential Center",
+    "finStats": [
+     {
+      "name": "H. Jokiharju",
+      "team": "BOS",
+      "opp": "NJD",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 2,
+      "sog": 0,
+      "toi": "18:16"
+     }
+    ]
+   }
+  },
+  "2026020617": {
+   "id": 2026020617,
+   "away": "OTT",
+   "home": "NYI",
+   "awayScore": 1,
+   "homeScore": 2,
+   "start": "2026-12-28T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "06:35",
+     "team": "OTT",
+     "who": "Andre Burakovsky",
+     "tag": "",
+     "ast": [
+      "S. Pinto",
+      "D. Batherson"
+     ],
+     "fin": false,
+     "clip": "6410228185112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "01:25",
+     "team": "NYI",
+     "who": "Quinn Finley",
+     "tag": "",
+     "ast": [
+      "M. Kessel",
+      "J. Pageau"
+     ],
+     "fin": false,
+     "clip": "6410230452112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "08:57",
+     "team": "NYI",
+     "who": "Kyle MacLean",
+     "tag": "",
+     "ast": [
+      "C. Cizikas"
+     ],
+     "fin": false,
+     "clip": "6410230586112",
+     "gtd": 2
+    }
+   ],
+   "goalies": "L. Ullmark (OTT) 26 torjuntaa · S. Varlamov (NYI) 30 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "S. Varlamov",
+     "team": "NYI",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.968
+    },
+    {
+     "star": 2,
+     "name": "K. MacLean",
+     "team": "NYI",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "Q. Finley",
+     "team": "NYI",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "UBS Arena",
+   "finStats": [
+    {
+     "name": "N. Matinpalo",
+     "team": "OTT",
+     "opp": "NYI",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 2,
+     "toi": "13:16"
+    },
+    {
+     "name": "M. Maccelli",
+     "team": "NYI",
+     "opp": "OTT",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 1,
+     "toi": "10:06"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "L. Ullmark (OTT) 26 torjuntaa · S. Varlamov (NYI) 30 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "S. Varlamov",
+      "team": "NYI",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.968
+     },
+     {
+      "star": 2,
+      "name": "K. MacLean",
+      "team": "NYI",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "Q. Finley",
+      "team": "NYI",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "UBS Arena",
+    "finStats": [
+     {
+      "name": "N. Matinpalo",
+      "team": "OTT",
+      "opp": "NYI",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 2,
+      "toi": "13:16"
+     },
+     {
+      "name": "M. Maccelli",
+      "team": "NYI",
+      "opp": "OTT",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 1,
+      "toi": "10:06"
+     }
+    ]
+   }
   }
  }
 }
