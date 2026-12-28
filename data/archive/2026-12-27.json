@@ -1210,6 +1210,256 @@
      }
     ]
    }
+  },
+  "2026020618": {
+   "id": 2026020618,
+   "away": "COL",
+   "home": "ANA",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-28T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "02:55",
+     "team": "ANA",
+     "who": "Mikael Granlund",
+     "tag": "AV",
+     "ast": [],
+     "fin": true,
+     "clip": "6410229917112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "00:24",
+     "team": "COL",
+     "who": "Nathan MacKinnon",
+     "tag": "",
+     "ast": [
+      "M. Necas",
+      "C. Makar"
+     ],
+     "fin": false,
+     "clip": "6410231331112",
+     "gtd": 13
+    },
+    {
+     "p": "2",
+     "t": "01:17",
+     "team": "ANA",
+     "who": "Tristan Luneau",
+     "tag": "",
+     "ast": [
+      "L. Carlsson",
+      "C. Gauthier"
+     ],
+     "fin": false,
+     "clip": "6410232312112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "17:33",
+     "team": "COL",
+     "who": "Brock Nelson",
+     "tag": "AV",
+     "ast": [
+      "B. Burns"
+     ],
+     "fin": false,
+     "clip": "6410234481112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "01:13",
+     "team": "ANA",
+     "who": "Leo Carlsson",
+     "tag": "",
+     "ast": [
+      "D. Helleson",
+      "P. Mintyukov"
+     ],
+     "fin": false,
+     "clip": "6410234586112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "16:19",
+     "team": "ANA",
+     "who": "Cutter Gauthier",
+     "tag": "",
+     "ast": [
+      "L. Carlsson",
+      "S. Solberg"
+     ],
+     "fin": false,
+     "clip": "6410233047112",
+     "gtd": 32
+    },
+    {
+     "p": "3",
+     "t": "19:34",
+     "team": "COL",
+     "who": "Nathan MacKinnon",
+     "tag": "",
+     "ast": [
+      "B. Nelson",
+      "G. Landeskog"
+     ],
+     "fin": false,
+     "clip": "6410233555112",
+     "gtd": 14
+    }
+   ],
+   "goalies": "S. Wedgewood (COL) 21 torjuntaa · L. Dostal (ANA) 10 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "L. Carlsson",
+     "team": "ANA",
+     "pos": "C",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "M. Granlund",
+     "team": "ANA",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "T. Luneau",
+     "team": "ANA",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Honda Center",
+   "finStats": [
+    {
+     "name": "A. Lehkonen",
+     "team": "COL",
+     "opp": "ANA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 3,
+     "sog": 2,
+     "toi": "20:06"
+    },
+    {
+     "name": "M. Granlund",
+     "team": "ANA",
+     "opp": "COL",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": -1,
+     "sog": 2,
+     "toi": "18:38"
+    },
+    {
+     "name": "V. Husso",
+     "team": "ANA",
+     "opp": "COL",
+     "pos": "MV",
+     "saves": 25,
+     "shots": 27,
+     "dec": "",
+     "toi": "38:54"
+    }
+   ],
+   "note": "Suomalaiset: Granlund 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "S. Wedgewood (COL) 21 torjuntaa · L. Dostal (ANA) 10 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "L. Carlsson",
+      "team": "ANA",
+      "pos": "C",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "M. Granlund",
+      "team": "ANA",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "T. Luneau",
+      "team": "ANA",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Honda Center",
+    "finStats": [
+     {
+      "name": "A. Lehkonen",
+      "team": "COL",
+      "opp": "ANA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 3,
+      "sog": 2,
+      "toi": "20:06"
+     },
+     {
+      "name": "M. Granlund",
+      "team": "ANA",
+      "opp": "COL",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": -1,
+      "sog": 2,
+      "toi": "18:38"
+     },
+     {
+      "name": "V. Husso",
+      "team": "ANA",
+      "opp": "COL",
+      "pos": "MV",
+      "saves": 25,
+      "shots": 27,
+      "dec": "",
+      "toi": "38:54"
+     }
+    ]
+   }
   }
  }
 }
