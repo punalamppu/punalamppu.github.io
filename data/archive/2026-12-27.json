@@ -1,0 +1,410 @@
+{
+ "gameDate": "2026-12-27",
+ "games": {
+  "2026020612": {
+   "id": 2026020612,
+   "away": "PHI",
+   "home": "CHI",
+   "awayScore": 1,
+   "homeScore": 3,
+   "start": "2026-12-27T20:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "3",
+     "t": "06:12",
+     "team": "CHI",
+     "who": "Tyler Bertuzzi",
+     "tag": "",
+     "ast": [
+      "R. Kantserov",
+      "E. Del Mastro"
+     ],
+     "fin": false,
+     "clip": "6410226028112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "16:45",
+     "team": "PHI",
+     "who": "Denver Barkey",
+     "tag": "",
+     "ast": [
+      "T. Foerster",
+      "R. Ristolainen"
+     ],
+     "fin": false,
+     "clip": "6410226438112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "17:21",
+     "team": "CHI",
+     "who": "Frank Nazar",
+     "tag": "",
+     "ast": [
+      "O. Moore",
+      "W. Kaiser"
+     ],
+     "fin": false,
+     "clip": "6410225357112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "19:12",
+     "team": "CHI",
+     "who": "Frank Nazar",
+     "tag": "TM",
+     "ast": [
+      "R. Kantserov",
+      "A. Vlasic"
+     ],
+     "fin": false,
+     "clip": "6410226352112",
+     "gtd": 15
+    }
+   ],
+   "goalies": "J. Woll (PHI) 25 torjuntaa · S. Knight (CHI) 20 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "F. Nazar",
+     "team": "CHI",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "T. Bertuzzi",
+     "team": "CHI",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "S. Knight",
+     "team": "CHI",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.952
+    }
+   ],
+   "venue": "United Center",
+   "finStats": [
+    {
+     "name": "R. Ristolainen",
+     "team": "PHI",
+     "opp": "CHI",
+     "pos": "P",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 0,
+     "sog": 2,
+     "toi": "23:00"
+    },
+    {
+     "name": "T. Teräväinen",
+     "team": "CHI",
+     "opp": "PHI",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 1,
+     "toi": "12:55"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/phi-at-chi-recap-6410226840112",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Woll (PHI) 25 torjuntaa · S. Knight (CHI) 20 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "F. Nazar",
+      "team": "CHI",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "T. Bertuzzi",
+      "team": "CHI",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "S. Knight",
+      "team": "CHI",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.952
+     }
+    ],
+    "venue": "United Center",
+    "finStats": [
+     {
+      "name": "R. Ristolainen",
+      "team": "PHI",
+      "opp": "CHI",
+      "pos": "P",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 0,
+      "sog": 2,
+      "toi": "23:00"
+     },
+     {
+      "name": "T. Teräväinen",
+      "team": "CHI",
+      "opp": "PHI",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 1,
+      "toi": "12:55"
+     }
+    ]
+   }
+  },
+  "2026020614": {
+   "id": 2026020614,
+   "away": "NYR",
+   "home": "STL",
+   "awayScore": 4,
+   "homeScore": 2,
+   "start": "2026-12-27T22:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "10:08",
+     "team": "NYR",
+     "who": "Scott Morrow",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410226149112",
+     "gtd": 2
+    },
+    {
+     "p": "1",
+     "t": "14:57",
+     "team": "NYR",
+     "who": "Pavel Dorofejev",
+     "tag": "",
+     "ast": [
+      "T. Kartye",
+      "J. Miller"
+     ],
+     "fin": false,
+     "clip": "6410226637112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "04:04",
+     "team": "STL",
+     "who": "Aleksanteri Kaskimäki",
+     "tag": "",
+     "ast": [
+      "P. Buchnevich",
+      "D. Holloway"
+     ],
+     "fin": true,
+     "clip": "6410227636112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "10:52",
+     "team": "NYR",
+     "who": "Alexis Lafrenière",
+     "tag": "",
+     "ast": [
+      "A. Fox",
+      "M. Zibanejad"
+     ],
+     "fin": false,
+     "clip": "6410227254112",
+     "gtd": 17
+    },
+    {
+     "p": "3",
+     "t": "08:56",
+     "team": "STL",
+     "who": "Pius Suter",
+     "tag": "",
+     "ast": [
+      "A. Toropchenko",
+      "D. Holloway"
+     ],
+     "fin": false,
+     "clip": "6410229352112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "19:50",
+     "team": "NYR",
+     "who": "J.T. Miller",
+     "tag": "TM",
+     "ast": [
+      "A. Lafrenière",
+      "M. Zibanejad"
+     ],
+     "fin": false,
+     "clip": "6410229868112",
+     "gtd": 10
+    }
+   ],
+   "goalies": "J. Korpisalo (NYR) 27 torjuntaa · J. Hofer (STL) 15 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Lafrenière",
+     "team": "NYR",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "D. Holloway",
+     "team": "STL",
+     "pos": "L",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Korpisalo",
+     "team": "NYR",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.931
+    }
+   ],
+   "venue": "Enterprise Center",
+   "finStats": [
+    {
+     "name": "J. Korpisalo",
+     "team": "NYR",
+     "opp": "STL",
+     "pos": "MV",
+     "saves": 27,
+     "shots": 29,
+     "dec": "W",
+     "toi": "59:45"
+    },
+    {
+     "name": "A. Kaskimäki",
+     "team": "STL",
+     "opp": "NYR",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 1,
+     "sog": 1,
+     "toi": "14:26"
+    }
+   ],
+   "note": "Suomalaiset: Kaskimäki 1+0",
+   "recapUrl": "https://www.nhl.com/video/nyr-at-stl-recap-6410228987112",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Korpisalo (NYR) 27 torjuntaa · J. Hofer (STL) 15 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Lafrenière",
+      "team": "NYR",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "D. Holloway",
+      "team": "STL",
+      "pos": "L",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Korpisalo",
+      "team": "NYR",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.931
+     }
+    ],
+    "venue": "Enterprise Center",
+    "finStats": [
+     {
+      "name": "J. Korpisalo",
+      "team": "NYR",
+      "opp": "STL",
+      "pos": "MV",
+      "saves": 27,
+      "shots": 29,
+      "dec": "W",
+      "toi": "59:45"
+     },
+     {
+      "name": "A. Kaskimäki",
+      "team": "STL",
+      "opp": "NYR",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 1,
+      "sog": 1,
+      "toi": "14:26"
+     }
+    ]
+   }
+  }
+ }
+}
