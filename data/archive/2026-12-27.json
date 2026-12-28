@@ -343,7 +343,7 @@
     }
    ],
    "note": "Suomalaiset: Kaskimäki 1+0",
-   "recapUrl": "https://www.nhl.com/video/nyr-at-stl-recap-6410228987112",
+   "recapUrl": "https://www.nhl.com/video/nyr-at-stl-recap-6410229967112",
    "videoId": "",
    "details": {
     "goalies": "J. Korpisalo (NYR) 27 torjuntaa · J. Hofer (STL) 15 torjuntaa",
@@ -402,6 +402,238 @@
       "pm": 1,
       "sog": 1,
       "toi": "14:26"
+     }
+    ]
+   }
+  },
+  "2026020613": {
+   "id": 2026020613,
+   "away": "EDM",
+   "home": "CBJ",
+   "awayScore": 4,
+   "homeScore": 3,
+   "start": "2026-12-27T23:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "00:26",
+     "team": "EDM",
+     "who": "Vasili Podkolzin",
+     "tag": "",
+     "ast": [
+      "C. McDavid",
+      "L. Draisaitl"
+     ],
+     "fin": false,
+     "clip": "6410226374112",
+     "gtd": 18
+    },
+    {
+     "p": "1",
+     "t": "18:01",
+     "team": "CBJ",
+     "who": "Matthew Knies",
+     "tag": "YV",
+     "ast": [
+      "L. Del Bel Belluz",
+      "C. Coyle"
+     ],
+     "fin": false,
+     "clip": "6410227378112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "03:17",
+     "team": "EDM",
+     "who": "Vasili Podkolzin",
+     "tag": "",
+     "ast": [
+      "C. McDavid",
+      "L. Draisaitl"
+     ],
+     "fin": false,
+     "clip": "6410230168112",
+     "gtd": 19
+    },
+    {
+     "p": "3",
+     "t": "03:51",
+     "team": "CBJ",
+     "who": "Cole Sillinger",
+     "tag": "",
+     "ast": [
+      "I. Lundestrom"
+     ],
+     "fin": false,
+     "clip": "6410229395112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "11:31",
+     "team": "EDM",
+     "who": "Owen Michaels",
+     "tag": "",
+     "ast": [
+      "M. Savoie"
+     ],
+     "fin": false,
+     "clip": "6410229815112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "19:21",
+     "team": "CBJ",
+     "who": "Matthew Knies",
+     "tag": "",
+     "ast": [
+      "C. Garland",
+      "D. Severson"
+     ],
+     "fin": false,
+     "clip": "6410231178112",
+     "gtd": 13
+    },
+    {
+     "p": "JA",
+     "t": "01:21",
+     "team": "EDM",
+     "who": "Connor McDavid",
+     "tag": "YV",
+     "ast": [
+      "L. Draisaitl",
+      "E. Bouchard"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 27
+    }
+   ],
+   "goalies": "D. Levi (EDM) 25 torjuntaa · C. Talbot (CBJ) 25 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "C. McDavid",
+     "team": "EDM",
+     "pos": "C",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "M. Knies",
+     "team": "CBJ",
+     "pos": "L",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "V. Podkolzin",
+     "team": "EDM",
+     "pos": "R",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Nationwide Arena",
+   "finStats": [
+    {
+     "name": "K. Kapanen",
+     "team": "EDM",
+     "opp": "CBJ",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "14:41"
+    },
+    {
+     "name": "M. Pyyhtiä",
+     "team": "CBJ",
+     "opp": "EDM",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "10:10"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "D. Levi (EDM) 25 torjuntaa · C. Talbot (CBJ) 25 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "C. McDavid",
+      "team": "EDM",
+      "pos": "C",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "M. Knies",
+      "team": "CBJ",
+      "pos": "L",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "V. Podkolzin",
+      "team": "EDM",
+      "pos": "R",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Nationwide Arena",
+    "finStats": [
+     {
+      "name": "K. Kapanen",
+      "team": "EDM",
+      "opp": "CBJ",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "14:41"
+     },
+     {
+      "name": "M. Pyyhtiä",
+      "team": "CBJ",
+      "opp": "EDM",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "10:10"
      }
     ]
    }
