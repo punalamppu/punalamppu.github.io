@@ -1,0 +1,215 @@
+{
+ "gameDate": "2026-12-28",
+ "games": {
+  "2026020619": {
+   "id": 2026020619,
+   "away": "VGK",
+   "home": "MIN",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2026-12-28T19:00:00Z",
+   "final": "JA",
+   "goals": [
+    {
+     "p": "1",
+     "t": "12:53",
+     "team": "MIN",
+     "who": "Marcus Foligno",
+     "tag": "AV",
+     "ast": [
+      "D. Yurov",
+      "M. Kiersted"
+     ],
+     "fin": false,
+     "clip": "6410253039112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "07:05",
+     "team": "MIN",
+     "who": "Rieger Lorenz",
+     "tag": "",
+     "ast": [
+      "R. Hartman",
+      "M. Kiersted"
+     ],
+     "fin": false,
+     "clip": "6410255502112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "13:29",
+     "team": "VGK",
+     "who": "Mark Stone",
+     "tag": "YV",
+     "ast": [
+      "J. Eichel",
+      "M. Marner"
+     ],
+     "fin": false,
+     "clip": "6410254635112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "18:04",
+     "team": "MIN",
+     "who": "Maxim Shabanov",
+     "tag": "YV",
+     "ast": [
+      "M. Boldy",
+      "K. Kaprizov"
+     ],
+     "fin": false,
+     "clip": "6410255324112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "06:55",
+     "team": "VGK",
+     "who": "William Karlsson",
+     "tag": "",
+     "ast": [
+      "S. Theodore",
+      "M. Stone"
+     ],
+     "fin": false,
+     "clip": "6410257395112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "16:20",
+     "team": "VGK",
+     "who": "Braeden Bowman",
+     "tag": "",
+     "ast": [
+      "T. Hertl",
+      "R. Lavoie"
+     ],
+     "fin": false,
+     "clip": "6410256632112",
+     "gtd": 7
+    },
+    {
+     "p": "JA",
+     "t": "00:32",
+     "team": "MIN",
+     "who": "Matt Boldy",
+     "tag": "",
+     "ast": [
+      "Q. Hughes",
+      "K. Kaprizov"
+     ],
+     "fin": false,
+     "clip": "6410257033112",
+     "gtd": 19
+    }
+   ],
+   "goalies": "C. Hart (VGK) 24 torjuntaa · F. Gustavsson (MIN) 17 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "M. Boldy",
+     "team": "MIN",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "Q. Hughes",
+     "team": "MIN",
+     "pos": "D",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "M. Stone",
+     "team": "VGK",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Grand Casino Arena",
+   "finStats": [
+    {
+     "name": "O. Määttä",
+     "team": "MIN",
+     "opp": "VGK",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "13:57"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/vgk-at-min-recap-6410257041112",
+   "videoId": "",
+   "details": {
+    "goalies": "C. Hart (VGK) 24 torjuntaa · F. Gustavsson (MIN) 17 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "M. Boldy",
+      "team": "MIN",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "Q. Hughes",
+      "team": "MIN",
+      "pos": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "M. Stone",
+      "team": "VGK",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Grand Casino Arena",
+    "finStats": [
+     {
+      "name": "O. Määttä",
+      "team": "MIN",
+      "opp": "VGK",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "13:57"
+     }
+    ]
+   }
+  }
+ }
+}
