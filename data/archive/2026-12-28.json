@@ -154,7 +154,7 @@
      "p": 0,
      "pm": 0,
      "sog": 0,
-     "toi": "13:57"
+     "toi": "13:55"
     }
    ],
    "note": "",
@@ -206,7 +206,7 @@
       "p": 0,
       "pm": 0,
       "sog": 0,
-      "toi": "13:57"
+      "toi": "13:55"
      }
     ]
    }
@@ -1270,6 +1270,231 @@
     ],
     "venue": "Canada Life Centre",
     "finStats": []
+   }
+  },
+  "2026020625": {
+   "id": 2026020625,
+   "away": "LAK",
+   "home": "VAN",
+   "awayScore": 3,
+   "homeScore": 2,
+   "start": "2026-12-29T02:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "02:55",
+     "team": "LAK",
+     "who": "Artemi Panarin",
+     "tag": "",
+     "ast": [
+      "E. Gustafsson",
+      "A. Kempe"
+     ],
+     "fin": false,
+     "clip": "6410265562112",
+     "gtd": 15
+    },
+    {
+     "p": "1",
+     "t": "07:32",
+     "team": "VAN",
+     "who": "Liam Öhgren",
+     "tag": "",
+     "ast": [
+      "B. Boeser"
+     ],
+     "fin": false,
+     "clip": "6410266046112",
+     "gtd": 10
+    },
+    {
+     "p": "1",
+     "t": "16:59",
+     "team": "VAN",
+     "who": "Drew O'Connor",
+     "tag": "",
+     "ast": [
+      "L. Karlsson",
+      "T. Willander"
+     ],
+     "fin": false,
+     "clip": "6410266940112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "03:19",
+     "team": "LAK",
+     "who": "Adrian Kempe",
+     "tag": "",
+     "ast": [
+      "M. Zuccarello",
+      "A. Laferriere"
+     ],
+     "fin": false,
+     "clip": "6410269438112",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "11:11",
+     "team": "LAK",
+     "who": "Drew Doughty",
+     "tag": "",
+     "ast": [
+      "J. Edmundson",
+      "E. Haula"
+     ],
+     "fin": false,
+     "clip": "6410268661112",
+     "gtd": 2
+    }
+   ],
+   "goalies": "A. Forsberg (LAK) 16 torjuntaa · K. Lankinen (VAN) 24 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "D. Doughty",
+     "team": "LAK",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "L. Ohgren",
+     "team": "VAN",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "A. Kempe",
+     "team": "LAK",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Rogers Arena",
+   "finStats": [
+    {
+     "name": "J. Armia",
+     "team": "LAK",
+     "opp": "VAN",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 3,
+     "toi": "11:59"
+    },
+    {
+     "name": "E. Haula",
+     "team": "LAK",
+     "opp": "VAN",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 0,
+     "toi": "14:25"
+    },
+    {
+     "name": "K. Lankinen",
+     "team": "VAN",
+     "opp": "LAK",
+     "pos": "MV",
+     "saves": 24,
+     "shots": 27,
+     "dec": "L",
+     "toi": "57:39"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Forsberg (LAK) 16 torjuntaa · K. Lankinen (VAN) 24 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "D. Doughty",
+      "team": "LAK",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "L. Ohgren",
+      "team": "VAN",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "A. Kempe",
+      "team": "LAK",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Rogers Arena",
+    "finStats": [
+     {
+      "name": "J. Armia",
+      "team": "LAK",
+      "opp": "VAN",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 3,
+      "toi": "11:59"
+     },
+     {
+      "name": "E. Haula",
+      "team": "LAK",
+      "opp": "VAN",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 0,
+      "toi": "14:25"
+     },
+     {
+      "name": "K. Lankinen",
+      "team": "VAN",
+      "opp": "LAK",
+      "pos": "MV",
+      "saves": 24,
+      "shots": 27,
+      "dec": "L",
+      "toi": "57:39"
+     }
+    ]
    }
   }
  }
