@@ -359,7 +359,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/dal-at-ott-recap-6410299689112",
    "videoId": "",
    "details": {
     "goalies": "J. Oettinger (DAL) 20 torjuntaa · L. Ullmark (OTT) 25 torjuntaa",
@@ -691,7 +691,7 @@
     }
    ],
    "note": "Suomalaiset: Koivunen 1+0",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/car-at-pit-recap-6410299889112",
    "videoId": "",
    "details": {
     "goalies": "B. Bussi (CAR) 17 torjuntaa · S. Murashov (PIT) 24 torjuntaa",
@@ -754,6 +754,215 @@
       "toi": "15:42"
      }
     ]
+   }
+  },
+  "2026020629": {
+   "id": 2026020629,
+   "away": "DET",
+   "home": "NYR",
+   "awayScore": 4,
+   "homeScore": 5,
+   "start": "2026-12-30T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:27",
+     "team": "NYR",
+     "who": "Vladimir Tarasenko",
+     "tag": "",
+     "ast": [
+      "W. Cuylle",
+      "R. McLeod"
+     ],
+     "fin": false,
+     "clip": "6410292314112",
+     "gtd": 3
+    },
+    {
+     "p": "1",
+     "t": "04:39",
+     "team": "NYR",
+     "who": "Vladislav Gavrikov",
+     "tag": "",
+     "ast": [
+      "V. Tarasenko",
+      "R. McLeod"
+     ],
+     "fin": false,
+     "clip": "6410294375112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "09:37",
+     "team": "DET",
+     "who": "Ben Chiarot",
+     "tag": "",
+     "ast": [
+      "K. Dach",
+      "K. Kolesar"
+     ],
+     "fin": false,
+     "clip": "6410293520112",
+     "gtd": 2
+    },
+    {
+     "p": "1",
+     "t": "16:03",
+     "team": "NYR",
+     "who": "Pavel Dorofejev",
+     "tag": "YV",
+     "ast": [
+      "S. Durzi",
+      "W. Cuylle"
+     ],
+     "fin": false,
+     "clip": "6410294535112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "06:13",
+     "team": "NYR",
+     "who": "Alexis Lafrenière",
+     "tag": "YV",
+     "ast": [
+      "J. Miller",
+      "M. Zibanejad"
+     ],
+     "fin": false,
+     "clip": "6410297337112",
+     "gtd": 18
+    },
+    {
+     "p": "2",
+     "t": "06:32",
+     "team": "DET",
+     "who": "Nate Danielson",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410295962112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "07:21",
+     "team": "NYR",
+     "who": "Vladimir Tarasenko",
+     "tag": "",
+     "ast": [
+      "R. McLeod",
+      "W. Cuylle"
+     ],
+     "fin": false,
+     "clip": "6410295966112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "08:07",
+     "team": "DET",
+     "who": "Alex DeBrincat",
+     "tag": "",
+     "ast": [
+      "M. Brandsegg-Nygård",
+      "E. Finnie"
+     ],
+     "fin": false,
+     "clip": "6410296375112",
+     "gtd": 15
+    },
+    {
+     "p": "3",
+     "t": "17:46",
+     "team": "DET",
+     "who": "Justin Faulk",
+     "tag": "",
+     "ast": [
+      "M. Seider",
+      "L. Raymond"
+     ],
+     "fin": false,
+     "clip": "6410302140112",
+     "gtd": 7
+    }
+   ],
+   "goalies": "D. Tarasov (DET) 21 torjuntaa · D. Garand (NYR) 22 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "V. Tarasenko",
+     "team": "NYR",
+     "pos": "R",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "R. McLeod",
+     "team": "NYR",
+     "pos": "C",
+     "goals": 0,
+     "assists": 3,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "P. Dorofeyev",
+     "team": "NYR",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Madison Square Garden",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "D. Tarasov (DET) 21 torjuntaa · D. Garand (NYR) 22 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "V. Tarasenko",
+      "team": "NYR",
+      "pos": "R",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "R. McLeod",
+      "team": "NYR",
+      "pos": "C",
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "P. Dorofeyev",
+      "team": "NYR",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Madison Square Garden",
+    "finStats": []
    }
   }
  }
