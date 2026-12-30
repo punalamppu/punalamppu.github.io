@@ -1,0 +1,760 @@
+{
+ "gameDate": "2026-12-29",
+ "games": {
+  "2026020626": {
+   "id": 2026020626,
+   "away": "CBJ",
+   "home": "MTL",
+   "awayScore": 4,
+   "homeScore": 3,
+   "start": "2026-12-30T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "17:13",
+     "team": "CBJ",
+     "who": "Kent Johnson",
+     "tag": "",
+     "ast": [
+      "C. Sillinger",
+      "D. Mateychuk"
+     ],
+     "fin": false,
+     "clip": "6410294813112",
+     "gtd": 14
+    },
+    {
+     "p": "1",
+     "t": "18:44",
+     "team": "CBJ",
+     "who": "Charlie Coyle",
+     "tag": "",
+     "ast": [
+      "S. Monahan",
+      "V. Nichushkin"
+     ],
+     "fin": false,
+     "clip": "6410296282112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "00:55",
+     "team": "MTL",
+     "who": "Cole Caufield",
+     "tag": "",
+     "ast": [
+      "N. Suzuki",
+      "Z. Bolduc"
+     ],
+     "fin": false,
+     "clip": "6410294846112",
+     "gtd": 16
+    },
+    {
+     "p": "2",
+     "t": "08:57",
+     "team": "CBJ",
+     "who": "Ivan Provorov",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410295158112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "13:21",
+     "team": "MTL",
+     "who": "Alexandre Carrier",
+     "tag": "",
+     "ast": [
+      "M. Matheson",
+      "P. Danault"
+     ],
+     "fin": false,
+     "clip": "6410297982112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "15:11",
+     "team": "CBJ",
+     "who": "Jack Williams",
+     "tag": "",
+     "ast": [
+      "I. Lundestrom"
+     ],
+     "fin": false,
+     "clip": "6410299754112",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "18:12",
+     "team": "MTL",
+     "who": "Lane Hutson",
+     "tag": "YV",
+     "ast": [
+      "C. Caufield",
+      "C. Kreider"
+     ],
+     "fin": false,
+     "clip": "6410301243112",
+     "gtd": 7
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Centre Bell",
+   "finStats": [
+    {
+     "name": "M. Pyyhtiä",
+     "team": "CBJ",
+     "opp": "MTL",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "13:35"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Centre Bell",
+    "finStats": [
+     {
+      "name": "M. Pyyhtiä",
+      "team": "CBJ",
+      "opp": "MTL",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "13:35"
+     }
+    ]
+   }
+  },
+  "2026020627": {
+   "id": 2026020627,
+   "away": "DAL",
+   "home": "OTT",
+   "awayScore": 2,
+   "homeScore": 5,
+   "start": "2026-12-30T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "02:25",
+     "team": "OTT",
+     "who": "Shane Pinto",
+     "tag": "YV",
+     "ast": [
+      "S. Halliday",
+      "C. Giroux"
+     ],
+     "fin": false,
+     "clip": "6410293583112",
+     "gtd": 15
+    },
+    {
+     "p": "1",
+     "t": "04:43",
+     "team": "OTT",
+     "who": "Andre Burakovsky",
+     "tag": "",
+     "ast": [
+      "S. Pinto"
+     ],
+     "fin": false,
+     "clip": "6410294176112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "07:50",
+     "team": "OTT",
+     "who": "Tim Stützle",
+     "tag": "",
+     "ast": [
+      "F. Zetterlund",
+      "N. Matinpalo"
+     ],
+     "fin": false,
+     "clip": "6410293607112",
+     "gtd": 21
+    },
+    {
+     "p": "1",
+     "t": "11:36",
+     "team": "DAL",
+     "who": "Wyatt Johnston",
+     "tag": "",
+     "ast": [
+      "C. Blackwell"
+     ],
+     "fin": false,
+     "clip": "6410294421112",
+     "gtd": 20
+    },
+    {
+     "p": "1",
+     "t": "13:34",
+     "team": "OTT",
+     "who": "Claude Giroux",
+     "tag": "AV",
+     "ast": [
+      "R. Greig",
+      "T. Chabot"
+     ],
+     "fin": false,
+     "clip": "6410294521112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "05:56",
+     "team": "DAL",
+     "who": "Wyatt Johnston",
+     "tag": "",
+     "ast": [
+      "J. Hryckowian"
+     ],
+     "fin": false,
+     "clip": "6410299121112",
+     "gtd": 21
+    },
+    {
+     "p": "3",
+     "t": "08:37",
+     "team": "OTT",
+     "who": "Hayden Hodgson",
+     "tag": "",
+     "ast": [
+      "S. Halliday",
+      "N. Matinpalo"
+     ],
+     "fin": false,
+     "clip": "6410298552112",
+     "gtd": 2
+    }
+   ],
+   "goalies": "J. Oettinger (DAL) 20 torjuntaa · L. Ullmark (OTT) 25 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "C. Giroux",
+     "team": "OTT",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "S. Pinto",
+     "team": "OTT",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "W. Johnston",
+     "team": "DAL",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Canadian Tire Centre",
+   "finStats": [
+    {
+     "name": "J. Kiviranta",
+     "team": "DAL",
+     "opp": "OTT",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "16:05"
+    },
+    {
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "OTT",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 3,
+     "toi": "17:43"
+    },
+    {
+     "name": "A. Hyry",
+     "team": "DAL",
+     "opp": "OTT",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 2,
+     "toi": "14:36"
+    },
+    {
+     "name": "M. Heiskanen",
+     "team": "DAL",
+     "opp": "OTT",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 0,
+     "toi": "23:27"
+    },
+    {
+     "name": "E. Lindell",
+     "team": "DAL",
+     "opp": "OTT",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "18:11"
+    },
+    {
+     "name": "N. Matinpalo",
+     "team": "OTT",
+     "opp": "DAL",
+     "pos": "P",
+     "g": 0,
+     "a": 2,
+     "p": 2,
+     "pm": 1,
+     "sog": 1,
+     "toi": "14:22"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Oettinger (DAL) 20 torjuntaa · L. Ullmark (OTT) 25 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "C. Giroux",
+      "team": "OTT",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "S. Pinto",
+      "team": "OTT",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "W. Johnston",
+      "team": "DAL",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Canadian Tire Centre",
+    "finStats": [
+     {
+      "name": "J. Kiviranta",
+      "team": "DAL",
+      "opp": "OTT",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "16:05"
+     },
+     {
+      "name": "R. Hintz",
+      "team": "DAL",
+      "opp": "OTT",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 3,
+      "toi": "17:43"
+     },
+     {
+      "name": "A. Hyry",
+      "team": "DAL",
+      "opp": "OTT",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 2,
+      "toi": "14:36"
+     },
+     {
+      "name": "M. Heiskanen",
+      "team": "DAL",
+      "opp": "OTT",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 0,
+      "toi": "23:27"
+     },
+     {
+      "name": "E. Lindell",
+      "team": "DAL",
+      "opp": "OTT",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "18:11"
+     },
+     {
+      "name": "N. Matinpalo",
+      "team": "OTT",
+      "opp": "DAL",
+      "pos": "P",
+      "g": 0,
+      "a": 2,
+      "p": 2,
+      "pm": 1,
+      "sog": 1,
+      "toi": "14:22"
+     }
+    ]
+   }
+  },
+  "2026020630": {
+   "id": 2026020630,
+   "away": "CAR",
+   "home": "PIT",
+   "awayScore": 7,
+   "homeScore": 4,
+   "start": "2026-12-30T00:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "04:55",
+     "team": "PIT",
+     "who": "Ville Koivunen",
+     "tag": "",
+     "ast": [
+      "R. McGroarty",
+      "B. Zonnon"
+     ],
+     "fin": true,
+     "clip": "6410291724112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "08:02",
+     "team": "CAR",
+     "who": "Alexander Nikishin",
+     "tag": "",
+     "ast": [
+      "J. Blake"
+     ],
+     "fin": false,
+     "clip": "6410293324112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "12:47",
+     "team": "CAR",
+     "who": "William Carrier",
+     "tag": "",
+     "ast": [
+      "S. Aho",
+      "A. Svechnikov"
+     ],
+     "fin": false,
+     "clip": "6410294615112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "13:58",
+     "team": "CAR",
+     "who": "Seth Jarvis",
+     "tag": "",
+     "ast": [
+      "N. Ehlers",
+      "S. Walker"
+     ],
+     "fin": false,
+     "clip": "6410293928112",
+     "gtd": 9
+    },
+    {
+     "p": "1",
+     "t": "15:11",
+     "team": "PIT",
+     "who": "Sidney Crosby",
+     "tag": "",
+     "ast": [
+      "V. Koivunen"
+     ],
+     "fin": false,
+     "clip": "6410294818112",
+     "gtd": 12
+    },
+    {
+     "p": "1",
+     "t": "19:34",
+     "team": "CAR",
+     "who": "K'Andre Miller",
+     "tag": "AV",
+     "ast": [],
+     "fin": false,
+     "clip": "6410294152112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "01:23",
+     "team": "PIT",
+     "who": "Tommy Novak",
+     "tag": "",
+     "ast": [
+      "E. Malkin"
+     ],
+     "fin": false,
+     "clip": "6410295259112",
+     "gtd": 14
+    },
+    {
+     "p": "2",
+     "t": "10:04",
+     "team": "PIT",
+     "who": "Sidney Crosby",
+     "tag": "",
+     "ast": [
+      "C. Dewar",
+      "S. Murashov"
+     ],
+     "fin": false,
+     "clip": "6410296662112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "07:35",
+     "team": "CAR",
+     "who": "Taylor Hall",
+     "tag": "",
+     "ast": [
+      "J. Martinook",
+      "S. Walker"
+     ],
+     "fin": false,
+     "clip": "6410298744112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "14:47",
+     "team": "CAR",
+     "who": "Andrei Svetšnikov",
+     "tag": "",
+     "ast": [
+      "S. Aho",
+      "J. Blake"
+     ],
+     "fin": false,
+     "clip": "6410297791112",
+     "gtd": 17
+    },
+    {
+     "p": "3",
+     "t": "16:28",
+     "team": "CAR",
+     "who": "Seth Jarvis",
+     "tag": "TM",
+     "ast": [
+      "N. Ehlers",
+      "J. Staal"
+     ],
+     "fin": false,
+     "clip": "6410299394112",
+     "gtd": 10
+    }
+   ],
+   "goalies": "B. Bussi (CAR) 17 torjuntaa · S. Murashov (PIT) 24 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Svechnikov",
+     "team": "CAR",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "S. Crosby",
+     "team": "PIT",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "T. Hall",
+     "team": "CAR",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "PPG Paints Arena",
+   "finStats": [
+    {
+     "name": "S. Aho",
+     "team": "CAR",
+     "opp": "PIT",
+     "pos": "H",
+     "g": 0,
+     "a": 2,
+     "p": 2,
+     "pm": 1,
+     "sog": 1,
+     "toi": "18:05"
+    },
+    {
+     "name": "V. Koivunen",
+     "team": "PIT",
+     "opp": "CAR",
+     "pos": "H",
+     "g": 1,
+     "a": 1,
+     "p": 2,
+     "pm": 1,
+     "sog": 2,
+     "toi": "15:42"
+    }
+   ],
+   "note": "Suomalaiset: Koivunen 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "B. Bussi (CAR) 17 torjuntaa · S. Murashov (PIT) 24 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Svechnikov",
+      "team": "CAR",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "S. Crosby",
+      "team": "PIT",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "T. Hall",
+      "team": "CAR",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "PPG Paints Arena",
+    "finStats": [
+     {
+      "name": "S. Aho",
+      "team": "CAR",
+      "opp": "PIT",
+      "pos": "H",
+      "g": 0,
+      "a": 2,
+      "p": 2,
+      "pm": 1,
+      "sog": 1,
+      "toi": "18:05"
+     },
+     {
+      "name": "V. Koivunen",
+      "team": "PIT",
+      "opp": "CAR",
+      "pos": "H",
+      "g": 1,
+      "a": 1,
+      "p": 2,
+      "pm": 1,
+      "sog": 2,
+      "toi": "15:42"
+     }
+    ]
+   }
+  }
+ }
+}
