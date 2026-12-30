@@ -1798,6 +1798,195 @@
     "venue": "Delta Center",
     "finStats": []
    }
+  },
+  "2026020635": {
+   "id": 2026020635,
+   "away": "PHI",
+   "home": "SEA",
+   "awayScore": 1,
+   "homeScore": 3,
+   "start": "2026-12-30T02:40:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "10:28",
+     "team": "SEA",
+     "who": "Jordan Eberle",
+     "tag": "",
+     "ast": [
+      "R. Lindgren",
+      "B. Montour"
+     ],
+     "fin": false,
+     "clip": "6410302638112",
+     "gtd": 16
+    },
+    {
+     "p": "2",
+     "t": "17:32",
+     "team": "SEA",
+     "who": "Jared McCann",
+     "tag": "YV",
+     "ast": [
+      "C. Stephenson",
+      "M. Beniers"
+     ],
+     "fin": false,
+     "clip": "6410304316112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "16:52",
+     "team": "PHI",
+     "who": "Christian Dvorak",
+     "tag": "",
+     "ast": [
+      "M. Michkov",
+      "D. Barkey"
+     ],
+     "fin": false,
+     "clip": "6410305254112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "19:12",
+     "team": "SEA",
+     "who": "Kaapo Kakko",
+     "tag": "TM",
+     "ast": [],
+     "fin": true,
+     "clip": "6410305344112",
+     "gtd": 8
+    }
+   ],
+   "goalies": "D. Vladar (PHI) 32 torjuntaa · P. Grubauer (SEA) 24 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "P. Grubauer",
+     "team": "SEA",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.96
+    },
+    {
+     "star": 2,
+     "name": "J. Eberle",
+     "team": "SEA",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. McCann",
+     "team": "SEA",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Climate Pledge Arena",
+   "finStats": [
+    {
+     "name": "R. Ristolainen",
+     "team": "PHI",
+     "opp": "SEA",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "18:14"
+    },
+    {
+     "name": "K. Kakko",
+     "team": "SEA",
+     "opp": "PHI",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 0,
+     "sog": 1,
+     "toi": "12:06"
+    }
+   ],
+   "note": "Suomalaiset: Kakko 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "D. Vladar (PHI) 32 torjuntaa · P. Grubauer (SEA) 24 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "P. Grubauer",
+      "team": "SEA",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.96
+     },
+     {
+      "star": 2,
+      "name": "J. Eberle",
+      "team": "SEA",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. McCann",
+      "team": "SEA",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Climate Pledge Arena",
+    "finStats": [
+     {
+      "name": "R. Ristolainen",
+      "team": "PHI",
+      "opp": "SEA",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "18:14"
+     },
+     {
+      "name": "K. Kakko",
+      "team": "SEA",
+      "opp": "PHI",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 0,
+      "sog": 1,
+      "toi": "12:06"
+     }
+    ]
+   }
   }
  }
 }
