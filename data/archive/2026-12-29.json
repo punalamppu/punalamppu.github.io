@@ -1987,6 +1987,213 @@
      }
     ]
    }
+  },
+  "2026020636": {
+   "id": 2026020636,
+   "away": "TOR",
+   "home": "ANA",
+   "awayScore": 5,
+   "homeScore": 2,
+   "start": "2026-12-30T03:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:59",
+     "team": "TOR",
+     "who": "Easton Cowan",
+     "tag": "",
+     "ast": [
+      "W. Nylander"
+     ],
+     "fin": false,
+     "clip": "6410301228112",
+     "gtd": 11
+    },
+    {
+     "p": "1",
+     "t": "09:23",
+     "team": "ANA",
+     "who": "Jackson LaCombe",
+     "tag": "",
+     "ast": [
+      "B. Sennecke",
+      "I. Moore"
+     ],
+     "fin": false,
+     "clip": "6410302499112",
+     "gtd": 3
+    },
+    {
+     "p": "1",
+     "t": "10:38",
+     "team": "TOR",
+     "who": "Easton Cowan",
+     "tag": "",
+     "ast": [
+      "C. Sissons",
+      "W. Nylander"
+     ],
+     "fin": false,
+     "clip": "6410303679112",
+     "gtd": 12
+    },
+    {
+     "p": "2",
+     "t": "09:01",
+     "team": "TOR",
+     "who": "Brandon Duhaime",
+     "tag": "",
+     "ast": [
+      "O. Ekman-Larsson",
+      "C. Tanev"
+     ],
+     "fin": false,
+     "clip": "6410303248112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "15:12",
+     "team": "ANA",
+     "who": "Judd Caulfield",
+     "tag": "AV",
+     "ast": [
+      "R. Poehling"
+     ],
+     "fin": false,
+     "clip": "6410305705112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "16:11",
+     "team": "TOR",
+     "who": "Gavin McKenna",
+     "tag": "YV",
+     "ast": [
+      "W. Nylander",
+      "K. Marchenko"
+     ],
+     "fin": false,
+     "clip": "6410306098112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "16:47",
+     "team": "TOR",
+     "who": "Nick Paul",
+     "tag": "TM",
+     "ast": [
+      "G. McKenna"
+     ],
+     "fin": false,
+     "clip": "6410306247112",
+     "gtd": 5
+    }
+   ],
+   "goalies": "A. Stolarz (TOR) 30 torjuntaa · L. Dostal (ANA) 24 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "E. Cowan",
+     "team": "TOR",
+     "pos": "R",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "W. Nylander",
+     "team": "TOR",
+     "pos": "R",
+     "goals": 0,
+     "assists": 3,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. LaCombe",
+     "team": "ANA",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Honda Center",
+   "finStats": [
+    {
+     "name": "M. Granlund",
+     "team": "ANA",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "18:51"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Stolarz (TOR) 30 torjuntaa · L. Dostal (ANA) 24 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "E. Cowan",
+      "team": "TOR",
+      "pos": "R",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "W. Nylander",
+      "team": "TOR",
+      "pos": "R",
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. LaCombe",
+      "team": "ANA",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Honda Center",
+    "finStats": [
+     {
+      "name": "M. Granlund",
+      "team": "ANA",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "18:51"
+     }
+    ]
+   }
   }
  }
 }
