@@ -123,7 +123,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/cbj-at-mtl-recap-6410301283112",
    "videoId": "",
    "details": {
     "goalies": "",
@@ -691,7 +691,7 @@
     }
    ],
    "note": "Suomalaiset: Koivunen 1+0",
-   "recapUrl": "https://www.nhl.com/video/car-at-pit-recap-6410299889112",
+   "recapUrl": "https://www.nhl.com/video/car-at-pit-recap-6410300569112",
    "videoId": "",
    "details": {
     "goalies": "B. Bussi (CAR) 17 torjuntaa · S. Murashov (PIT) 24 torjuntaa",
@@ -925,7 +925,7 @@
    "venue": "Madison Square Garden",
    "finStats": [],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/det-at-nyr-recap-6410301490112",
    "videoId": "",
    "details": {
     "goalies": "D. Tarasov (DET) 21 torjuntaa · D. Garand (NYR) 22 torjuntaa",
@@ -963,6 +963,224 @@
     ],
     "venue": "Madison Square Garden",
     "finStats": []
+   }
+  },
+  "2026020628": {
+   "id": 2026020628,
+   "away": "NSH",
+   "home": "TBL",
+   "awayScore": 5,
+   "homeScore": 4,
+   "start": "2026-12-30T00:00:00Z",
+   "final": "VL",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:50",
+     "team": "TBL",
+     "who": "Lucas Mercuri",
+     "tag": "",
+     "ast": [
+      "S. Sabourin",
+      "J. Viel"
+     ],
+     "fin": false,
+     "clip": "6410291712112",
+     "gtd": 3
+    },
+    {
+     "p": "1",
+     "t": "02:30",
+     "team": "NSH",
+     "who": "Alexander Kerfoot",
+     "tag": "",
+     "ast": [
+      "A. Wilsby"
+     ],
+     "fin": false,
+     "clip": "6410294366112",
+     "gtd": 5
+    },
+    {
+     "p": "1",
+     "t": "15:27",
+     "team": "TBL",
+     "who": "Lucas Mercuri",
+     "tag": "",
+     "ast": [
+      "J. Viel",
+      "V. Hedman"
+     ],
+     "fin": false,
+     "clip": "6410296082112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "05:24",
+     "team": "TBL",
+     "who": "Scott Sabourin",
+     "tag": "",
+     "ast": [
+      "J. Moser",
+      "J. Viel"
+     ],
+     "fin": false,
+     "clip": "6410296828112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "06:15",
+     "team": "TBL",
+     "who": "Brayden Point",
+     "tag": "",
+     "ast": [
+      "N. Kucherov",
+      "R. McDonagh"
+     ],
+     "fin": false,
+     "clip": "6410296840112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "10:57",
+     "team": "NSH",
+     "who": "Jayden Struble",
+     "tag": "",
+     "ast": [
+      "F. Forsberg"
+     ],
+     "fin": false,
+     "clip": "6410296769112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "17:00",
+     "team": "NSH",
+     "who": "Steven Stamkos",
+     "tag": "",
+     "ast": [
+      "B. Skjei",
+      "N. Perbix"
+     ],
+     "fin": false,
+     "clip": "6410300756112",
+     "gtd": 20
+    },
+    {
+     "p": "3",
+     "t": "19:58",
+     "team": "NSH",
+     "who": "Filip Forsberg",
+     "tag": "",
+     "ast": [
+      "N. Niederreiter",
+      "R. O'Reilly"
+     ],
+     "fin": false,
+     "clip": "6410300876112",
+     "gtd": 15
+    }
+   ],
+   "goalies": "J. Saros (NSH) 25 torjuntaa · D. Hildeby (TBL) 32 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "F. Forsberg",
+     "team": "NSH",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "L. Mercuri",
+     "team": "TBL",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Viel",
+     "team": "TBL",
+     "pos": "L",
+     "goals": 0,
+     "assists": 3,
+     "points": 3,
+     "svp": null
+    }
+   ],
+   "venue": "Benchmark International Arena",
+   "finStats": [
+    {
+     "name": "J. Saros",
+     "team": "NSH",
+     "opp": "TBL",
+     "pos": "MV",
+     "saves": 25,
+     "shots": 29,
+     "dec": "W",
+     "toi": "62:48"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Saros (NSH) 25 torjuntaa · D. Hildeby (TBL) 32 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "F. Forsberg",
+      "team": "NSH",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "L. Mercuri",
+      "team": "TBL",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Viel",
+      "team": "TBL",
+      "pos": "L",
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "svp": null
+     }
+    ],
+    "venue": "Benchmark International Arena",
+    "finStats": [
+     {
+      "name": "J. Saros",
+      "team": "NSH",
+      "opp": "TBL",
+      "pos": "MV",
+      "saves": 25,
+      "shots": 29,
+      "dec": "W",
+      "toi": "62:48"
+     }
+    ]
    }
   }
  }
