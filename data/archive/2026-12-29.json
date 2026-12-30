@@ -1235,15 +1235,15 @@
      "p": "3",
      "t": "03:17",
      "team": "CHI",
-     "who": "Frank Nazar",
+     "who": "Ryan Donato",
      "tag": "",
      "ast": [
-      "A. Vlasic",
-      "R. Donato"
+      "F. Nazar",
+      "A. Vlasic"
      ],
      "fin": false,
      "clip": "6410301210112",
-     "gtd": 16
+     "gtd": 6
     },
     {
      "p": "3",
@@ -1423,7 +1423,7 @@
    "venue": "Scotiabank Saddledome",
    "finStats": [],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/sjs-at-cgy-recap-6410304100112",
    "videoId": "",
    "details": {
     "goalies": "",
