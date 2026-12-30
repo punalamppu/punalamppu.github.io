@@ -1182,6 +1182,147 @@
      }
     ]
    }
+  },
+  "2026020631": {
+   "id": 2026020631,
+   "away": "VGK",
+   "home": "CHI",
+   "awayScore": 5,
+   "homeScore": 2,
+   "start": "2026-12-30T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "12:42",
+     "team": "CHI",
+     "who": "Ryan Donato",
+     "tag": "",
+     "ast": [
+      "F. Nazar",
+      "O. Moore"
+     ],
+     "fin": false,
+     "clip": "6410296762112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "14:12",
+     "team": "VGK",
+     "who": "William Karlsson",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410299741112",
+     "gtd": 15
+    },
+    {
+     "p": "2",
+     "t": "18:36",
+     "team": "VGK",
+     "who": "Brayden McNabb",
+     "tag": "",
+     "ast": [
+      "I. Barbashev",
+      "B. Bowman"
+     ],
+     "fin": false,
+     "clip": "6410300482112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "03:17",
+     "team": "CHI",
+     "who": "Frank Nazar",
+     "tag": "",
+     "ast": [
+      "A. Vlasic",
+      "R. Donato"
+     ],
+     "fin": false,
+     "clip": "6410301210112",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "14:59",
+     "team": "VGK",
+     "who": "Mark Stone",
+     "tag": "AV",
+     "ast": [
+      "J. Eichel"
+     ],
+     "fin": false,
+     "clip": "6410302311112",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "15:53",
+     "team": "VGK",
+     "who": "Jonas Røndbjerg",
+     "tag": "AV",
+     "ast": [],
+     "fin": false,
+     "clip": "",
+     "gtd": 1
+    },
+    {
+     "p": "3",
+     "t": "17:11",
+     "team": "VGK",
+     "who": "Jonas Røndbjerg",
+     "tag": "TM",
+     "ast": [
+      "M. Marner",
+      "J. Lauzon"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 2
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "United Center",
+   "finStats": [
+    {
+     "name": "T. Teräväinen",
+     "team": "CHI",
+     "opp": "VGK",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "12:35"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "United Center",
+    "finStats": [
+     {
+      "name": "T. Teräväinen",
+      "team": "CHI",
+      "opp": "VGK",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "12:35"
+     }
+    ]
+   }
   }
  }
 }
