@@ -1302,7 +1302,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "https://www.nhl.com/video/vgk-at-chi-recap-6410303002112",
+   "recapUrl": "https://www.nhl.com/video/vgk-at-chi-recap-6410302426112",
    "videoId": "",
    "details": {
     "goalies": "",
@@ -1322,6 +1322,114 @@
       "toi": "12:35"
      }
     ]
+   }
+  },
+  "2026020632": {
+   "id": 2026020632,
+   "away": "SJS",
+   "home": "CGY",
+   "awayScore": 1,
+   "homeScore": 5,
+   "start": "2026-12-30T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:12",
+     "team": "CGY",
+     "who": "Simon Nemec",
+     "tag": "",
+     "ast": [
+      "J. Huberdeau",
+      "M. Gridin"
+     ],
+     "fin": false,
+     "clip": "6410296219112",
+     "gtd": 5
+    },
+    {
+     "p": "1",
+     "t": "13:31",
+     "team": "CGY",
+     "who": "Jonathan Castagna",
+     "tag": "",
+     "ast": [
+      "J. Farabee",
+      "J. Middleton"
+     ],
+     "fin": false,
+     "clip": "6410298705112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "06:57",
+     "team": "CGY",
+     "who": "Matt Coronato",
+     "tag": "",
+     "ast": [
+      "M. Backlund",
+      "S. Nemec"
+     ],
+     "fin": false,
+     "clip": "6410299165112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "08:40",
+     "team": "CGY",
+     "who": "Matvei Gridin",
+     "tag": "",
+     "ast": [
+      "M. Pospisil",
+      "J. Huberdeau"
+     ],
+     "fin": false,
+     "clip": "6410297693112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "10:16",
+     "team": "SJS",
+     "who": "Will Smith",
+     "tag": "",
+     "ast": [
+      "M. Celebrini",
+      "I. Stenberg"
+     ],
+     "fin": false,
+     "clip": "6410300326112",
+     "gtd": 19
+    },
+    {
+     "p": "2",
+     "t": "17:42",
+     "team": "CGY",
+     "who": "Matt Coronato",
+     "tag": "YV",
+     "ast": [
+      "M. Frost",
+      "M. Gridin"
+     ],
+     "fin": false,
+     "clip": "6410300983112",
+     "gtd": 10
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Scotiabank Saddledome",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Scotiabank Saddledome",
+    "finStats": []
    }
   }
  }
