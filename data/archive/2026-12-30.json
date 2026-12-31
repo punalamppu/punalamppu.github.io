@@ -1,0 +1,200 @@
+{
+ "gameDate": "2026-12-30",
+ "games": {
+  "2026020637": {
+   "id": 2026020637,
+   "away": "WSH",
+   "home": "NYI",
+   "awayScore": 4,
+   "homeScore": 2,
+   "start": "2026-12-30T21:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "04:03",
+     "team": "NYI",
+     "who": "Emil Heineman",
+     "tag": "",
+     "ast": [
+      "B. Schenn",
+      "M. Schaefer"
+     ],
+     "fin": false,
+     "clip": "6410332301112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "13:13",
+     "team": "NYI",
+     "who": "Jean-Gabriel Pageau",
+     "tag": "",
+     "ast": [
+      "A. Pelech",
+      "S. Mayfield"
+     ],
+     "fin": false,
+     "clip": "6410333764112",
+     "gtd": 5
+    },
+    {
+     "p": "2",
+     "t": "15:49",
+     "team": "WSH",
+     "who": "Pierre-Luc Dubois",
+     "tag": "",
+     "ast": [
+      "M. Fehérváry",
+      "A. Protas"
+     ],
+     "fin": false,
+     "clip": "6410333490112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "09:45",
+     "team": "WSH",
+     "who": "Alex Tuch",
+     "tag": "",
+     "ast": [
+      "I. Protas"
+     ],
+     "fin": false,
+     "clip": "6410334622112",
+     "gtd": 20
+    },
+    {
+     "p": "3",
+     "t": "12:18",
+     "team": "WSH",
+     "who": "Pierre-Luc Dubois",
+     "tag": "YV",
+     "ast": [
+      "I. Protas",
+      "C. Hutson"
+     ],
+     "fin": false,
+     "clip": "6410335307112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "18:19",
+     "team": "WSH",
+     "who": "Aljaksei Protas",
+     "tag": "TM",
+     "ast": [
+      "T. Wilson",
+      "P. Dubois"
+     ],
+     "fin": false,
+     "clip": "6410334947112",
+     "gtd": 7
+    }
+   ],
+   "goalies": "L. Thompson (WSH) 18 torjuntaa · I. Sorokin (NYI) 35 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "P. Dubois",
+     "team": "WSH",
+     "pos": "C",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "I. Protas",
+     "team": "WSH",
+     "pos": "L",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "A. Tuch",
+     "team": "WSH",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "UBS Arena",
+   "finStats": [
+    {
+     "name": "M. Maccelli",
+     "team": "NYI",
+     "opp": "WSH",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "15:47"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/wsh-at-nyi-recap-6410335341112",
+   "videoId": "",
+   "details": {
+    "goalies": "L. Thompson (WSH) 18 torjuntaa · I. Sorokin (NYI) 35 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "P. Dubois",
+      "team": "WSH",
+      "pos": "C",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "I. Protas",
+      "team": "WSH",
+      "pos": "L",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "A. Tuch",
+      "team": "WSH",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "UBS Arena",
+    "finStats": [
+     {
+      "name": "M. Maccelli",
+      "team": "NYI",
+      "opp": "WSH",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "15:47"
+     }
+    ]
+   }
+  }
+ }
+}
