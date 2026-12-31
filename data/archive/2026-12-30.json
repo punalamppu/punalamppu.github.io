@@ -853,6 +853,209 @@
      }
     ]
    }
+  },
+  "2026020641": {
+   "id": 2026020641,
+   "away": "TOR",
+   "home": "LAK",
+   "awayScore": 2,
+   "homeScore": 3,
+   "start": "2026-12-31T03:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "12:20",
+     "team": "TOR",
+     "who": "Jack Roslovic",
+     "tag": "",
+     "ast": [
+      "A. Matthews",
+      "K. Marchenko"
+     ],
+     "fin": false,
+     "clip": "6410341290112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "18:30",
+     "team": "TOR",
+     "who": "John Tavares",
+     "tag": "",
+     "ast": [
+      "M. Rielly",
+      "G. McKenna"
+     ],
+     "fin": false,
+     "clip": "6410341302112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "14:50",
+     "team": "LAK",
+     "who": "Alex Laferriere",
+     "tag": "",
+     "ast": [
+      "A. Panarin"
+     ],
+     "fin": false,
+     "clip": "6410342096112",
+     "gtd": 16
+    },
+    {
+     "p": "3",
+     "t": "04:23",
+     "team": "LAK",
+     "who": "Alex Laferriere",
+     "tag": "",
+     "ast": [
+      "B. Dumoulin"
+     ],
+     "fin": false,
+     "clip": "6410343613112",
+     "gtd": 17
+    },
+    {
+     "p": "3",
+     "t": "14:11",
+     "team": "LAK",
+     "who": "Joel Armia",
+     "tag": "",
+     "ast": [
+      "B. Clarke"
+     ],
+     "fin": true,
+     "clip": "6410344871112",
+     "gtd": 6
+    }
+   ],
+   "goalies": "S. Bobrovsky (TOR) 19 torjuntaa · A. Forsberg (LAK) 29 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Panarin",
+     "team": "LAK",
+     "pos": "L",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "A. Laferriere",
+     "team": "LAK",
+     "pos": "R",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "J. Armia",
+     "team": "LAK",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Crypto.com Arena",
+   "finStats": [
+    {
+     "name": "J. Armia",
+     "team": "LAK",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 0,
+     "sog": 3,
+     "toi": "12:34"
+    },
+    {
+     "name": "E. Haula",
+     "team": "LAK",
+     "opp": "TOR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 1,
+     "toi": "16:01"
+    }
+   ],
+   "note": "Suomalaiset: Armia 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "S. Bobrovsky (TOR) 19 torjuntaa · A. Forsberg (LAK) 29 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Panarin",
+      "team": "LAK",
+      "pos": "L",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "A. Laferriere",
+      "team": "LAK",
+      "pos": "R",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "J. Armia",
+      "team": "LAK",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Crypto.com Arena",
+    "finStats": [
+     {
+      "name": "J. Armia",
+      "team": "LAK",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 0,
+      "sog": 3,
+      "toi": "12:34"
+     },
+     {
+      "name": "E. Haula",
+      "team": "LAK",
+      "opp": "TOR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 1,
+      "toi": "16:01"
+     }
+    ]
+   }
   }
  }
 }
