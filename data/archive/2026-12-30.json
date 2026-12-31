@@ -392,7 +392,7 @@
     }
    ],
    "note": "",
-   "recapUrl": "",
+   "recapUrl": "https://www.nhl.com/video/buf-at-fla-recap-6410341649112",
    "videoId": "",
    "details": {
     "goalies": "U. Luukkonen (BUF) 34 torjuntaa · J. Markstrom (FLA) 31 torjuntaa",
@@ -499,6 +499,149 @@
       "pm": 1,
       "sog": 1,
       "toi": "19:11"
+     }
+    ]
+   }
+  },
+  "2026020639": {
+   "id": 2026020639,
+   "away": "EDM",
+   "home": "BOS",
+   "awayScore": 4,
+   "homeScore": 1,
+   "start": "2026-12-31T00:30:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:24",
+     "team": "EDM",
+     "who": "Evan Bouchard",
+     "tag": "YV",
+     "ast": [
+      "R. Nugent-Hopkins",
+      "C. McDavid"
+     ],
+     "fin": false,
+     "clip": "6410338927112",
+     "gtd": 16
+    },
+    {
+     "p": "1",
+     "t": "08:05",
+     "team": "BOS",
+     "who": "Tanner Jeannot",
+     "tag": "",
+     "ast": [
+      "C. Clifton",
+      "I. Ivan"
+     ],
+     "fin": false,
+     "clip": "6410337476112",
+     "gtd": 3
+    },
+    {
+     "p": "1",
+     "t": "08:59",
+     "team": "EDM",
+     "who": "Justin Brazeau",
+     "tag": "YV",
+     "ast": [
+      "L. Draisaitl",
+      "C. McDavid"
+     ],
+     "fin": false,
+     "clip": "6410337481112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "08:29",
+     "team": "EDM",
+     "who": "Colton Dach",
+     "tag": "",
+     "ast": [
+      "E. Bouchard",
+      "R. Nugent-Hopkins"
+     ],
+     "fin": false,
+     "clip": "6410341546112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "17:23",
+     "team": "EDM",
+     "who": "Vasili Podkolzin",
+     "tag": "",
+     "ast": [
+      "R. Shea"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 20
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "TD Garden",
+   "finStats": [
+    {
+     "name": "K. Kapanen",
+     "team": "EDM",
+     "opp": "BOS",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 3,
+     "toi": "17:52"
+    },
+    {
+     "name": "H. Jokiharju",
+     "team": "BOS",
+     "opp": "EDM",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 0,
+     "toi": "16:30"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "TD Garden",
+    "finStats": [
+     {
+      "name": "K. Kapanen",
+      "team": "EDM",
+      "opp": "BOS",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 3,
+      "toi": "17:52"
+     },
+     {
+      "name": "H. Jokiharju",
+      "team": "BOS",
+      "opp": "EDM",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 0,
+      "toi": "16:30"
      }
     ]
    }
