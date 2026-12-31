@@ -1,0 +1,904 @@
+{
+ "gameDate": "2026-12-31",
+ "games": {
+  "2026020642": {
+   "id": 2026020642,
+   "away": "PIT",
+   "home": "OTT",
+   "awayScore": 3,
+   "homeScore": 6,
+   "start": "2026-12-31T19:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "12:13",
+     "team": "OTT",
+     "who": "Claude Giroux",
+     "tag": "",
+     "ast": [
+      "T. Chabot",
+      "A. Zub"
+     ],
+     "fin": false,
+     "clip": "6410359444112",
+     "gtd": 9
+    },
+    {
+     "p": "1",
+     "t": "16:06",
+     "team": "OTT",
+     "who": "Drake Batherson",
+     "tag": "",
+     "ast": [
+      "J. Sanderson",
+      "S. Pinto"
+     ],
+     "fin": false,
+     "clip": "6410357986112",
+     "gtd": 16
+    },
+    {
+     "p": "1",
+     "t": "18:16",
+     "team": "OTT",
+     "who": "Claude Giroux",
+     "tag": "YV",
+     "ast": [
+      "D. Batherson",
+      "T. Stützle"
+     ],
+     "fin": false,
+     "clip": "6410360364112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "01:51",
+     "team": "OTT",
+     "who": "Shane Pinto",
+     "tag": "",
+     "ast": [
+      "D. Batherson",
+      "N. Matinpalo"
+     ],
+     "fin": false,
+     "clip": "6410361646112",
+     "gtd": 16
+    },
+    {
+     "p": "2",
+     "t": "14:59",
+     "team": "OTT",
+     "who": "Fabian Zetterlund",
+     "tag": "",
+     "ast": [
+      "S. Pinto",
+      "J. Spence"
+     ],
+     "fin": false,
+     "clip": "6410361092112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "02:23",
+     "team": "PIT",
+     "who": "Spencer Stastney",
+     "tag": "",
+     "ast": [
+      "R. McGroarty",
+      "V. Koivunen"
+     ],
+     "fin": false,
+     "clip": "6410361823112",
+     "gtd": 2
+    },
+    {
+     "p": "3",
+     "t": "09:24",
+     "team": "PIT",
+     "who": "Sidney Crosby",
+     "tag": "YV",
+     "ast": [
+      "B. Rust",
+      "E. Malkin"
+     ],
+     "fin": false,
+     "clip": "6410363207112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "17:53",
+     "team": "PIT",
+     "who": "Elmer Soderblom",
+     "tag": "",
+     "ast": [
+      "S. Girard",
+      "K. Korczak"
+     ],
+     "fin": false,
+     "clip": "6410363821112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "19:01",
+     "team": "OTT",
+     "who": "Michael Amadio",
+     "tag": "TM",
+     "ast": [
+      "J. Sanderson",
+      "R. Greig"
+     ],
+     "fin": false,
+     "clip": "6410364314112",
+     "gtd": 14
+    }
+   ],
+   "goalies": "A. Silovs (PIT) 17 torjuntaa · L. Ullmark (OTT) 22 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "C. Giroux",
+     "team": "OTT",
+     "pos": "R",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "D. Batherson",
+     "team": "OTT",
+     "pos": "R",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "S. Pinto",
+     "team": "OTT",
+     "pos": "C",
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "svp": null
+    }
+   ],
+   "venue": "Canadian Tire Centre",
+   "finStats": [
+    {
+     "name": "V. Koivunen",
+     "team": "PIT",
+     "opp": "OTT",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 0,
+     "sog": 1,
+     "toi": "15:16"
+    },
+    {
+     "name": "N. Matinpalo",
+     "team": "OTT",
+     "opp": "PIT",
+     "pos": "P",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 0,
+     "sog": 0,
+     "toi": "12:21"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/pit-at-ott-recap-6410364219112",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Silovs (PIT) 17 torjuntaa · L. Ullmark (OTT) 22 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "C. Giroux",
+      "team": "OTT",
+      "pos": "R",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "D. Batherson",
+      "team": "OTT",
+      "pos": "R",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "S. Pinto",
+      "team": "OTT",
+      "pos": "C",
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "svp": null
+     }
+    ],
+    "venue": "Canadian Tire Centre",
+    "finStats": [
+     {
+      "name": "V. Koivunen",
+      "team": "PIT",
+      "opp": "OTT",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 0,
+      "sog": 1,
+      "toi": "15:16"
+     },
+     {
+      "name": "N. Matinpalo",
+      "team": "OTT",
+      "opp": "PIT",
+      "pos": "P",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 0,
+      "sog": 0,
+      "toi": "12:21"
+     }
+    ]
+   }
+  },
+  "2026020643": {
+   "id": 2026020643,
+   "away": "CAR",
+   "home": "DET",
+   "awayScore": 5,
+   "homeScore": 3,
+   "start": "2026-12-31T19:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "06:51",
+     "team": "CAR",
+     "who": "Jaccob Slavin",
+     "tag": "",
+     "ast": [
+      "L. Stankoven"
+     ],
+     "fin": false,
+     "clip": "6410359237112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "12:05",
+     "team": "CAR",
+     "who": "Logan Stankoven",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410360042112",
+     "gtd": 15
+    },
+    {
+     "p": "1",
+     "t": "13:24",
+     "team": "CAR",
+     "who": "Jordan Martinook",
+     "tag": "",
+     "ast": [
+      "E. Robinson",
+      "A. Nikishin"
+     ],
+     "fin": false,
+     "clip": "6410360432112",
+     "gtd": 9
+    },
+    {
+     "p": "1",
+     "t": "16:57",
+     "team": "DET",
+     "who": "Moritz Seider",
+     "tag": "YV",
+     "ast": [
+      "L. Raymond",
+      "J. Faulk"
+     ],
+     "fin": false,
+     "clip": "6410361332112",
+     "gtd": 2
+    },
+    {
+     "p": "2",
+     "t": "04:40",
+     "team": "DET",
+     "who": "Anton Johansson",
+     "tag": "AV",
+     "ast": [
+      "A. Copp"
+     ],
+     "fin": false,
+     "clip": "6410360867112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "02:28",
+     "team": "DET",
+     "who": "Keegan Kolesar",
+     "tag": "",
+     "ast": [
+      "J. Compher",
+      "W. Wallinder"
+     ],
+     "fin": false,
+     "clip": "6410362126112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "10:03",
+     "team": "CAR",
+     "who": "William Carrier",
+     "tag": "",
+     "ast": [
+      "J. Slavin",
+      "J. Chatfield"
+     ],
+     "fin": false,
+     "clip": "6410363335112",
+     "gtd": 5
+    },
+    {
+     "p": "3",
+     "t": "18:50",
+     "team": "CAR",
+     "who": "Sebastian Aho",
+     "tag": "TM",
+     "ast": [
+      "J. Martinook",
+      "J. Chatfield"
+     ],
+     "fin": true,
+     "clip": "6410365611112",
+     "gtd": 21
+    }
+   ],
+   "goalies": "P. Kochetkov (CAR) 26 torjuntaa · M. Postava (DET) 30 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Slavin",
+     "team": "CAR",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "L. Stankoven",
+     "team": "CAR",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "K. Kolesar",
+     "team": "DET",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Little Caesars Arena",
+   "finStats": [
+    {
+     "name": "S. Aho",
+     "team": "CAR",
+     "opp": "DET",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 1,
+     "sog": 3,
+     "toi": "17:36"
+    }
+   ],
+   "note": "Suomalaiset: Aho 1+0",
+   "recapUrl": "https://www.nhl.com/video/car-at-det-recap-6410364635112",
+   "videoId": "",
+   "details": {
+    "goalies": "P. Kochetkov (CAR) 26 torjuntaa · M. Postava (DET) 30 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Slavin",
+      "team": "CAR",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "L. Stankoven",
+      "team": "CAR",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "K. Kolesar",
+      "team": "DET",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Little Caesars Arena",
+    "finStats": [
+     {
+      "name": "S. Aho",
+      "team": "CAR",
+      "opp": "DET",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 1,
+      "sog": 3,
+      "toi": "17:36"
+     }
+    ]
+   }
+  },
+  "2026020644": {
+   "id": 2026020644,
+   "away": "MTL",
+   "home": "TBL",
+   "awayScore": 4,
+   "homeScore": 1,
+   "start": "2026-12-31T19:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "15:58",
+     "team": "TBL",
+     "who": "Jake Guentzel",
+     "tag": "AV",
+     "ast": [
+      "J. Moser"
+     ],
+     "fin": false,
+     "clip": "6410359270112",
+     "gtd": 20
+    },
+    {
+     "p": "1",
+     "t": "17:59",
+     "team": "MTL",
+     "who": "David Reinbacher",
+     "tag": "",
+     "ast": [
+      "O. Kapanen",
+      "P. Danault"
+     ],
+     "fin": false,
+     "clip": "6410360533112",
+     "gtd": 1
+    },
+    {
+     "p": "2",
+     "t": "00:41",
+     "team": "MTL",
+     "who": "Lane Hutson",
+     "tag": "YV",
+     "ast": [
+      "N. Suzuki",
+      "C. Caufield"
+     ],
+     "fin": false,
+     "clip": "6410360962112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "18:51",
+     "team": "MTL",
+     "who": "Josh Anderson",
+     "tag": "",
+     "ast": [
+      "J. Evans",
+      "A. Xhekaj"
+     ],
+     "fin": false,
+     "clip": "6410362013112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "02:26",
+     "team": "MTL",
+     "who": "Cole Caufield",
+     "tag": "",
+     "ast": [
+      "L. Hutson",
+      "N. Dobson"
+     ],
+     "fin": false,
+     "clip": "6410364273112",
+     "gtd": 17
+    }
+   ],
+   "goalies": "J. Fowler (MTL) 24 torjuntaa · A. Vasilevskiy (TBL) 11 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "L. Hutson",
+     "team": "MTL",
+     "pos": "D",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "C. Caufield",
+     "team": "MTL",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "D. Reinbacher",
+     "team": "MTL",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Benchmark International Arena",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/mtl-at-tbl-recap-6410365985112",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Fowler (MTL) 24 torjuntaa · A. Vasilevskiy (TBL) 11 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "L. Hutson",
+      "team": "MTL",
+      "pos": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "C. Caufield",
+      "team": "MTL",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "D. Reinbacher",
+      "team": "MTL",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Benchmark International Arena",
+    "finStats": []
+   }
+  },
+  "2026020645": {
+   "id": 2026020645,
+   "away": "WSH",
+   "home": "CBJ",
+   "awayScore": 8,
+   "homeScore": 3,
+   "start": "2026-12-31T19:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "00:26",
+     "team": "WSH",
+     "who": "Pierre-Luc Dubois",
+     "tag": "",
+     "ast": [
+      "T. Wilson",
+      "A. Protas"
+     ],
+     "fin": false,
+     "clip": "6410358141112",
+     "gtd": 11
+    },
+    {
+     "p": "1",
+     "t": "04:38",
+     "team": "WSH",
+     "who": "Cole Hutson",
+     "tag": "",
+     "ast": [
+      "A. Tuch"
+     ],
+     "fin": false,
+     "clip": "6410358844112",
+     "gtd": 15
+    },
+    {
+     "p": "1",
+     "t": "10:13",
+     "team": "CBJ",
+     "who": "Charlie Coyle",
+     "tag": "",
+     "ast": [
+      "S. Monahan",
+      "C. Garland"
+     ],
+     "fin": false,
+     "clip": "6410357874112",
+     "gtd": 13
+    },
+    {
+     "p": "1",
+     "t": "14:03",
+     "team": "CBJ",
+     "who": "Charlie Coyle",
+     "tag": "YV",
+     "ast": [
+      "K. Johnson",
+      "L. Del Bel Belluz"
+     ],
+     "fin": false,
+     "clip": "6410358589112",
+     "gtd": 14
+    },
+    {
+     "p": "2",
+     "t": "02:18",
+     "team": "WSH",
+     "who": "Aleksandr Ovetškin",
+     "tag": "",
+     "ast": [
+      "D. Strome",
+      "V. Desharnais"
+     ],
+     "fin": false,
+     "clip": "6410360572112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "03:47",
+     "team": "WSH",
+     "who": "Aljaksei Protas",
+     "tag": "",
+     "ast": [
+      "M. Roy",
+      "P. Dubois"
+     ],
+     "fin": false,
+     "clip": "6410362440112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "06:41",
+     "team": "WSH",
+     "who": "Dylan Strome",
+     "tag": "",
+     "ast": [
+      "A. Ovechkin"
+     ],
+     "fin": false,
+     "clip": "6410362251112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "12:45",
+     "team": "CBJ",
+     "who": "Cole Sillinger",
+     "tag": "",
+     "ast": [
+      "C. Garland",
+      "A. Fantilli"
+     ],
+     "fin": false,
+     "clip": "6410360695112",
+     "gtd": 10
+    },
+    {
+     "p": "2",
+     "t": "17:17",
+     "team": "WSH",
+     "who": "Aljaksei Protas",
+     "tag": "",
+     "ast": [
+      "V. Desharnais"
+     ],
+     "fin": false,
+     "clip": "6410361702112",
+     "gtd": 9
+    },
+    {
+     "p": "3",
+     "t": "01:10",
+     "team": "WSH",
+     "who": "Alex Tuch",
+     "tag": "",
+     "ast": [
+      "R. Leonard",
+      "I. Protas"
+     ],
+     "fin": false,
+     "clip": "6410362691112",
+     "gtd": 21
+    },
+    {
+     "p": "3",
+     "t": "09:20",
+     "team": "WSH",
+     "who": "Dylan Strome",
+     "tag": "",
+     "ast": [
+      "T. Wilson",
+      "M. Roy"
+     ],
+     "fin": false,
+     "clip": "6410363807112",
+     "gtd": 10
+    }
+   ],
+   "goalies": "C. Lindgren (WSH) 13 torjuntaa · C. Talbot (CBJ) 8 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Protas",
+     "team": "WSH",
+     "pos": "L",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "D. Strome",
+     "team": "WSH",
+     "pos": "C",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "C. Coyle",
+     "team": "CBJ",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Nationwide Arena",
+   "finStats": [
+    {
+     "name": "M. Pyyhtiä",
+     "team": "CBJ",
+     "opp": "WSH",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "11:34"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/wsh-at-cbj-recap-6410364039112",
+   "videoId": "",
+   "details": {
+    "goalies": "C. Lindgren (WSH) 13 torjuntaa · C. Talbot (CBJ) 8 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Protas",
+      "team": "WSH",
+      "pos": "L",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "D. Strome",
+      "team": "WSH",
+      "pos": "C",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "C. Coyle",
+      "team": "CBJ",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Nationwide Arena",
+    "finStats": [
+     {
+      "name": "M. Pyyhtiä",
+      "team": "CBJ",
+      "opp": "WSH",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "11:34"
+     }
+    ]
+   }
+  }
+ }
+}
