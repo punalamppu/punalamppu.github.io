@@ -1,0 +1,292 @@
+{
+ "gameDate": "2027-01-01",
+ "games": {
+  "2026020650": {
+   "id": 2026020650,
+   "away": "FLA",
+   "home": "NSH",
+   "awayScore": 3,
+   "homeScore": 4,
+   "start": "2027-01-01T19:00:00Z",
+   "final": "VL",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:27",
+     "team": "NSH",
+     "who": "Vitali Pinchuk",
+     "tag": "",
+     "ast": [
+      "N. Niederreiter",
+      "R. Schaefer"
+     ],
+     "fin": false,
+     "clip": "6410384581112",
+     "gtd": 2
+    },
+    {
+     "p": "1",
+     "t": "03:44",
+     "team": "FLA",
+     "who": "Carter Verhaeghe",
+     "tag": "",
+     "ast": [
+      "M. Tkachuk",
+      "N. Mikkola"
+     ],
+     "fin": false,
+     "clip": "6410383328112",
+     "gtd": 17
+    },
+    {
+     "p": "1",
+     "t": "05:01",
+     "team": "NSH",
+     "who": "Nils Höglander",
+     "tag": "",
+     "ast": [
+      "S. Wright",
+      "J. Struble"
+     ],
+     "fin": false,
+     "clip": "6410385185112",
+     "gtd": 8
+    },
+    {
+     "p": "1",
+     "t": "12:10",
+     "team": "FLA",
+     "who": "Anton Lundell",
+     "tag": "",
+     "ast": [
+      "B. Marchand"
+     ],
+     "fin": true,
+     "clip": "6410384103112",
+     "gtd": 12
+    },
+    {
+     "p": "1",
+     "t": "19:53",
+     "team": "NSH",
+     "who": "Alexander Kerfoot",
+     "tag": "YV",
+     "ast": [
+      "F. Forsberg",
+      "R. Josi"
+     ],
+     "fin": false,
+     "clip": "6410385780112",
+     "gtd": 6
+    },
+    {
+     "p": "3",
+     "t": "02:59",
+     "team": "FLA",
+     "who": "Matthew Tkachuk",
+     "tag": "",
+     "ast": [
+      "C. Verhaeghe",
+      "S. Bennett"
+     ],
+     "fin": false,
+     "clip": "6410385250112",
+     "gtd": 12
+    }
+   ],
+   "goalies": "A. Schmid (FLA) 23 torjuntaa · J. Annunen (NSH) 35 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Annunen",
+     "team": "NSH",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.921
+    },
+    {
+     "star": 2,
+     "name": "A. Kerfoot",
+     "team": "NSH",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "V. Pinchuk",
+     "team": "NSH",
+     "pos": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Bridgestone Arena",
+   "finStats": [
+    {
+     "name": "A. Lundell",
+     "team": "FLA",
+     "opp": "NSH",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 1,
+     "sog": 5,
+     "toi": "16:53"
+    },
+    {
+     "name": "A. Barkov",
+     "team": "FLA",
+     "opp": "NSH",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 5,
+     "toi": "21:53"
+    },
+    {
+     "name": "E. Luostarinen",
+     "team": "FLA",
+     "opp": "NSH",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 0,
+     "toi": "15:32"
+    },
+    {
+     "name": "N. Mikkola",
+     "team": "FLA",
+     "opp": "NSH",
+     "pos": "P",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 0,
+     "toi": "20:01"
+    },
+    {
+     "name": "J. Annunen",
+     "team": "NSH",
+     "opp": "FLA",
+     "pos": "MV",
+     "saves": 35,
+     "shots": 38,
+     "dec": "W",
+     "toi": "65:00"
+    }
+   ],
+   "note": "Suomalaiset: Lundell 1+0",
+   "recapUrl": "https://www.nhl.com/video/fla-at-nsh-recap-6410389102112",
+   "videoId": "",
+   "details": {
+    "goalies": "A. Schmid (FLA) 23 torjuntaa · J. Annunen (NSH) 35 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Annunen",
+      "team": "NSH",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.921
+     },
+     {
+      "star": 2,
+      "name": "A. Kerfoot",
+      "team": "NSH",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "V. Pinchuk",
+      "team": "NSH",
+      "pos": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Bridgestone Arena",
+    "finStats": [
+     {
+      "name": "A. Lundell",
+      "team": "FLA",
+      "opp": "NSH",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 1,
+      "sog": 5,
+      "toi": "16:53"
+     },
+     {
+      "name": "A. Barkov",
+      "team": "FLA",
+      "opp": "NSH",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 5,
+      "toi": "21:53"
+     },
+     {
+      "name": "E. Luostarinen",
+      "team": "FLA",
+      "opp": "NSH",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 0,
+      "toi": "15:32"
+     },
+     {
+      "name": "N. Mikkola",
+      "team": "FLA",
+      "opp": "NSH",
+      "pos": "P",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 0,
+      "toi": "20:01"
+     },
+     {
+      "name": "J. Annunen",
+      "team": "NSH",
+      "opp": "FLA",
+      "pos": "MV",
+      "saves": 35,
+      "shots": 38,
+      "dec": "W",
+      "toi": "65:00"
+     }
+    ]
+   }
+  }
+ }
+}
