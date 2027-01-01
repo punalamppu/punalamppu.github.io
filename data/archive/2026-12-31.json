@@ -899,6 +899,292 @@
      }
     ]
    }
+  },
+  "2026020646": {
+   "id": 2026020646,
+   "away": "STL",
+   "home": "VGK",
+   "awayScore": 4,
+   "homeScore": 2,
+   "start": "2026-12-31T20:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "01:06",
+     "team": "VGK",
+     "who": "Mitchell Marner",
+     "tag": "",
+     "ast": [
+      "W. Karlsson",
+      "D. Coghlan"
+     ],
+     "fin": false,
+     "clip": "6410362044112",
+     "gtd": 10
+    },
+    {
+     "p": "1",
+     "t": "11:49",
+     "team": "STL",
+     "who": "Connor McMichael",
+     "tag": "",
+     "ast": [
+      "B. Carlo"
+     ],
+     "fin": false,
+     "clip": "6410360507112",
+     "gtd": 6
+    },
+    {
+     "p": "1",
+     "t": "17:17",
+     "team": "VGK",
+     "who": "Braeden Bowman",
+     "tag": "",
+     "ast": [
+      "J. Eichel",
+      "I. Barbashev"
+     ],
+     "fin": false,
+     "clip": "6410362784112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "04:09",
+     "team": "STL",
+     "who": "Philip Broberg",
+     "tag": "YV",
+     "ast": [
+      "J. Snuggerud",
+      "R. Thomas"
+     ],
+     "fin": false,
+     "clip": "6410364069112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "12:39",
+     "team": "STL",
+     "who": "Dylan Holloway",
+     "tag": "",
+     "ast": [
+      "P. Buchnevich"
+     ],
+     "fin": false,
+     "clip": "6410364606112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "16:52",
+     "team": "STL",
+     "who": "Aleksanteri Kaskimäki",
+     "tag": "",
+     "ast": [
+      "D. Holloway",
+      "B. Carlo"
+     ],
+     "fin": true,
+     "clip": "6410365158112",
+     "gtd": 5
+    }
+   ],
+   "goalies": "J. Binnington (STL) 20 torjuntaa · C. Hart (VGK) 26 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "P. Broberg",
+     "team": "STL",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "M. Marner",
+     "team": "VGK",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "D. Holloway",
+     "team": "STL",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "T-Mobile Arena",
+   "finStats": [
+    {
+     "name": "A. Kaskimäki",
+     "team": "STL",
+     "opp": "VGK",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": 1,
+     "sog": 1,
+     "toi": "13:57"
+    }
+   ],
+   "note": "Suomalaiset: Kaskimäki 1+0",
+   "recapUrl": "https://www.nhl.com/video/stl-at-vgk-recap-6410367099112",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Binnington (STL) 20 torjuntaa · C. Hart (VGK) 26 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "P. Broberg",
+      "team": "STL",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "M. Marner",
+      "team": "VGK",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "D. Holloway",
+      "team": "STL",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "T-Mobile Arena",
+    "finStats": [
+     {
+      "name": "A. Kaskimäki",
+      "team": "STL",
+      "opp": "VGK",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": 1,
+      "sog": 1,
+      "toi": "13:57"
+     }
+    ]
+   }
+  },
+  "2026020647": {
+   "id": 2026020647,
+   "away": "COL",
+   "home": "UTA",
+   "awayScore": 1,
+   "homeScore": 2,
+   "start": "2026-12-31T23:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "04:07",
+     "team": "COL",
+     "who": "Gabriel Landeskog",
+     "tag": "YV",
+     "ast": [
+      "M. Necas",
+      "N. MacKinnon"
+     ],
+     "fin": false,
+     "clip": "6410371335112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "14:55",
+     "team": "UTA",
+     "who": "MacKenzie Weegar",
+     "tag": "",
+     "ast": [
+      "D. Guenther",
+      "L. Cooley"
+     ],
+     "fin": false,
+     "clip": "6410371308112",
+     "gtd": 3
+    },
+    {
+     "p": "3",
+     "t": "19:16",
+     "team": "UTA",
+     "who": "Vincent Trocheck",
+     "tag": "",
+     "ast": [
+      "M. Weegar",
+      "M. Sergachev"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 11
+    }
+   ],
+   "goalies": "",
+   "threeStars": [],
+   "venue": "Rice-Eccles Stadium",
+   "finStats": [
+    {
+     "name": "A. Lehkonen",
+     "team": "COL",
+     "opp": "UTA",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 2,
+     "toi": "17:49"
+    }
+   ],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "",
+    "threeStars": [],
+    "venue": "Rice-Eccles Stadium",
+    "finStats": [
+     {
+      "name": "A. Lehkonen",
+      "team": "COL",
+      "opp": "UTA",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 2,
+      "toi": "17:49"
+     }
+    ]
+   }
   }
  }
 }
