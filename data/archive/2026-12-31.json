@@ -1363,6 +1363,335 @@
     "venue": "Scotiabank Saddledome",
     "finStats": []
    }
+  },
+  "2026020649": {
+   "id": 2026020649,
+   "away": "NYR",
+   "home": "DAL",
+   "awayScore": 5,
+   "homeScore": 4,
+   "start": "2027-01-01T02:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "03:15",
+     "team": "DAL",
+     "who": "Wyatt Johnston",
+     "tag": "",
+     "ast": [
+      "M. Heiskanen",
+      "J. Benn"
+     ],
+     "fin": false,
+     "clip": "6410372381112",
+     "gtd": 22
+    },
+    {
+     "p": "1",
+     "t": "06:43",
+     "team": "NYR",
+     "who": "Alexis Lafrenière",
+     "tag": "YV",
+     "ast": [
+      "A. Fox",
+      "G. Perreault"
+     ],
+     "fin": false,
+     "clip": "6410372679112",
+     "gtd": 19
+    },
+    {
+     "p": "1",
+     "t": "09:15",
+     "team": "NYR",
+     "who": "Tye Kartye",
+     "tag": "",
+     "ast": [
+      "S. Morrow",
+      "M. Zibanejad"
+     ],
+     "fin": false,
+     "clip": "6410371622112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "02:18",
+     "team": "NYR",
+     "who": "Gabe Perreault",
+     "tag": "YV",
+     "ast": [
+      "M. Zibanejad",
+      "J. Miller"
+     ],
+     "fin": false,
+     "clip": "6410373682112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "06:04",
+     "team": "DAL",
+     "who": "Wyatt Johnston",
+     "tag": "YV",
+     "ast": [
+      "J. Benn",
+      "T. Seguin"
+     ],
+     "fin": false,
+     "clip": "6410374660112",
+     "gtd": 23
+    },
+    {
+     "p": "2",
+     "t": "15:18",
+     "team": "DAL",
+     "who": "Roope Hintz",
+     "tag": "YV",
+     "ast": [
+      "M. Heiskanen",
+      "W. Johnston"
+     ],
+     "fin": true,
+     "clip": "6410373004112",
+     "gtd": 11
+    },
+    {
+     "p": "2",
+     "t": "18:47",
+     "team": "DAL",
+     "who": "Thomas Harley",
+     "tag": "YV",
+     "ast": [
+      "D. Perron",
+      "J. Hryckowian"
+     ],
+     "fin": false,
+     "clip": "6410374033112",
+     "gtd": 4
+    },
+    {
+     "p": "3",
+     "t": "00:36",
+     "team": "NYR",
+     "who": "Tye Kartye",
+     "tag": "",
+     "ast": [
+      "V. Gavrikov",
+      "J. Miller"
+     ],
+     "fin": false,
+     "clip": "6410374041112",
+     "gtd": 12
+    },
+    {
+     "p": "3",
+     "t": "03:11",
+     "team": "NYR",
+     "who": "Alexis Lafrenière",
+     "tag": "",
+     "ast": [
+      "G. Perreault"
+     ],
+     "fin": false,
+     "clip": "6410373645112",
+     "gtd": 20
+    }
+   ],
+   "goalies": "J. Korpisalo (NYR) 28 torjuntaa · C. DeSmith (DAL) 18 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "A. Lafrenière",
+     "team": "NYR",
+     "pos": "L",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "W. Johnston",
+     "team": "DAL",
+     "pos": "C",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "T. Kartye",
+     "team": "NYR",
+     "pos": "L",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "American Airlines Center",
+   "finStats": [
+    {
+     "name": "J. Korpisalo",
+     "team": "NYR",
+     "opp": "DAL",
+     "pos": "MV",
+     "saves": 28,
+     "shots": 32,
+     "dec": "W",
+     "toi": "60:00"
+    },
+    {
+     "name": "J. Kiviranta",
+     "team": "DAL",
+     "opp": "NYR",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "13:21"
+    },
+    {
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "NYR",
+     "pos": "H",
+     "g": 1,
+     "a": 0,
+     "p": 1,
+     "pm": -1,
+     "sog": 1,
+     "toi": "15:40"
+    },
+    {
+     "name": "M. Heiskanen",
+     "team": "DAL",
+     "opp": "NYR",
+     "pos": "P",
+     "g": 0,
+     "a": 2,
+     "p": 2,
+     "pm": -1,
+     "sog": 4,
+     "toi": "22:36"
+    },
+    {
+     "name": "E. Lindell",
+     "team": "DAL",
+     "opp": "NYR",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -1,
+     "sog": 1,
+     "toi": "19:48"
+    }
+   ],
+   "note": "Suomalaiset: Hintz 1+0",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Korpisalo (NYR) 28 torjuntaa · C. DeSmith (DAL) 18 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "A. Lafrenière",
+      "team": "NYR",
+      "pos": "L",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "W. Johnston",
+      "team": "DAL",
+      "pos": "C",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "T. Kartye",
+      "team": "NYR",
+      "pos": "L",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "American Airlines Center",
+    "finStats": [
+     {
+      "name": "J. Korpisalo",
+      "team": "NYR",
+      "opp": "DAL",
+      "pos": "MV",
+      "saves": 28,
+      "shots": 32,
+      "dec": "W",
+      "toi": "60:00"
+     },
+     {
+      "name": "J. Kiviranta",
+      "team": "DAL",
+      "opp": "NYR",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "13:21"
+     },
+     {
+      "name": "R. Hintz",
+      "team": "DAL",
+      "opp": "NYR",
+      "pos": "H",
+      "g": 1,
+      "a": 0,
+      "p": 1,
+      "pm": -1,
+      "sog": 1,
+      "toi": "15:40"
+     },
+     {
+      "name": "M. Heiskanen",
+      "team": "DAL",
+      "opp": "NYR",
+      "pos": "P",
+      "g": 0,
+      "a": 2,
+      "p": 2,
+      "pm": -1,
+      "sog": 4,
+      "toi": "22:36"
+     },
+     {
+      "name": "E. Lindell",
+      "team": "DAL",
+      "opp": "NYR",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -1,
+      "sog": 1,
+      "toi": "19:48"
+     }
+    ]
+   }
   }
  }
 }
