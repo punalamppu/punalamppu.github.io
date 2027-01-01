@@ -1185,6 +1185,184 @@
      }
     ]
    }
+  },
+  "2026020648": {
+   "id": 2026020648,
+   "away": "WPG",
+   "home": "CGY",
+   "awayScore": 2,
+   "homeScore": 5,
+   "start": "2027-01-01T01:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "00:49",
+     "team": "CGY",
+     "who": "Jahor Šaranhovitš",
+     "tag": "",
+     "ast": [
+      "M. Coronato",
+      "M. Backlund"
+     ],
+     "fin": false,
+     "clip": "6410371944112",
+     "gtd": 9
+    },
+    {
+     "p": "1",
+     "t": "02:55",
+     "team": "CGY",
+     "who": "Mikael Backlund",
+     "tag": "",
+     "ast": [
+      "Y. Kuznetsov"
+     ],
+     "fin": false,
+     "clip": "6410371191112",
+     "gtd": 6
+    },
+    {
+     "p": "2",
+     "t": "02:19",
+     "team": "CGY",
+     "who": "Martin Pospisil",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410373556112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "02:13",
+     "team": "WPG",
+     "who": "Morgan Barron",
+     "tag": "",
+     "ast": [
+      "C. Perfetti"
+     ],
+     "fin": false,
+     "clip": "6410372117112",
+     "gtd": 13
+    },
+    {
+     "p": "3",
+     "t": "11:52",
+     "team": "CGY",
+     "who": "Mikael Backlund",
+     "tag": "",
+     "ast": [
+      "S. Nemec",
+      "J. Middleton"
+     ],
+     "fin": false,
+     "clip": "6410373306112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "16:31",
+     "team": "WPG",
+     "who": "Mark Scheifele",
+     "tag": "",
+     "ast": [
+      "K. Connor",
+      "N. Pionk"
+     ],
+     "fin": false,
+     "clip": "6410373226112",
+     "gtd": 14
+    },
+    {
+     "p": "3",
+     "t": "18:07",
+     "team": "CGY",
+     "who": "Jahor Šaranhovitš",
+     "tag": "TM",
+     "ast": [
+      "M. Pospisil"
+     ],
+     "fin": false,
+     "clip": "",
+     "gtd": 10
+    }
+   ],
+   "goalies": "S. Skinner (WPG) 23 torjuntaa · D. Wolf (CGY) 25 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "M. Backlund",
+     "team": "CGY",
+     "pos": "C",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "D. Wolf",
+     "team": "CGY",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.926
+    },
+    {
+     "star": 3,
+     "name": "M. Pospisil",
+     "team": "CGY",
+     "pos": "C",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "Scotiabank Saddledome",
+   "finStats": [],
+   "note": "",
+   "recapUrl": "",
+   "videoId": "",
+   "details": {
+    "goalies": "S. Skinner (WPG) 23 torjuntaa · D. Wolf (CGY) 25 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "M. Backlund",
+      "team": "CGY",
+      "pos": "C",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "D. Wolf",
+      "team": "CGY",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.926
+     },
+     {
+      "star": 3,
+      "name": "M. Pospisil",
+      "team": "CGY",
+      "pos": "C",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "Scotiabank Saddledome",
+    "finStats": []
+   }
   }
  }
 }
