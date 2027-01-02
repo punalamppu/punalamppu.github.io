@@ -287,6 +287,759 @@
      }
     ]
    }
+  },
+  "2026020651": {
+   "id": 2026020651,
+   "away": "BOS",
+   "home": "CHI",
+   "awayScore": 2,
+   "homeScore": 3,
+   "start": "2027-01-01T20:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "00:42",
+     "team": "CHI",
+     "who": "Patrick Kane",
+     "tag": "",
+     "ast": [
+      "T. Teräväinen",
+      "E. Del Mastro"
+     ],
+     "fin": false,
+     "clip": "6410384145112",
+     "gtd": 3
+    },
+    {
+     "p": "2",
+     "t": "03:47",
+     "team": "BOS",
+     "who": "Marat Husnutdinov",
+     "tag": "",
+     "ast": [
+      "H. Jokiharju"
+     ],
+     "fin": false,
+     "clip": "6410384543112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "06:08",
+     "team": "CHI",
+     "who": "Oliver Moore",
+     "tag": "",
+     "ast": [
+      "F. Nazar"
+     ],
+     "fin": false,
+     "clip": "6410386323112",
+     "gtd": 7
+    },
+    {
+     "p": "2",
+     "t": "11:57",
+     "team": "CHI",
+     "who": "Oliver Moore",
+     "tag": "",
+     "ast": [
+      "F. Nazar",
+      "R. Donato"
+     ],
+     "fin": false,
+     "clip": "6410387005112",
+     "gtd": 8
+    },
+    {
+     "p": "3",
+     "t": "04:51",
+     "team": "BOS",
+     "who": "Frederic Brunet",
+     "tag": "",
+     "ast": [
+      "J. Peterka",
+      "D. Pastrnak"
+     ],
+     "fin": false,
+     "clip": "6410387721112",
+     "gtd": 2
+    }
+   ],
+   "goalies": "J. Swayman (BOS) 25 torjuntaa · D. Commesso (CHI) 28 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "O. Moore",
+     "team": "CHI",
+     "pos": "C",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "F. Nazar",
+     "team": "CHI",
+     "pos": "C",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "D. Commesso",
+     "team": "CHI",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.933
+    }
+   ],
+   "venue": "United Center",
+   "finStats": [
+    {
+     "name": "H. Jokiharju",
+     "team": "BOS",
+     "opp": "CHI",
+     "pos": "P",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 1,
+     "sog": 1,
+     "toi": "17:22"
+    },
+    {
+     "name": "T. Teräväinen",
+     "team": "CHI",
+     "opp": "BOS",
+     "pos": "H",
+     "g": 0,
+     "a": 1,
+     "p": 1,
+     "pm": 0,
+     "sog": 1,
+     "toi": "14:22"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/bos-at-chi-recap-6410387563112",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Swayman (BOS) 25 torjuntaa · D. Commesso (CHI) 28 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "O. Moore",
+      "team": "CHI",
+      "pos": "C",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "F. Nazar",
+      "team": "CHI",
+      "pos": "C",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "D. Commesso",
+      "team": "CHI",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.933
+     }
+    ],
+    "venue": "United Center",
+    "finStats": [
+     {
+      "name": "H. Jokiharju",
+      "team": "BOS",
+      "opp": "CHI",
+      "pos": "P",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 1,
+      "sog": 1,
+      "toi": "17:22"
+     },
+     {
+      "name": "T. Teräväinen",
+      "team": "CHI",
+      "opp": "BOS",
+      "pos": "H",
+      "g": 0,
+      "a": 1,
+      "p": 1,
+      "pm": 0,
+      "sog": 1,
+      "toi": "14:22"
+     }
+    ]
+   }
+  },
+  "2026020652": {
+   "id": 2026020652,
+   "away": "NJD",
+   "home": "ANA",
+   "awayScore": 1,
+   "homeScore": 3,
+   "start": "2027-01-01T21:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "2",
+     "t": "12:29",
+     "team": "NJD",
+     "who": "Timo Meier",
+     "tag": "",
+     "ast": [
+      "J. Hughes",
+      "L. Hughes"
+     ],
+     "fin": false,
+     "clip": "6410389115112",
+     "gtd": 17
+    },
+    {
+     "p": "3",
+     "t": "08:04",
+     "team": "ANA",
+     "who": "Judd Caulfield",
+     "tag": "",
+     "ast": [
+      "S. Colangelo",
+      "M. Granlund"
+     ],
+     "fin": false,
+     "clip": "6410389340112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "11:17",
+     "team": "ANA",
+     "who": "Tristan Luneau",
+     "tag": "",
+     "ast": [
+      "R. Poehling",
+      "J. Caulfield"
+     ],
+     "fin": false,
+     "clip": "6410389653112",
+     "gtd": 7
+    },
+    {
+     "p": "3",
+     "t": "19:27",
+     "team": "ANA",
+     "who": "Leo Carlsson",
+     "tag": "",
+     "ast": [
+      "C. Gauthier",
+      "M. Granlund"
+     ],
+     "fin": false,
+     "clip": "6410389084112",
+     "gtd": 13
+    }
+   ],
+   "goalies": "C. Hellebuyck (NJD) 18 torjuntaa · L. Brossoit (ANA) 31 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Caulfield",
+     "team": "ANA",
+     "pos": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "L. Brossoit",
+     "team": "ANA",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.969
+    },
+    {
+     "star": 3,
+     "name": "T. Luneau",
+     "team": "ANA",
+     "pos": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "Honda Center",
+   "finStats": [
+    {
+     "name": "M. Granlund",
+     "team": "ANA",
+     "opp": "NJD",
+     "pos": "H",
+     "g": 0,
+     "a": 2,
+     "p": 2,
+     "pm": 2,
+     "sog": 1,
+     "toi": "18:39"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/njd-at-ana-recap-6410391322112",
+   "videoId": "",
+   "details": {
+    "goalies": "C. Hellebuyck (NJD) 18 torjuntaa · L. Brossoit (ANA) 31 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Caulfield",
+      "team": "ANA",
+      "pos": "R",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "L. Brossoit",
+      "team": "ANA",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.969
+     },
+     {
+      "star": 3,
+      "name": "T. Luneau",
+      "team": "ANA",
+      "pos": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "Honda Center",
+    "finStats": [
+     {
+      "name": "M. Granlund",
+      "team": "ANA",
+      "opp": "NJD",
+      "pos": "H",
+      "g": 0,
+      "a": 2,
+      "p": 2,
+      "pm": 2,
+      "sog": 1,
+      "toi": "18:39"
+     }
+    ]
+   }
+  },
+  "2026020653": {
+   "id": 2026020653,
+   "away": "PHI",
+   "home": "SJS",
+   "awayScore": 2,
+   "homeScore": 1,
+   "start": "2027-01-01T21:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "12:43",
+     "team": "PHI",
+     "who": "Noah Cates",
+     "tag": "",
+     "ast": [
+      "S. Benoit",
+      "M. Michkov"
+     ],
+     "fin": false,
+     "clip": "6410386045112",
+     "gtd": 8
+    },
+    {
+     "p": "2",
+     "t": "12:12",
+     "team": "PHI",
+     "who": "Tyson Foerster",
+     "tag": "",
+     "ast": [
+      "O. Bonk"
+     ],
+     "fin": false,
+     "clip": "6410387536112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "04:38",
+     "team": "SJS",
+     "who": "Kiefer Sherwood",
+     "tag": "",
+     "ast": [
+      "M. Misa",
+      "M. Marchment"
+     ],
+     "fin": false,
+     "clip": "6410388944112",
+     "gtd": 8
+    }
+   ],
+   "goalies": "J. Woll (PHI) 22 torjuntaa · A. Nedeljkovic (SJS) 23 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "J. Woll",
+     "team": "PHI",
+     "pos": "G",
+     "goals": null,
+     "assists": null,
+     "points": null,
+     "svp": 0.957
+    },
+    {
+     "star": 2,
+     "name": "T. Foerster",
+     "team": "PHI",
+     "pos": "R",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "K. Sherwood",
+     "team": "SJS",
+     "pos": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "svp": null
+    }
+   ],
+   "venue": "SAP Center at San Jose",
+   "finStats": [
+    {
+     "name": "R. Ristolainen",
+     "team": "PHI",
+     "opp": "SJS",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 0,
+     "sog": 0,
+     "toi": "21:28"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/phi-at-sjs-recap-6410391124112",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Woll (PHI) 22 torjuntaa · A. Nedeljkovic (SJS) 23 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "J. Woll",
+      "team": "PHI",
+      "pos": "G",
+      "goals": null,
+      "assists": null,
+      "points": null,
+      "svp": 0.957
+     },
+     {
+      "star": 2,
+      "name": "T. Foerster",
+      "team": "PHI",
+      "pos": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "K. Sherwood",
+      "team": "SJS",
+      "pos": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "svp": null
+     }
+    ],
+    "venue": "SAP Center at San Jose",
+    "finStats": [
+     {
+      "name": "R. Ristolainen",
+      "team": "PHI",
+      "opp": "SJS",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 0,
+      "sog": 0,
+      "toi": "21:28"
+     }
+    ]
+   }
+  },
+  "2026020654": {
+   "id": 2026020654,
+   "away": "MIN",
+   "home": "PIT",
+   "awayScore": 5,
+   "homeScore": 2,
+   "start": "2027-01-01T23:00:00Z",
+   "final": "",
+   "goals": [
+    {
+     "p": "1",
+     "t": "07:48",
+     "team": "PIT",
+     "who": "Atley Calvert",
+     "tag": "",
+     "ast": [
+      "E. Soderblom",
+      "C. Dewar"
+     ],
+     "fin": false,
+     "clip": "6410388966112",
+     "gtd": 4
+    },
+    {
+     "p": "1",
+     "t": "11:22",
+     "team": "MIN",
+     "who": "Jared Spurgeon",
+     "tag": "",
+     "ast": [
+      "K. Kaprizov"
+     ],
+     "fin": false,
+     "clip": "6410390337112",
+     "gtd": 3
+    },
+    {
+     "p": "1",
+     "t": "14:21",
+     "team": "PIT",
+     "who": "Elmer Soderblom",
+     "tag": "",
+     "ast": [
+      "C. Dewar",
+      "A. Calvert"
+     ],
+     "fin": false,
+     "clip": "6410390536112",
+     "gtd": 4
+    },
+    {
+     "p": "2",
+     "t": "16:28",
+     "team": "MIN",
+     "who": "Bobby Brink",
+     "tag": "",
+     "ast": [
+      "Q. Hughes",
+      "K. Kaprizov"
+     ],
+     "fin": false,
+     "clip": "6410392536112",
+     "gtd": 9
+    },
+    {
+     "p": "2",
+     "t": "19:23",
+     "team": "MIN",
+     "who": "Quinn Hughes",
+     "tag": "",
+     "ast": [
+      "B. Coleman"
+     ],
+     "fin": false,
+     "clip": "6410392058112",
+     "gtd": 11
+    },
+    {
+     "p": "3",
+     "t": "02:26",
+     "team": "MIN",
+     "who": "Danila Yurov",
+     "tag": "",
+     "ast": [],
+     "fin": false,
+     "clip": "6410393747112",
+     "gtd": 10
+    },
+    {
+     "p": "3",
+     "t": "16:32",
+     "team": "MIN",
+     "who": "Quinn Hughes",
+     "tag": "TM",
+     "ast": [
+      "J. Spurgeon"
+     ],
+     "fin": false,
+     "clip": "6410394250112",
+     "gtd": 12
+    }
+   ],
+   "goalies": "J. Wallstedt (MIN) 26 torjuntaa · S. Murashov (PIT) 27 torjuntaa",
+   "threeStars": [
+    {
+     "star": 1,
+     "name": "Q. Hughes",
+     "team": "MIN",
+     "pos": "D",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "svp": null
+    },
+    {
+     "star": 2,
+     "name": "E. Soderblom",
+     "team": "PIT",
+     "pos": "L",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "svp": null
+    },
+    {
+     "star": 3,
+     "name": "K. Kaprizov",
+     "team": "MIN",
+     "pos": "L",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "svp": null
+    }
+   ],
+   "venue": "PPG Paints Arena",
+   "finStats": [
+    {
+     "name": "O. Määttä",
+     "team": "MIN",
+     "opp": "PIT",
+     "pos": "P",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": 1,
+     "sog": 1,
+     "toi": "18:20"
+    },
+    {
+     "name": "V. Koivunen",
+     "team": "PIT",
+     "opp": "MIN",
+     "pos": "H",
+     "g": 0,
+     "a": 0,
+     "p": 0,
+     "pm": -2,
+     "sog": 0,
+     "toi": "14:47"
+    }
+   ],
+   "note": "",
+   "recapUrl": "https://www.nhl.com/video/min-at-pit-recap-6410392696112",
+   "videoId": "",
+   "details": {
+    "goalies": "J. Wallstedt (MIN) 26 torjuntaa · S. Murashov (PIT) 27 torjuntaa",
+    "threeStars": [
+     {
+      "star": 1,
+      "name": "Q. Hughes",
+      "team": "MIN",
+      "pos": "D",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "svp": null
+     },
+     {
+      "star": 2,
+      "name": "E. Soderblom",
+      "team": "PIT",
+      "pos": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "svp": null
+     },
+     {
+      "star": 3,
+      "name": "K. Kaprizov",
+      "team": "MIN",
+      "pos": "L",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "svp": null
+     }
+    ],
+    "venue": "PPG Paints Arena",
+    "finStats": [
+     {
+      "name": "O. Määttä",
+      "team": "MIN",
+      "opp": "PIT",
+      "pos": "P",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": 1,
+      "sog": 1,
+      "toi": "18:20"
+     },
+     {
+      "name": "V. Koivunen",
+      "team": "PIT",
+      "opp": "MIN",
+      "pos": "H",
+      "g": 0,
+      "a": 0,
+      "p": 0,
+      "pm": -2,
+      "sog": 0,
+      "toi": "14:47"
+     }
+    ]
+   }
   }
  }
 }
